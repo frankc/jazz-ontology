@@ -1,0 +1,12 @@
+# The Countdown 2027 Coltrane Festival at Smoke, night by night: who played beyond the house quartet?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?date (GROUP_CONCAT(?guest; separator=", ") AS ?guests)
+WHERE {
+  ?gig jz:tributeTo jz:john-coltrane ; jz:heldAt jz:smoke ;
+       jz:billedAs jz:countdown-quartet-2026 ; jz:date ?date .
+  ?g jz:performedAt ?gig ; rdfs:label ?guest .
+  FILTER NOT EXISTS { ?g jz:memberOf jz:countdown-quartet-2026 }
+}
+GROUP BY ?date
+ORDER BY ?date

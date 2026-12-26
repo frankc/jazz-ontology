@@ -1,0 +1,14 @@
+# Which musicians have played with two or more members of the Dec 24, 2026 band?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?name (COUNT(DISTINCT ?p) AS ?bandmates) (GROUP_CONCAT(DISTINCT ?pn; separator=", ") AS ?with)
+WHERE {
+  jz:gig-2026-12-24-smoke-coltrane-turre ^jz:performedAt ?p .
+  ?p (jz:playedWith|^jz:playedWith) ?x .
+  ?x a jz:Person ; rdfs:label ?name .
+  ?p rdfs:label ?pn .
+  FILTER NOT EXISTS { jz:gig-2026-12-24-smoke-coltrane-turre ^jz:performedAt ?x }
+}
+GROUP BY ?name
+HAVING (COUNT(DISTINCT ?p) >= 2)
+ORDER BY DESC(?bandmates) ?name

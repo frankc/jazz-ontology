@@ -1,0 +1,12 @@
+# The listener's show log: every show attended, newest first, with venue and who played.
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?date ?venue ?show (GROUP_CONCAT(DISTINCT ?musician; separator=", ") AS ?lineup)
+WHERE {
+  jz:francis jz:attended ?gig .
+  ?gig jz:date ?date ; rdfs:label ?show ; jz:heldAt/rdfs:label ?venue .
+  OPTIONAL { ?m jz:performedAt ?gig ; rdfs:label ?name . }
+  BIND(COALESCE(?name, "(band not known)") AS ?musician)
+}
+GROUP BY ?date ?venue ?show
+ORDER BY DESC(?date)

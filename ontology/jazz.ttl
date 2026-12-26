@@ -1,0 +1,211 @@
+# Jazz Ontology (public copy). Ontology and data: CC BY 4.0. See LICENSE.
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix jz: <https://w3id.org/francis/jazz#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/francis/jazz> a owl:Ontology ;
+    dct:description "Jazz players, their influences and collaborators, the bands and records they lead, and live shows." ;
+    dct:modified "2026-11-26"^^xsd:date ;
+    dct:title "Jazz Ontology"@en ;
+    owl:versionInfo "0.2" .
+
+jz:Listener a owl:Class ;
+    rdfs:label "Listener"@en ;
+    rdfs:subClassOf jz:Person ;
+    owl:equivalentClass [ ] .
+
+jz:Musician a owl:Class ;
+    rdfs:label "Musician"@en ;
+    rdfs:comment "Defined class: anyone who plays some instrument is a Musician (a reasoner infers this)."@en ;
+    rdfs:subClassOf jz:Person ;
+    owl:equivalentClass [ ] .
+
+jz:Recording a owl:Class ;
+    rdfs:label "Recording"@en ;
+    rdfs:subClassOf schema:MusicAlbum .
+
+jz:Source a owl:Class ;
+    rdfs:label "Source"@en ;
+    rdfs:comment "A web page or document a fact was taken from."@en .
+
+jz:address a owl:DatatypeProperty ;
+    rdfs:label "address"@en .
+
+jz:alsoKnownAs a owl:DatatypeProperty ;
+    rdfs:label "also known as"@en .
+
+jz:attended a owl:ObjectProperty ;
+    rdfs:label "attended"@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Gig .
+
+jz:backstory a owl:AnnotationProperty ;
+    rdfs:label "backstory"@en .
+
+jz:billedAs a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "billed as"@en ;
+    rdfs:domain jz:Gig ;
+    rdfs:range jz:Ensemble .
+
+jz:birthDate a owl:DatatypeProperty ;
+    rdfs:label "born"@en .
+
+jz:city a owl:DatatypeProperty ;
+    rdfs:label "city"@en .
+
+jz:confidence a owl:AnnotationProperty ;
+    rdfs:label "confidence"@en ;
+    rdfs:comment "'stated' (a source says it), 'inferred' (reasoned from sources) or 'tentative' (the listener's memory, not yet confirmed)." .
+
+jz:date a owl:DatatypeProperty ;
+    rdfs:label "date"@en ;
+    rdfs:range xsd:date .
+
+jz:dateLabel a owl:DatatypeProperty ;
+    rdfs:label "date (as text)"@en ;
+    rdfs:comment "Human-readable date when the exact day is unknown."@en .
+
+jz:deathDate a owl:DatatypeProperty ;
+    rdfs:label "died"@en .
+
+jz:heldAt a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "held at"@en ;
+    rdfs:domain jz:Gig ;
+    rdfs:range jz:Venue .
+
+jz:hometown a owl:DatatypeProperty ;
+    rdfs:label "hometown"@en ;
+    rdfs:range xsd:string .
+
+jz:leaderOf a owl:ObjectProperty ;
+    rdfs:label "leader of"@en ;
+    rdfs:comment "Leads an ensemble or is the named leader on a recording."@en ;
+    rdfs:domain jz:Person ;
+    owl:inverseOf jz:ledBy .
+
+jz:memberOf a owl:ObjectProperty ;
+    rdfs:label "member of"@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Ensemble ;
+    owl:inverseOf jz:hasMember .
+
+jz:nySceneSince a owl:DatatypeProperty ;
+    rdfs:label "on the NY scene since"@en ;
+    rdfs:range xsd:gYear .
+
+jz:performedAt a owl:ObjectProperty ;
+    rdfs:label "performed at"@en ;
+    rdfs:domain jz:Agent ;
+    rdfs:range jz:Gig ;
+    owl:inverseOf jz:hasPerformer .
+
+jz:playedWith a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "played with"@en ;
+    rdfs:comment "Worked together on a gig, in a band, or on a record. Symmetric: stating it once is enough."@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Person .
+
+jz:plays a owl:ObjectProperty ;
+    rdfs:label "plays"@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Instrument .
+
+jz:seenLive a owl:DatatypeProperty ;
+    rdfs:label "seen live"@en ;
+    rdfs:range xsd:boolean .
+
+jz:sets a owl:DatatypeProperty ;
+    rdfs:label "sets"@en ;
+    rdfs:range xsd:integer .
+
+jz:sortKey a owl:DatatypeProperty ;
+    rdfs:label "sort key"@en ;
+    rdfs:comment "YYYY or YYYY-MM used to order a gig in the show log when jz:date is unknown."@en .
+
+jz:source a owl:AnnotationProperty ;
+    rdfs:label "source"@en ;
+    rdfs:comment "Points from a node, or from an owl:Axiom annotating one triple, to the jz:Source that backs it. A show link (performedAt, heldAt, billedAs) with no axiom of its own inherits the gig's sources."@en ;
+    rdfs:subPropertyOf dct:source .
+
+jz:studiedWith a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "studied with"@en ;
+    rdfs:comment "Student to teacher or mentor. A teacher counts as an influence (subproperty)."@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Person ;
+    rdfs:subPropertyOf jz:influencedBy ;
+    owl:inverseOf jz:taught .
+
+jz:tributeTo a owl:ObjectProperty ;
+    rdfs:label "tribute to"@en ;
+    rdfs:comment "The show celebrates this musician's music."@en ;
+    rdfs:domain jz:Gig ;
+    rdfs:range jz:Person .
+
+jz:url a owl:DatatypeProperty ;
+    rdfs:label "url"@en ;
+    rdfs:range xsd:anyURI .
+
+jz:year a owl:DatatypeProperty ;
+    rdfs:label "released"@en ;
+    rdfs:range xsd:gYear .
+
+jz:Instrument a owl:Class ;
+    rdfs:label "Instrument"@en .
+
+jz:Venue a owl:Class ;
+    rdfs:label "Venue"@en ;
+    rdfs:subClassOf schema:MusicVenue .
+
+jz:hasMember a owl:ObjectProperty ;
+    rdfs:label "has member"@en .
+
+jz:hasPerformer a owl:ObjectProperty ;
+    rdfs:label "performers"@en .
+
+jz:influenced a owl:ObjectProperty ;
+    rdfs:label "influenced"@en .
+
+jz:influencedBy a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "influenced by"@en ;
+    rdfs:comment "Assert only when a cited source says so."@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Person ;
+    owl:inverseOf jz:influenced .
+
+jz:ledBy a owl:ObjectProperty ;
+    rdfs:label "led by"@en .
+
+jz:taught a owl:ObjectProperty ;
+    rdfs:label "taught or mentored"@en .
+
+jz:Agent a owl:Class ;
+    rdfs:label "Agent"@en ;
+    rdfs:comment "Anything that can perform or lead: a person or an ensemble."@en .
+
+jz:Ensemble a owl:Class ;
+    rdfs:label "Ensemble"@en ;
+    rdfs:subClassOf schema:MusicGroup,
+        jz:Agent .
+
+jz:Gig a owl:Class ;
+    rdfs:label "Gig"@en ;
+    rdfs:comment "One live show (a night or a run of nights) at one venue."@en ;
+    rdfs:subClassOf schema:MusicEvent .
+
+jz:Person a owl:Class ;
+    rdfs:label "Person"@en ;
+    rdfs:subClassOf foaf:Person,
+        schema:Person,
+        jz:Agent ;
+    owl:disjointWith jz:Ensemble .
+

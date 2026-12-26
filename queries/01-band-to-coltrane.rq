@@ -1,0 +1,13 @@
+# Who connects each member of the Dec 24, 2026 band to John Coltrane?
+# Two steps: band member -- played with --> X -- played with --> Coltrane.
+# playedWith is symmetric in the ontology, but each fact is stored once, so we follow it both ways.
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?player ?connector
+WHERE {
+  jz:gig-2026-12-24-smoke-coltrane-turre ^jz:performedAt ?p .
+  ?p (jz:playedWith|^jz:playedWith) ?x .
+  ?x (jz:playedWith|^jz:playedWith) jz:john-coltrane .
+  ?p rdfs:label ?player . ?x rdfs:label ?connector .
+}
+ORDER BY ?player ?connector

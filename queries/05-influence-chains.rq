@@ -1,0 +1,11 @@
+# Influence and teaching chains: who influenced or taught the people who influenced the band?
+# studiedWith is a subproperty of influencedBy; the path operator + follows chains of any length.
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?player ?ancestor
+WHERE {
+  jz:gig-2026-12-24-smoke-coltrane-turre ^jz:performedAt ?p .
+  ?p (jz:influencedBy|jz:studiedWith)+ ?a .
+  ?p rdfs:label ?player . ?a rdfs:label ?ancestor .
+}
+ORDER BY ?player ?ancestor

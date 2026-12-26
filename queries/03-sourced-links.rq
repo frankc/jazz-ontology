@@ -1,0 +1,16 @@
+# Every recorded link for Gerald Cannon, with the source that backs it.
+# Sources are attached to each statement with an OWL 2 axiom annotation.
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?relation ?other ?source
+WHERE {
+  ?ax a owl:Axiom ;
+      owl:annotatedSource jz:gerald-cannon ;
+      owl:annotatedProperty ?rel ;
+      owl:annotatedTarget ?o ;
+      jz:source ?s .
+  ?o rdfs:label ?other . ?s rdfs:label ?source .
+  BIND(STRAFTER(STR(?rel), "#") AS ?relation)
+}
+ORDER BY ?relation ?other

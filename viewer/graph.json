@@ -1,0 +1,6057 @@
+{
+ "meta": {
+  "generatedFrom": "ontology/jazz.ttl + data/*.ttl"
+ },
+ "sources": {
+  "aaj-smoke-dec-2024": {
+   "title": "All About Jazz: Smoke Jazz Club December 2024 schedule (12th annual Coltrane Festival)",
+   "url": "https://www.allaboutjazz.com/news/announcing-smoke-jazz-clubs-december-line-up-featuring-the-12th-annual-coltrane-festival-with-ravi-coltranes-smoke-debut-a-spectacular-new-years-eve-celebration-catherine-russell-and-sean-mason-and-more"
+  },
+  "aaj-walton-giant-steps": {
+   "title": "All About Jazz: Cedar Walton on Giant Steps",
+   "url": "https://www.allaboutjazz.com/news/cedar-walton-on-giant-steps/"
+  },
+  "francis-memory-carrington": {
+   "title": "Listener's account: saw Terri Lyne Carrington at Smoke on 6/21/26",
+   "url": "https://tickets.smokejazz.com/r/terri-lyne-carrington-quartet"
+  },
+  "francis-memory-mcbride": {
+   "title": "Listener's account: saw Christian McBride with Ursa Major at Blue Note NYC in the last six months",
+   "url": "https://donyc.com/events/2026/7/24/christian-mcbride-ursa-major-tickets"
+  },
+  "francis-memory-reed": {
+   "title": "Listener's account: 12/30/23 Eric Reed and Steve Turre at Smoke",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-ends-the-year-with-the-11th-annual-coltrane-festival-countdown-2024-new-years-eve-celebration-with-carla-cook-and-more"
+  },
+  "francis-memory-turre": {
+   "title": "Listener's account: saw Vincent Herring and Steve Turre on 12/30/24",
+   "url": "https://tickets.smokejazz.com/r/countdown-2025-coltrane-festival-steve-turre-with-the-vincent-herring-quintet-featuring-george-cables"
+  },
+  "francis-memory-xmas-2026": {
+   "title": "Listener's note: heard Steve Turre, Vincent Herring, Eric Scott Reed, Gerald Cannon and Willie Jones III at Smoke on Dec 24, 2026 (10 PM set)",
+   "url": "https://tickets.smokejazz.com/shows/13840?date=2026-12-24"
+  },
+  "francis-ticket-monk-2025": {
+   "title": "Listener's Smoke ticket (Fri Oct 10, 2025)",
+   "url": "https://tickets.smokejazz.com/shows/8375/2025-10-10"
+  },
+  "francis-ticket-sonny": {
+   "title": "Listener's Smoke ticket (Wed June 24, 2026)",
+   "url": "https://tickets.smokejazz.com/shows/11849/2026-06-24"
+  },
+  "francis-ticket-weiss": {
+   "title": "Listener's Smoke ticket (Wed Nov 22, 2023)",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-november-concert-schedule-including-three-virtuosic-trumpeters-nicholas-payton-david-weiss-and-jeremy-pelt"
+  },
+  "livenation-ursa-major-2026-07-26": {
+   "title": "Live Nation: Christian McBride & Ursa Major at Blue Note, Sun Jul 26, 2026, 8:00 PM",
+   "url": "https://www.livenation.com/event/rZ7HnEZ1AfqMaK/christian-mcbride-ursa-major"
+  },
+  "mato-mcbride-2026-07-23": {
+   "title": "ma.to: Christian McBride & Ursa Major, Blue Note New York, Thu Jul 23, 2026",
+   "url": "https://ma.to/event/christian-mcbride-ursa-major-23-jul-2026-2230"
+  },
+  "wiki-defrancesco": {
+   "title": "Wikipedia: Joey DeFrancesco",
+   "url": "https://en.wikipedia.org/wiki/Joey_DeFrancesco"
+  },
+  "aaj-claffy": {
+   "title": "All About Jazz: Alexander Claffy",
+   "url": "https://www.allaboutjazz.com/musicians/alexander-claffy"
+  },
+  "francis-memory-andys": {
+   "title": "Listener's account: at Andy's Jazz Club, Chicago, Oct 14, around 10 PM, piano player",
+   "url": "https://andysjazzclub.com/music-calendar/"
+  },
+  "francis-reservation-smoke-2019": {
+   "title": "Listener's Smoke reservation: Thursday, December 26, 2019 at 10:30 PM",
+   "url": "https://www.smokejazz.com"
+  },
+  "francis-ticket-rosnes": {
+   "title": "Listener's Smoke ticket (Fri Oct 9, 2026)",
+   "url": "https://tickets.smokejazz.com/r/monk-festival-renee-rosnes-quartet-moknks-sphere"
+  },
+  "md-allen": {
+   "title": "Modern Drummer (2016): Carl Allen, Learning From the Giants",
+   "url": "https://www.moderndrummer.com/2016/06/carl-allen-learning-giants/"
+  },
+  "pas-allen": {
+   "title": "Percussive Arts Society (2022): Impressions of Art Blakey, a conversation with Carl Allen",
+   "url": "https://pas.org/pas-blog/impressions-of-art-blakey-a-conversation-with-carl-allen/"
+  },
+  "tce-rosnes": {
+   "title": "The Canadian Encyclopedia: Renee Rosnes",
+   "url": "https://thecanadianencyclopedia.ca/en/article/renee-rosnes-emc"
+  },
+  "wiki-coltrane": {
+   "title": "Wikipedia: John Coltrane",
+   "url": "https://en.wikipedia.org/wiki/John_Coltrane"
+  },
+  "wiki-keystone3": {
+   "title": "Wikipedia: Keystone 3",
+   "url": "https://en.wikipedia.org/wiki/Keystone_3"
+  },
+  "wiki-turre-discography": {
+   "title": "Wikipedia: Steve Turre discography (sideman albums)",
+   "url": "https://en.wikipedia.org/wiki/Steve_Turre_discography"
+  },
+  "wm-1982-01-12": {
+   "title": "Wynton Marsalis tour archive: Keystone Korner, January 12, 1982",
+   "url": "https://wyntonmarsalis.org/tour/detail/15879"
+  },
+  "wm-archive": {
+   "title": "Wynton Marsalis tour archive: Art Blakey and the Jazz Messengers (Jun 1980 - Feb 1982)",
+   "url": "https://wyntonmarsalis.org/tour/archive/ensemble/art-blakey-and-the-jazz-messengers"
+  },
+  "aaj-henderson": {
+   "title": "All About Jazz: Tyler Henderson",
+   "url": "https://www.allaboutjazz.com/musicians/tyler-henderson"
+  },
+  "birdland-nov-2021": {
+   "title": "Birdland November 2021 schedule (Sun Nov 28: Arturo O'Farrill & the Afro Latin Jazz Orchestra, 8:30 & 10:30 PM)",
+   "url": "https://lydialiebman.com/index.php/2021/10/13/live-at-birdland-jazz-club-and-birdland-theater-november-2021/"
+  },
+  "bww-birdland-mar-2023": {
+   "title": "BroadwayWorld: Birdland March 2023 schedule (Sun Mar 12: Arturo O'Farrill & the Afro Latin Jazz Orchestra, 8:30 & 10:30 PM)",
+   "url": "https://broadwayworld.com/cabaret/article/Jane-Bunnett-and-Maqueque-Generation-Gap-Jazz-Orchestra-and-More-to-Play-Birdland-This-Month-20230305"
+  },
+  "enc-blakey": {
+   "title": "Encyclopedia.com: Blakey, Art 1919-1990",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/art-blakey"
+  },
+  "bww-smoke-may-2026": {
+   "title": "BroadwayWorld: Smoke Jazz Club May 2026 line-up (Luciana Souza trio, May 20-24)",
+   "url": "https://www.broadwayworld.com/article/Smoke-Jazz-Club-Reveals-May-Line-up-featuring-Miles-Davis-Centennial-Celebration-Billy-Childs-and-More-20260401"
+  },
+  "pianyc-ledonne-carter-2023-07-26": {
+   "title": "PIANYC: Mike LeDonne Trio featuring Ron Carter at Smoke, Wed July 26, 2023",
+   "url": "https://www.pianyc.net/event/mike-ledonne-trio-featuring-ron-carter-at-smoke-jazz-club/2023-07-26/"
+  },
+  "relix-scofield-2024": {
+   "title": "Relix: John Scofield Quartet at Blue Note New York (Nov 26-Dec 1, 2024)",
+   "url": "https://relix.com/news/detail/john-scofield-quartet-at-blue-note-new-york-a-photo-gallery/"
+  },
+  "smoke-2025-12-24": {
+   "title": "Smoke Jazz Club: Countdown 2026 Coltrane Festival III, Eddie Henderson plus the Vincent Herring Quintet feat. George Cables, Wed Dec 24, 2025",
+   "url": "https://tickets.smokejazz.com/shows/9098/2025-12-24"
+  },
+  "aaj-smoke-nov-2023": {
+   "title": "All About Jazz: Smoke Jazz Club November 2023 concert schedule (David Weiss Sextet, Nov 22)",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-november-concert-schedule-including-three-virtuosic-trumpeters-nicholas-payton-david-weiss-and-jeremy-pelt"
+  },
+  "blackpast-blakey": {
+   "title": "BlackPast: Art Blakey (1919-1990)",
+   "url": "https://new.blackpast.org/african-american-history/blakey-art-1919-1990"
+  },
+  "smoke-2025-04-19": {
+   "title": "Smoke Jazz Club: One for All featuring Special Guests, Jim Rotondi Celebration, Sat Apr 19, 2025",
+   "url": "https://tickets.smokejazz.com/shows/6258/2025-04-19"
+  },
+  "smoke-reed-payton-2024": {
+   "title": "Smoke Jazz Club: Countdown 2025 Coltrane Festival, Eric Scott Reed Quintet feat. Nicholas Payton & Eric Alexander, Dec 18-22, 2024",
+   "url": "https://tickets.smokejazz.com/r/countdown-2025-coltrane-festival-eric-scott-reed-quintet-feat-nicholas-payton-eric-alexander"
+  },
+  "smoke-rosnes-2026-10-09": {
+   "title": "Smoke Jazz Club: Monk Festival, Renee Rosnes Quartet \"Monk's Sphere\", Oct 9, 2026",
+   "url": "https://tickets.smokejazz.com/shows/13070/2026-10-09"
+  },
+  "wiki-orrin-evans": {
+   "title": "Wikipedia: Orrin Evans",
+   "url": "https://en.wikipedia.org/wiki/Orrin_Evans"
+  },
+  "wiki-turre": {
+   "title": "Wikipedia: Steve Turre",
+   "url": "https://en.wikipedia.org/wiki/Steve_Turre"
+  },
+  "aaj-smoke-jun-2023": {
+   "title": "All About Jazz: Smoke Jazz Club June 2023 line-up (George Coleman Quintet, Jun 1-4)",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-line-up-for-june-with-nea-jazz-master-george-coleman-vocal-great-mary-stallings-a-new-project-from-vincent-herring-an-album-release-by-orrin-evans-all-star-quintet-and-more"
+  },
+  "ucp-wong": {
+   "title": "UChicago Presents: David Wong, bass",
+   "url": "https://chicagopresents.uchicago.edu/people/david-wong-bass"
+  },
+  "wiki-blakey": {
+   "title": "Wikipedia: Art Blakey",
+   "url": "https://en.wikipedia.org/wiki/Art_Blakey"
+  },
+  "wm-1981-06-03": {
+   "title": "Wynton Marsalis tour archive: Keystone Korner, June 3, 1981",
+   "url": "https://wyntonmarsalis.org/tour/detail/19684"
+  },
+  "bww-smoke-dec-2023": {
+   "title": "BroadwayWorld: Smoke Jazz Club December 2023 schedule (Coltrane Festival Countdown 2024)",
+   "url": "https://www.broadwayworld.com/bwwclassical/article/SMOKE-Jazz-Club-Unveils-December-Schedule-Including-Coltrane-Festival-And-New-Years-Eve-Celebrations-20231102"
+  },
+  "donyc-ursa-major-2026-07-24": {
+   "title": "DoNYC: Christian McBride & Ursa Major at Blue Note, Jul 24, 2026",
+   "url": "https://donyc.com/events/2026/7/24/christian-mcbride-ursa-major-tickets"
+  },
+  "sfjazz-weiss": {
+   "title": "SFJAZZ: David Weiss Sextet (May 2026) bio",
+   "url": "https://www.sfjazz.org/tickets/productions/25-26/david-weiss-sextet/"
+  },
+  "wiki-benack": {
+   "title": "Wikipedia: Benny Benack III",
+   "url": "https://en.wikipedia.org/wiki/Benny_Benack_III"
+  },
+  "francis-memory-weiss": {
+   "title": "Listener's account: 11/22/23 at Smoke with David Weiss, Myron Walden, Ron Blake, Victor Gould",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-november-concert-schedule-including-three-virtuosic-trumpeters-nicholas-payton-david-weiss-and-jeremy-pelt"
+  },
+  "smoke-sonny-residency": {
+   "title": "Smoke Jazz Club: Celebrating Sonny residency page (June 24-28, 2026), with Eric Alexander bio",
+   "url": "https://tickets.smokejazz.com/r/celebrating-sonny-a-tribute-to-sonny-rollins-featuring-the-eric-alexander-quintet-with-special-guest-nicholas-payton"
+  },
+  "whirlwind-glover": {
+   "title": "Whirlwind Recordings: Nicole Glover",
+   "url": "https://www.whirlwindrecordings.com/nicole-glover/"
+  },
+  "aaj-rising": {
+   "title": "All About Jazz (2021): Rising Stars, Tyler Henderson and Summer Camargo",
+   "url": "https://www.allaboutjazz.com/rising-stars-pianist-tyler-henderson-and-trumpeter-summer-camargo"
+  },
+  "wbgo-benack": {
+   "title": "WBGO (2023): 'I was born in the swing' Benny Benack III interview",
+   "url": "https://www.wbgo.org/music/2023-07-03/i-was-born-in-the-swing-benny-benack-iii-on-his-lifelong-immersion-in-the-jazz-tradition"
+  },
+  "wiki-carrington": {
+   "title": "Wikipedia: Terri Lyne Carrington",
+   "url": "https://en.wikipedia.org/wiki/Terri_Lyne_Carrington"
+  },
+  "aaj-smoke-reopening-2022": {
+   "title": "All About Jazz: Smoke reopening schedule from Jul 21, 2022 (Bobby Watson Quartet Jul 28-31)",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-celebrates-its-highly-anticipated-reopening-and-expansion"
+  },
+  "smoke-coltrane-2026-12-24": {
+   "title": "Smoke Jazz Club: Countdown 2027 Coltrane Festival, Steve Turre with the Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed, Thu Dec 24, 2026",
+   "url": "https://tickets.smokejazz.com/shows/13840?date=2026-12-24"
+  },
+  "smoke-sonny-2026-06-24": {
+   "title": "Smoke Jazz Club: Celebrating Sonny, Eric Alexander Quintet with Nicholas Payton, June 24, 2026",
+   "url": "https://tickets.smokejazz.com/shows/11849/2026-06-24"
+  },
+  "umkc-allen": {
+   "title": "UMKC Conservatory: Carl Allen",
+   "url": "https://conservatory.umkc.edu/profiles/carl-allen.html"
+  },
+  "wbgo-glover": {
+   "title": "WBGO Jazz Night in America (2025): The fall and rise of saxophonist Nicole Glover",
+   "url": "https://www.wbgo.org/show/jazz-night-in-america/2025-10-17/the-fall-and-rise-of-saxophonist-nicole-glover"
+  },
+  "sjw-wong": {
+   "title": "Stanford Jazz Workshop faculty: David Wong",
+   "url": "https://stanfordjazz.org/faculty/david-wong/"
+  },
+  "smoke-carrington-2026-06-21": {
+   "title": "Smoke Jazz Club: Terri Lyne Carrington's New Standards 2, Sun June 21, 2026",
+   "url": "https://tickets.smokejazz.com/shows/11362/2026-06-21"
+  },
+  "smoke-coltrane-2026-poster": {
+   "title": "Smoke Jazz Club poster: Countdown 2027 Coltrane Festival, Dec 22-27, 2026 (transcribed; the poster itself is not included)",
+   "url": "https://tickets.smokejazz.com/shows/13840?date=2026-12-24"
+  },
+  "wiki-aldana": {
+   "title": "Wikipedia: Melissa Aldana",
+   "url": "https://en.wikipedia.org/wiki/Melissa_Aldana"
+  },
+  "smoke-monk-week1-2025-10-10": {
+   "title": "Smoke Jazz Club: Thelonious Monk Festival Week I, Fri Oct 10, 2025",
+   "url": "https://tickets.smokejazz.com/shows/8375/2025-10-10"
+  },
+  "wiki-wj3": {
+   "title": "Wikipedia: Willie Jones III",
+   "url": "https://en.wikipedia.org/wiki/Willie_Jones_III"
+  },
+  "wiki-herring": {
+   "title": "Wikipedia: Vincent Herring",
+   "url": "https://en.wikipedia.org/wiki/Vincent_Herring"
+  },
+  "wiki-shaw": {
+   "title": "Wikipedia: Jaleel Shaw",
+   "url": "https://en.wikipedia.org/wiki/Jaleel_Shaw"
+  },
+  "aaj-smoke-dec-2023": {
+   "title": "All About Jazz: Smoke Jazz Club December 2023 schedule (11th annual Coltrane Festival, 'Countdown 2024')",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-ends-the-year-with-the-11th-annual-coltrane-festival-countdown-2024-new-years-eve-celebration-with-carla-cook-and-more"
+  },
+  "smoke-coltrane-2024-12-30": {
+   "title": "Smoke Jazz Club: Countdown 2025 Coltrane Festival, Steve Turre with the Vincent Herring Quintet featuring George Cables (Dec 29-30, 2024)",
+   "url": "https://tickets.smokejazz.com/r/countdown-2025-coltrane-festival-steve-turre-with-the-vincent-herring-quintet-featuring-george-cables"
+  },
+  "wiki-reed": {
+   "title": "Wikipedia: Eric Reed (musician)",
+   "url": "https://en.wikipedia.org/wiki/Eric_Reed_(musician)"
+  },
+  "wiki-stewart": {
+   "title": "Wikipedia: Bill Stewart (musician)",
+   "url": "https://en.wikipedia.org/wiki/Bill_Stewart_(musician)"
+  },
+  "smoke-listing": {
+   "title": "Smoke Jazz Club listing for the Alexander Claffy quintet",
+   "url": "https://smokejazz.com"
+  },
+  "jma-claffy": {
+   "title": "Jazz Music Archives: Alexander Claffy",
+   "url": "https://www.jazzmusicarchives.com/artist/alexander-claffy"
+  },
+  "wiki-cannon": {
+   "title": "Wikipedia: Gerald L. Cannon",
+   "url": "https://en.wikipedia.org/wiki/Gerald_L._Cannon"
+  },
+  "wiki-rosnes": {
+   "title": "Wikipedia: Renee Rosnes",
+   "url": "https://en.wikipedia.org/wiki/Renee_Rosnes"
+  },
+  "francis-club-log": {
+   "title": "Listener's list of jazz club visits with show times (checked by the listener, Dec 26, 2026)",
+   "url": "https://w3id.org/francis/jazz"
+  }
+ },
+ "nodes": [
+  {
+   "id": "abbey-lincoln",
+   "type": "Person",
+   "label": "Abbey Lincoln"
+  },
+  {
+   "id": "al-foster",
+   "type": "Person",
+   "label": "Al Foster",
+   "seen": true,
+   "source": [
+    "aaj-smoke-dec-2023"
+   ]
+  },
+  {
+   "id": "alan-dawson",
+   "type": "Person",
+   "label": "Alan Dawson"
+  },
+  {
+   "id": "alexander-claffy",
+   "type": "Person",
+   "label": "Alexander Claffy",
+   "hometown": "Philadelphia area",
+   "nySince": "2011",
+   "seen": true,
+   "source": [
+    "jma-claffy",
+    "smoke-listing"
+   ]
+  },
+  {
+   "id": "art-blakey",
+   "type": "Person",
+   "label": "Art Blakey",
+   "hometown": "Pittsburgh, Pennsylvania",
+   "born": "1919-10-11",
+   "died": "1990-10-16",
+   "alsoKnownAs": "Abdullah Ibn Buhaina (\"Bu\")",
+   "backstory": "Raised in Pittsburgh; his mother died when he was an infant and his father had left (BlackPast, Encyclopedia.com). As a young teen he worked in a steel mill while playing piano in clubs at night (Encyclopedia.com; BlackPast dates the mill job to around 1932). He married as a teenager and was a father by about 15 (Encyclopedia.com; Wikipedia says he married Clarice Stewart while still a teen). He switched from piano to drums after hearing Erroll Garner (Encyclopedia.com). He went to New York in 1942 with Mary Lou Williams's band, then played with Fletcher Henderson and Billy Eckstine's orchestra (1944-47) (Wikipedia, Encyclopedia.com). Spent 1948-49 in West Africa and briefly converted to Islam, taking the name Abdullah Ibn Buhaina. Co-founded the Jazz Messengers with Horace Silver around 1954-55 and led it alone from 1956 until his death in 1990 (BlackPast, Encyclopedia.com).",
+   "source": [
+    "blackpast-blakey",
+    "enc-blakey",
+    "wiki-blakey"
+   ]
+  },
+  {
+   "id": "arturo-ofarrill",
+   "type": "Person",
+   "label": "Arturo O'Farrill"
+  },
+  {
+   "id": "arturo-sandoval",
+   "type": "Person",
+   "label": "Arturo Sandoval"
+  },
+  {
+   "id": "barry-harris",
+   "type": "Person",
+   "label": "Barry Harris"
+  },
+  {
+   "id": "ben-wolfe",
+   "type": "Person",
+   "label": "Ben Wolfe"
+  },
+  {
+   "id": "benny-benack-iii",
+   "type": "Person",
+   "label": "Benny Benack III",
+   "hometown": "Pittsburgh",
+   "born": "1990",
+   "seen": true,
+   "source": [
+    "wiki-benack"
+   ]
+  },
+  {
+   "id": "benny-carter",
+   "type": "Person",
+   "label": "Benny Carter"
+  },
+  {
+   "id": "benny-golson",
+   "type": "Person",
+   "label": "Benny Golson"
+  },
+  {
+   "id": "bill-charlap",
+   "type": "Person",
+   "label": "Bill Charlap"
+  },
+  {
+   "id": "bill-evans",
+   "type": "Person",
+   "label": "Bill Evans"
+  },
+  {
+   "id": "bill-pierce",
+   "type": "Person",
+   "label": "Bill Pierce"
+  },
+  {
+   "id": "bill-stewart",
+   "type": "Person",
+   "label": "Bill Stewart",
+   "hometown": "Des Moines, Iowa",
+   "born": "1966",
+   "seen": true,
+   "source": [
+    "wiki-stewart"
+   ]
+  },
+  {
+   "id": "billy-drummond",
+   "type": "Person",
+   "label": "Billy Drummond"
+  },
+  {
+   "id": "billy-eckstine",
+   "type": "Person",
+   "label": "Billy Eckstine"
+  },
+  {
+   "id": "blue-mitchell",
+   "type": "Person",
+   "label": "Blue Mitchell"
+  },
+  {
+   "id": "bob-stewart",
+   "type": "Person",
+   "label": "Bob Stewart (tuba)"
+  },
+  {
+   "id": "bobby-hutcherson",
+   "type": "Person",
+   "label": "Bobby Hutcherson"
+  },
+  {
+   "id": "bobby-watson",
+   "type": "Person",
+   "label": "Bobby Watson",
+   "seen": true
+  },
+  {
+   "id": "branford-marsalis",
+   "type": "Person",
+   "label": "Branford Marsalis"
+  },
+  {
+   "id": "bud-powell",
+   "type": "Person",
+   "label": "Bud Powell"
+  },
+  {
+   "id": "buster-williams",
+   "type": "Person",
+   "label": "Buster Williams",
+   "seen": true,
+   "source": [
+    "aaj-smoke-dec-2023"
+   ]
+  },
+  {
+   "id": "cannonball-adderley",
+   "type": "Person",
+   "label": "Cannonball Adderley"
+  },
+  {
+   "id": "carl-allen",
+   "type": "Person",
+   "label": "Carl Allen",
+   "hometown": "Milwaukee, Wisconsin",
+   "seen": true,
+   "source": [
+    "md-allen",
+    "pas-allen",
+    "smoke-rosnes-2026-10-09",
+    "umkc-allen"
+   ]
+  },
+  {
+   "id": "carlos-santana",
+   "type": "Person",
+   "label": "Carlos Santana"
+  },
+  {
+   "id": "caroline-davis",
+   "type": "Person",
+   "label": "Caroline Davis",
+   "seen": true,
+   "source": [
+    "smoke-carrington-2026-06-21"
+   ]
+  },
+  {
+   "id": "cassandra-wilson",
+   "type": "Person",
+   "label": "Cassandra Wilson"
+  },
+  {
+   "id": "cedar-walton",
+   "type": "Person",
+   "label": "Cedar Walton"
+  },
+  {
+   "id": "charles-fambrough",
+   "type": "Person",
+   "label": "Charles Fambrough"
+  },
+  {
+   "id": "charlie-parker",
+   "type": "Person",
+   "label": "Charlie Parker"
+  },
+  {
+   "id": "chico-pinheiro",
+   "type": "Person",
+   "label": "Chico Pinheiro"
+  },
+  {
+   "id": "chris-anderson",
+   "type": "Person",
+   "label": "Chris Anderson"
+  },
+  {
+   "id": "christian-mcbride",
+   "type": "Person",
+   "label": "Christian McBride",
+   "seen": true
+  },
+  {
+   "id": "christian-scott",
+   "type": "Person",
+   "label": "Christian Scott"
+  },
+  {
+   "id": "clare-fischer",
+   "type": "Person",
+   "label": "Clare Fischer"
+  },
+  {
+   "id": "clark-terry",
+   "type": "Person",
+   "label": "Clark Terry"
+  },
+  {
+   "id": "curtis-lundy",
+   "type": "Person",
+   "label": "Curtis Lundy"
+  },
+  {
+   "id": "cyrus-chestnut",
+   "type": "Person",
+   "label": "Cyrus Chestnut"
+  },
+  {
+   "id": "david-hazeltine",
+   "type": "Person",
+   "label": "David Hazeltine"
+  },
+  {
+   "id": "david-kikoski",
+   "type": "Person",
+   "label": "David Kikoski",
+   "seen": true,
+   "source": [
+    "smoke-sonny-2026-06-24"
+   ]
+  },
+  {
+   "id": "david-weiss",
+   "type": "Person",
+   "label": "David Weiss",
+   "hometown": "Queens, New York",
+   "note": "Began on keyboards at 10, trumpet at 13; studied at the University of North Texas.",
+   "seen": true,
+   "source": [
+    "aaj-smoke-nov-2023",
+    "sfjazz-weiss"
+   ]
+  },
+  {
+   "id": "david-wong",
+   "type": "Person",
+   "label": "David Wong",
+   "hometown": "New York City",
+   "seen": true,
+   "source": [
+    "sjw-wong",
+    "smoke-rosnes-2026-10-09",
+    "ucp-wong"
+   ]
+  },
+  {
+   "id": "dee-dee-bridgewater",
+   "type": "Person",
+   "label": "Dee Dee Bridgewater"
+  },
+  {
+   "id": "delfeayo-marsalis",
+   "type": "Person",
+   "label": "Delfeayo Marsalis"
+  },
+  {
+   "id": "dexter-gordon",
+   "type": "Person",
+   "label": "Dexter Gordon"
+  },
+  {
+   "id": "dezron-douglas",
+   "type": "Person",
+   "label": "Dezron Douglas"
+  },
+  {
+   "id": "diana-krall",
+   "type": "Person",
+   "label": "Diana Krall"
+  },
+  {
+   "id": "dizzy-gillespie",
+   "type": "Person",
+   "label": "Dizzy Gillespie"
+  },
+  {
+   "id": "don-braden",
+   "type": "Person",
+   "label": "Don Braden"
+  },
+  {
+   "id": "donald-brown",
+   "type": "Person",
+   "label": "Donald Brown"
+  },
+  {
+   "id": "donald-byrd",
+   "type": "Person",
+   "label": "Donald Byrd"
+  },
+  {
+   "id": "dwayne-burno",
+   "type": "Person",
+   "label": "Dwayne Burno"
+  },
+  {
+   "id": "earl-hines",
+   "type": "Person",
+   "label": "Earl Hines"
+  },
+  {
+   "id": "eddie-henderson",
+   "type": "Person",
+   "label": "Eddie Henderson",
+   "seen": true
+  },
+  {
+   "id": "eliot-zigmund",
+   "type": "Person",
+   "label": "Eliot Zigmund"
+  },
+  {
+   "id": "elvin-jones",
+   "type": "Person",
+   "label": "Elvin Jones"
+  },
+  {
+   "id": "ely-perlman",
+   "type": "Person",
+   "label": "Ely Perlman",
+   "seen": true,
+   "source": [
+    "donyc-ursa-major-2026-07-24"
+   ]
+  },
+  {
+   "id": "emmet-cohen",
+   "type": "Person",
+   "label": "Emmet Cohen"
+  },
+  {
+   "id": "eric-alexander",
+   "type": "Person",
+   "label": "Eric Alexander",
+   "seen": true
+  },
+  {
+   "id": "eric-reed",
+   "type": "Person",
+   "label": "Eric Reed",
+   "hometown": "Philadelphia; raised partly in Los Angeles",
+   "born": "1970-06-21",
+   "seen": true,
+   "source": [
+    "aaj-smoke-dec-2023",
+    "wiki-reed"
+   ]
+  },
+  {
+   "id": "erroll-garner",
+   "type": "Person",
+   "label": "Erroll Garner"
+  },
+  {
+   "id": "esperanza-spalding",
+   "type": "Person",
+   "label": "Esperanza Spalding"
+  },
+  {
+   "id": "fletcher-henderson",
+   "type": "Person",
+   "label": "Fletcher Henderson"
+  },
+  {
+   "id": "francis",
+   "type": "Person",
+   "label": "Francis",
+   "note": "listener"
+  },
+  {
+   "id": "freddie-cole",
+   "type": "Person",
+   "label": "Freddie Cole"
+  },
+  {
+   "id": "freddie-hubbard",
+   "type": "Person",
+   "label": "Freddie Hubbard"
+  },
+  {
+   "id": "george-cables",
+   "type": "Person",
+   "label": "George Cables",
+   "seen": true,
+   "source": [
+    "smoke-coltrane-2024-12-30"
+   ]
+  },
+  {
+   "id": "george-coleman",
+   "type": "Person",
+   "label": "George Coleman"
+  },
+  {
+   "id": "george-coleman-jr",
+   "type": "Person",
+   "label": "George Coleman Jr."
+  },
+  {
+   "id": "george-colligan",
+   "type": "Person",
+   "label": "George Colligan"
+  },
+  {
+   "id": "george-garzone",
+   "type": "Person",
+   "label": "George Garzone"
+  },
+  {
+   "id": "gerald-cannon",
+   "type": "Person",
+   "label": "Gerald Cannon",
+   "hometown": "Racine, Wisconsin",
+   "born": "1958-03-15",
+   "seen": true,
+   "source": [
+    "smoke-coltrane-2026-12-24",
+    "wiki-cannon"
+   ]
+  },
+  {
+   "id": "geri-allen",
+   "type": "Person",
+   "label": "Geri Allen"
+  },
+  {
+   "id": "greg-osby",
+   "type": "Person",
+   "label": "Greg Osby"
+  },
+  {
+   "id": "gregg-august",
+   "type": "Person",
+   "label": "Gregg August"
+  },
+  {
+   "id": "hank-jones",
+   "type": "Person",
+   "label": "Hank Jones"
+  },
+  {
+   "id": "hannibal-peterson",
+   "type": "Person",
+   "label": "Hannibal Peterson"
+  },
+  {
+   "id": "harold-mabern",
+   "type": "Person",
+   "label": "Harold Mabern",
+   "seen": true
+  },
+  {
+   "id": "herbie-hancock",
+   "type": "Person",
+   "label": "Herbie Hancock"
+  },
+  {
+   "id": "horace-silver",
+   "type": "Person",
+   "label": "Horace Silver"
+  },
+  {
+   "id": "jack-dejohnette",
+   "type": "Person",
+   "label": "Jack DeJohnette"
+  },
+  {
+   "id": "jaki-byard",
+   "type": "Person",
+   "label": "Jaki Byard"
+  },
+  {
+   "id": "jaleel-shaw",
+   "type": "Person",
+   "label": "Jaleel Shaw",
+   "hometown": "Philadelphia",
+   "born": "1978",
+   "seen": true,
+   "source": [
+    "wiki-shaw"
+   ]
+  },
+  {
+   "id": "james-moody",
+   "type": "Person",
+   "label": "James Moody"
+  },
+  {
+   "id": "james-williams",
+   "type": "Person",
+   "label": "James Williams"
+  },
+  {
+   "id": "jeremy-pelt",
+   "type": "Person",
+   "label": "Jeremy Pelt",
+   "seen": true,
+   "source": [
+    "aaj-smoke-dec-2023"
+   ]
+  },
+  {
+   "id": "jimmy-heath",
+   "type": "Person",
+   "label": "Jimmy Heath"
+  },
+  {
+   "id": "jimmy-smith",
+   "type": "Person",
+   "label": "Jimmy Smith"
+  },
+  {
+   "id": "jj-johnson",
+   "type": "Person",
+   "label": "J.J. Johnson"
+  },
+  {
+   "id": "joe-farnsworth",
+   "type": "Person",
+   "label": "Joe Farnsworth",
+   "seen": true,
+   "source": [
+    "smoke-coltrane-2024-12-30"
+   ]
+  },
+  {
+   "id": "joe-henderson",
+   "type": "Person",
+   "label": "Joe Henderson"
+  },
+  {
+   "id": "joe-lovano",
+   "type": "Person",
+   "label": "Joe Lovano"
+  },
+  {
+   "id": "joey-defrancesco",
+   "type": "Person",
+   "label": "Joey DeFrancesco",
+   "died": "2022-08-25",
+   "source": [
+    "wiki-defrancesco"
+   ]
+  },
+  {
+   "id": "john-clayton",
+   "type": "Person",
+   "label": "John Clayton"
+  },
+  {
+   "id": "john-coltrane",
+   "type": "Person",
+   "label": "John Coltrane"
+  },
+  {
+   "id": "john-scofield",
+   "type": "Person",
+   "label": "John Scofield",
+   "seen": true
+  },
+  {
+   "id": "john-webber",
+   "type": "Person",
+   "label": "John Webber"
+  },
+  {
+   "id": "johnny-oneal",
+   "type": "Person",
+   "label": "Johnny O'Neal"
+  },
+  {
+   "id": "jon-faddis",
+   "type": "Person",
+   "label": "Jon Faddis"
+  },
+  {
+   "id": "kenny-barron",
+   "type": "Person",
+   "label": "Kenny Barron"
+  },
+  {
+   "id": "kenny-garrett",
+   "type": "Person",
+   "label": "Kenny Garrett"
+  },
+  {
+   "id": "kurt-rosenwinkel",
+   "type": "Person",
+   "label": "Kurt Rosenwinkel"
+  },
+  {
+   "id": "larry-goldings",
+   "type": "Person",
+   "label": "Larry Goldings"
+  },
+  {
+   "id": "lee-morgan",
+   "type": "Person",
+   "label": "Lee Morgan"
+  },
+  {
+   "id": "lionel-hampton",
+   "type": "Person",
+   "label": "Lionel Hampton"
+  },
+  {
+   "id": "louis-hayes",
+   "type": "Person",
+   "label": "Louis Hayes"
+  },
+  {
+   "id": "luciana-souza",
+   "type": "Person",
+   "label": "Luciana Souza"
+  },
+  {
+   "id": "maceo-parker",
+   "type": "Person",
+   "label": "Maceo Parker"
+  },
+  {
+   "id": "mary-lou-williams",
+   "type": "Person",
+   "label": "Mary Lou Williams"
+  },
+  {
+   "id": "matt-brewer",
+   "type": "Person",
+   "label": "Matt Brewer",
+   "seen": true,
+   "source": [
+    "smoke-carrington-2026-06-21"
+   ]
+  },
+  {
+   "id": "matthew-stevens",
+   "type": "Person",
+   "label": "Matthew Stevens",
+   "seen": true,
+   "source": [
+    "smoke-carrington-2026-06-21"
+   ]
+  },
+  {
+   "id": "mccoy-tyner",
+   "type": "Person",
+   "label": "McCoy Tyner"
+  },
+  {
+   "id": "melissa-aldana",
+   "type": "Person",
+   "label": "Melissa Aldana",
+   "hometown": "Santiago, Chile",
+   "born": "1988-12-03",
+   "note": "2013: first woman, first South American and youngest winner of the Thelonious Monk International Jazz Saxophone Competition.",
+   "seen": true,
+   "source": [
+    "smoke-monk-week1-2025-10-10",
+    "wiki-aldana"
+   ]
+  },
+  {
+   "id": "michael-brecker",
+   "type": "Person",
+   "label": "Michael Brecker"
+  },
+  {
+   "id": "michael-king",
+   "type": "Person",
+   "label": "Michael King",
+   "seen": true,
+   "source": [
+    "donyc-ursa-major-2026-07-24"
+   ]
+  },
+  {
+   "id": "mike-ledonne",
+   "type": "Person",
+   "label": "Mike LeDonne"
+  },
+  {
+   "id": "miles-davis",
+   "type": "Person",
+   "label": "Miles Davis"
+  },
+  {
+   "id": "milt-hinton",
+   "type": "Person",
+   "label": "Milt Hinton"
+  },
+  {
+   "id": "milt-jackson",
+   "type": "Person",
+   "label": "Milt Jackson"
+  },
+  {
+   "id": "mulgrew-miller",
+   "type": "Person",
+   "label": "Mulgrew Miller"
+  },
+  {
+   "id": "myron-walden",
+   "type": "Person",
+   "label": "Myron Walden",
+   "seen": true,
+   "source": [
+    "francis-memory-weiss"
+   ]
+  },
+  {
+   "id": "nat-adderley",
+   "type": "Person",
+   "label": "Nat Adderley"
+  },
+  {
+   "id": "nicholas-payton",
+   "type": "Person",
+   "label": "Nicholas Payton",
+   "seen": true,
+   "source": [
+    "smoke-sonny-2026-06-24"
+   ]
+  },
+  {
+   "id": "nicolas-bearde",
+   "type": "Person",
+   "label": "Nicolas Bearde"
+  },
+  {
+   "id": "nicole-glover",
+   "type": "Person",
+   "label": "Nicole Glover",
+   "seen": true,
+   "source": [
+    "smoke-rosnes-2026-10-09",
+    "wbgo-glover",
+    "whirlwind-glover"
+   ]
+  },
+  {
+   "id": "orrin-evans",
+   "type": "Person",
+   "label": "Orrin Evans",
+   "hometown": "Born in Trenton, NJ; raised in Philadelphia",
+   "born": "1975-03-28",
+   "seen": true,
+   "source": [
+    "wiki-orrin-evans"
+   ]
+  },
+  {
+   "id": "pat-martino",
+   "type": "Person",
+   "label": "Pat Martino"
+  },
+  {
+   "id": "peter-bernstein",
+   "type": "Person",
+   "label": "Peter Bernstein"
+  },
+  {
+   "id": "peter-washington",
+   "type": "Person",
+   "label": "Peter Washington"
+  },
+  {
+   "id": "rahsaan-roland-kirk",
+   "type": "Person",
+   "label": "Rahsaan Roland Kirk"
+  },
+  {
+   "id": "ralph-peterson",
+   "type": "Person",
+   "label": "Ralph Peterson"
+  },
+  {
+   "id": "randy-brecker",
+   "type": "Person",
+   "label": "Randy Brecker"
+  },
+  {
+   "id": "ray-brown",
+   "type": "Person",
+   "label": "Ray Brown"
+  },
+  {
+   "id": "ray-charles",
+   "type": "Person",
+   "label": "Ray Charles"
+  },
+  {
+   "id": "renee-rosnes",
+   "type": "Person",
+   "label": "Renee Rosnes",
+   "hometown": "Born in Regina, Saskatchewan; raised in North Vancouver, BC",
+   "born": "1962-03-24",
+   "seen": true,
+   "source": [
+    "smoke-rosnes-2026-10-09",
+    "tce-rosnes",
+    "wiki-rosnes"
+   ]
+  },
+  {
+   "id": "robert-hurst",
+   "type": "Person",
+   "label": "Robert Hurst",
+   "seen": true,
+   "source": [
+    "smoke-monk-week1-2025-10-10"
+   ]
+  },
+  {
+   "id": "rogerio-boccato",
+   "type": "Person",
+   "label": "Rogério Boccato"
+  },
+  {
+   "id": "ron-blake",
+   "type": "Person",
+   "label": "Ron Blake",
+   "confidence": "inferred",
+   "seen": true,
+   "source": [
+    "francis-memory-weiss"
+   ]
+  },
+  {
+   "id": "ron-carter",
+   "type": "Person",
+   "label": "Ron Carter"
+  },
+  {
+   "id": "roy-hargrove",
+   "type": "Person",
+   "label": "Roy Hargrove"
+  },
+  {
+   "id": "roy-haynes",
+   "type": "Person",
+   "label": "Roy Haynes"
+  },
+  {
+   "id": "rufus-reid",
+   "type": "Person",
+   "label": "Rufus Reid"
+  },
+  {
+   "id": "russell-malone",
+   "type": "Person",
+   "label": "Russell Malone"
+  },
+  {
+   "id": "sam-jones",
+   "type": "Person",
+   "label": "Sam Jones"
+  },
+  {
+   "id": "savannah-harris",
+   "type": "Person",
+   "label": "Savannah Harris",
+   "seen": true,
+   "source": [
+    "donyc-ursa-major-2026-07-24"
+   ]
+  },
+  {
+   "id": "sean-jones",
+   "type": "Person",
+   "label": "Sean Jones"
+  },
+  {
+   "id": "sonny-rollins",
+   "type": "Person",
+   "label": "Sonny Rollins"
+  },
+  {
+   "id": "stan-getz",
+   "type": "Person",
+   "label": "Stan Getz"
+  },
+  {
+   "id": "stanley-turrentine",
+   "type": "Person",
+   "label": "Stanley Turrentine"
+  },
+  {
+   "id": "steve-davis",
+   "type": "Person",
+   "label": "Steve Davis"
+  },
+  {
+   "id": "steve-turre",
+   "type": "Person",
+   "label": "Steve Turre",
+   "hometown": "Omaha, Nebraska",
+   "born": "1948-09-12",
+   "seen": true,
+   "source": [
+    "smoke-coltrane-2024-12-30",
+    "wiki-turre"
+   ]
+  },
+  {
+   "id": "tadataka-unno",
+   "type": "Person",
+   "label": "Tadataka Unno"
+  },
+  {
+   "id": "terri-lyne-carrington",
+   "type": "Person",
+   "label": "Terri Lyne Carrington",
+   "hometown": "Medford, Massachusetts",
+   "born": "1965-08-04",
+   "note": "NEA Jazz Master (2021); Grammy for Money Jungle (2013).",
+   "seen": true,
+   "source": [
+    "smoke-monk-week1-2025-10-10",
+    "wiki-carrington"
+   ]
+  },
+  {
+   "id": "thelonious-monk",
+   "type": "Person",
+   "label": "Thelonious Monk"
+  },
+  {
+   "id": "tia-fuller",
+   "type": "Person",
+   "label": "Tia Fuller"
+  },
+  {
+   "id": "tootie-heath",
+   "type": "Person",
+   "label": "Albert \"Tootie\" Heath"
+  },
+  {
+   "id": "tyler-henderson",
+   "type": "Person",
+   "label": "Tyler Henderson",
+   "hometown": "Oneonta, NY (raised partly in Houston)",
+   "seen": true,
+   "source": [
+    "aaj-henderson"
+   ]
+  },
+  {
+   "id": "ulysses-owens-jr",
+   "type": "Person",
+   "label": "Ulysses Owens Jr."
+  },
+  {
+   "id": "vicente-archer",
+   "type": "Person",
+   "label": "Vicente Archer"
+  },
+  {
+   "id": "victor-gould",
+   "type": "Person",
+   "label": "Victor Gould",
+   "seen": true,
+   "source": [
+    "francis-memory-weiss"
+   ]
+  },
+  {
+   "id": "victor-jones",
+   "type": "Person",
+   "label": "Victor Jones"
+  },
+  {
+   "id": "vincent-herring",
+   "type": "Person",
+   "label": "Vincent Herring",
+   "hometown": "Born in Hopkinsville, Kentucky; studied in Vallejo, California",
+   "born": "1964-11-19",
+   "seen": true,
+   "source": [
+    "smoke-coltrane-2024-12-30",
+    "wiki-herring"
+   ]
+  },
+  {
+   "id": "wallace-roney",
+   "type": "Person",
+   "label": "Wallace Roney"
+  },
+  {
+   "id": "wayne-escoffery",
+   "type": "Person",
+   "label": "Wayne Escoffery",
+   "seen": true,
+   "source": [
+    "aaj-smoke-dec-2023"
+   ]
+  },
+  {
+   "id": "wayne-shorter",
+   "type": "Person",
+   "label": "Wayne Shorter"
+  },
+  {
+   "id": "willie-jones-iii",
+   "type": "Person",
+   "label": "Willie Jones III",
+   "hometown": "Los Angeles, California",
+   "born": "1968-06-08",
+   "seen": true,
+   "source": [
+    "smoke-coltrane-2026-12-24",
+    "wiki-wj3"
+   ]
+  },
+  {
+   "id": "woody-shaw",
+   "type": "Person",
+   "label": "Woody Shaw"
+  },
+  {
+   "id": "wycliffe-gordon",
+   "type": "Person",
+   "label": "Wycliffe Gordon"
+  },
+  {
+   "id": "wynton-marsalis",
+   "type": "Person",
+   "label": "Wynton Marsalis"
+  },
+  {
+   "id": "yasushi-nakamura",
+   "type": "Person",
+   "label": "Yasushi Nakamura",
+   "seen": true,
+   "source": [
+    "smoke-coltrane-2024-12-30"
+   ]
+  },
+  {
+   "id": "afro-latin-jazz-orchestra",
+   "type": "Ensemble",
+   "label": "Arturo O'Farrill & the Afro Latin Jazz Orchestra"
+  },
+  {
+   "id": "alexander-quintet-2026",
+   "type": "Ensemble",
+   "label": "Eric Alexander Quintet with Nicholas Payton (June 2026)"
+  },
+  {
+   "id": "artemis",
+   "type": "Ensemble",
+   "label": "Artemis"
+  },
+  {
+   "id": "billy-eckstine-orchestra",
+   "type": "Ensemble",
+   "label": "Billy Eckstine Orchestra"
+  },
+  {
+   "id": "black-note",
+   "type": "Ensemble",
+   "label": "Black Note"
+  },
+  {
+   "id": "cannonball-legacy-band",
+   "type": "Ensemble",
+   "label": "Cannonball Adderley Legacy Band"
+  },
+  {
+   "id": "claffy-quintet-2026",
+   "type": "Ensemble",
+   "label": "Alexander Claffy Quintet (Nov 2026 lineup)"
+  },
+  {
+   "id": "countdown-quartet-2026",
+   "type": "Ensemble",
+   "label": "Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed (Dec 2026)"
+  },
+  {
+   "id": "david-weiss-sextet",
+   "type": "Ensemble",
+   "label": "David Weiss Sextet"
+  },
+  {
+   "id": "elvin-jones-band",
+   "type": "Ensemble",
+   "label": "Elvin Jones band"
+  },
+  {
+   "id": "evans-quartet-2025",
+   "type": "Ensemble",
+   "label": "Orrin Evans Quartet, Monk Festival (Oct 2025)"
+  },
+  {
+   "id": "goldings-bernstein-stewart",
+   "type": "Ensemble",
+   "label": "Goldings / Bernstein / Stewart trio"
+  },
+  {
+   "id": "heath-brothers",
+   "type": "Ensemble",
+   "label": "The Heath Brothers"
+  },
+  {
+   "id": "heavy-hitters",
+   "type": "Ensemble",
+   "label": "The Heavy Hitters"
+  },
+  {
+   "id": "herring-quintet-2024",
+   "type": "Ensemble",
+   "label": "Steve Turre with the Vincent Herring Quintet featuring George Cables (Dec 2024)"
+  },
+  {
+   "id": "inside-straight",
+   "type": "Ensemble",
+   "label": "Christian McBride's Inside Straight"
+  },
+  {
+   "id": "jazz-messengers",
+   "type": "Ensemble",
+   "label": "Art Blakey and the Jazz Messengers"
+  },
+  {
+   "id": "jlco",
+   "type": "Ensemble",
+   "label": "Jazz at Lincoln Center Orchestra"
+  },
+  {
+   "id": "ledonne-trio-2023",
+   "type": "Ensemble",
+   "label": "Mike LeDonne Trio featuring Ron Carter (July 2023)"
+  },
+  {
+   "id": "mccoy-tyner-trio",
+   "type": "Ensemble",
+   "label": "McCoy Tyner Trio"
+  },
+  {
+   "id": "milestones-sextet-2023",
+   "type": "Ensemble",
+   "label": "Coltrane Festival Milestones Sextet III (Dec 2023)"
+  },
+  {
+   "id": "mingus-big-band",
+   "type": "Ensemble",
+   "label": "Mingus Big Band"
+  },
+  {
+   "id": "new-jazz-composers-octet",
+   "type": "Ensemble",
+   "label": "New Jazz Composers Octet"
+  },
+  {
+   "id": "new-standards-2",
+   "type": "Ensemble",
+   "label": "Terri Lyne Carrington's New Standards 2"
+  },
+  {
+   "id": "one-for-all",
+   "type": "Ensemble",
+   "label": "One for All"
+  },
+  {
+   "id": "point-of-departure",
+   "type": "Ensemble",
+   "label": "Point of Departure"
+  },
+  {
+   "id": "ron-carter-foursight",
+   "type": "Ensemble",
+   "label": "Ron Carter's Foursight"
+  },
+  {
+   "id": "rosnes-quartet-2026",
+   "type": "Ensemble",
+   "label": "Renee Rosnes Quartet (Oct 2026 lineup)"
+  },
+  {
+   "id": "roy-hargrove-quintet",
+   "type": "Ensemble",
+   "label": "Roy Hargrove Quintet"
+  },
+  {
+   "id": "roy-haynes-band",
+   "type": "Ensemble",
+   "label": "Roy Haynes band"
+  },
+  {
+   "id": "sanctified-shells",
+   "type": "Ensemble",
+   "label": "Sanctified Shells"
+  },
+  {
+   "id": "scofield-quartet",
+   "type": "Ensemble",
+   "label": "John Scofield Quartet"
+  },
+  {
+   "id": "sfjazz-collective",
+   "type": "Ensemble",
+   "label": "SFJAZZ Collective"
+  },
+  {
+   "id": "snl-band",
+   "type": "Ensemble",
+   "label": "Saturday Night Live house band"
+  },
+  {
+   "id": "the-bad-plus",
+   "type": "Ensemble",
+   "label": "The Bad Plus"
+  },
+  {
+   "id": "the-cookers",
+   "type": "Ensemble",
+   "label": "The Cookers"
+  },
+  {
+   "id": "ursa-major",
+   "type": "Ensemble",
+   "label": "Christian McBride's Ursa Major"
+  },
+  {
+   "id": "wynton-septet",
+   "type": "Ensemble",
+   "label": "Wynton Marsalis Septet"
+  },
+  {
+   "id": "alto-sax",
+   "type": "Instrument",
+   "label": "Alto saxophone"
+  },
+  {
+   "id": "bass",
+   "type": "Instrument",
+   "label": "Bass"
+  },
+  {
+   "id": "drums",
+   "type": "Instrument",
+   "label": "Drums"
+  },
+  {
+   "id": "guitar",
+   "type": "Instrument",
+   "label": "Guitar"
+  },
+  {
+   "id": "keyboards",
+   "type": "Instrument",
+   "label": "Keyboards"
+  },
+  {
+   "id": "organ",
+   "type": "Instrument",
+   "label": "Hammond organ"
+  },
+  {
+   "id": "percussion",
+   "type": "Instrument",
+   "label": "Percussion"
+  },
+  {
+   "id": "piano",
+   "type": "Instrument",
+   "label": "Piano"
+  },
+  {
+   "id": "seashells",
+   "type": "Instrument",
+   "label": "Seashells"
+  },
+  {
+   "id": "tenor-sax",
+   "type": "Instrument",
+   "label": "Tenor saxophone"
+  },
+  {
+   "id": "trombone",
+   "type": "Instrument",
+   "label": "Trombone"
+  },
+  {
+   "id": "trumpet",
+   "type": "Instrument",
+   "label": "Trumpet"
+  },
+  {
+   "id": "vocals",
+   "type": "Instrument",
+   "label": "Vocals"
+  },
+  {
+   "id": "gig-2016-12-22-smoke-mabern",
+   "type": "Gig",
+   "label": "Harold Mabern and Eric Alexander at Smoke",
+   "date": "2016-12-22",
+   "note": "Photo at 11:37 PM, so a late set (inferred); no dated listing found",
+   "source": [
+    "francis-club-log"
+   ],
+   "sortKey": "2016-12-22"
+  },
+  {
+   "id": "gig-2019-12-26-smoke",
+   "type": "Gig",
+   "label": "Late set at Smoke (band to identify; attendance confirmed, no photos)",
+   "date": "2019-12-26",
+   "source": [
+    "francis-reservation-smoke-2019"
+   ],
+   "sortKey": "2019-12-26"
+  },
+  {
+   "id": "gig-2021-11-28-birdland-ofarrill",
+   "type": "Gig",
+   "label": "Arturo O'Farrill & the Afro Latin Jazz Orchestra at Birdland",
+   "date": "2021-11-28",
+   "note": "Photo at 11:31 PM, so the 10:30 PM set (inferred)",
+   "source": [
+    "birdland-nov-2021",
+    "francis-club-log"
+   ],
+   "sortKey": "2021-11-28"
+  },
+  {
+   "id": "gig-2022-06-17-smoke-pelt",
+   "type": "Gig",
+   "label": "Jeremy Pelt and Joe Farnsworth at Smoke",
+   "date": "2022-06-17",
+   "note": "Photo at 9:23 PM showing the Smoke logo, Jeremy Pelt (trumpet) and Joe Farnsworth (drums). No listing found: published schedules have Smoke reopening on Jul 21, 2022 after renovation. The listener is sure of the photo's date and believes Smoke opened early.",
+   "source": [
+    "francis-club-log"
+   ],
+   "sortKey": "2022-06-17"
+  },
+  {
+   "id": "gig-2022-07-29-smoke-watson",
+   "type": "Gig",
+   "label": "Bobby Watson Quartet at Smoke",
+   "date": "2022-07-29",
+   "note": "Photo at 9:51 PM, so the 9 PM set (inferred)",
+   "source": [
+    "aaj-smoke-reopening-2022",
+    "francis-club-log"
+   ],
+   "sortKey": "2022-07-29"
+  },
+  {
+   "id": "gig-2022-07-30-smoke-watson",
+   "type": "Gig",
+   "label": "Bobby Watson Quartet at Smoke",
+   "date": "2022-07-30",
+   "note": "Photo at 11:29 PM, so the 10:30 PM set (inferred)",
+   "source": [
+    "aaj-smoke-reopening-2022",
+    "francis-club-log"
+   ],
+   "sortKey": "2022-07-30"
+  },
+  {
+   "id": "gig-2022-12-06-mezzrow-farnsworth",
+   "type": "Gig",
+   "label": "Joe Farnsworth at Mezzrow",
+   "date": "2022-12-06",
+   "note": "Date from the photo log; no lineup listing found",
+   "source": [
+    "francis-club-log"
+   ],
+   "sortKey": "2022-12-06"
+  },
+  {
+   "id": "gig-2023-03-12-birdland-ofarrill",
+   "type": "Gig",
+   "label": "Arturo O'Farrill & the Afro Latin Jazz Orchestra at Birdland",
+   "date": "2023-03-12",
+   "note": "Photo at 9 PM, during the 8:30 PM main-room set; the listener confirms it was Arturo O'Farrill's big band.",
+   "source": [
+    "bww-birdland-mar-2023",
+    "francis-club-log"
+   ],
+   "sortKey": "2023-03-12"
+  },
+  {
+   "id": "gig-2023-06-01-smoke-coleman",
+   "type": "Gig",
+   "label": "George Coleman Quintet at Smoke",
+   "date": "2023-06-01",
+   "note": "Thu Jun 1, 2023, the first night of a Jun 1-4 run. Date and Coleman with Peter Bernstein from the listener's photo; the rest of the quintet from the club's June 2023 schedule.",
+   "source": [
+    "aaj-smoke-jun-2023",
+    "francis-club-log"
+   ],
+   "sortKey": "2023-06-01"
+  },
+  {
+   "id": "gig-2023-11-22-smoke-weiss",
+   "type": "Gig",
+   "label": "David Weiss Sextet at Smoke",
+   "date": "2023-11-22",
+   "source": [
+    "aaj-smoke-nov-2023"
+   ],
+   "sortKey": "2023-11-22"
+  },
+  {
+   "id": "gig-2023-12-28-smoke-henderson",
+   "type": "Gig",
+   "label": "Coltrane Festival Countdown 2024, Sextet II \"Blue Train\" with Eddie Henderson & Steve Davis at Smoke",
+   "date": "2023-12-28",
+   "note": "Photo at 11:27 PM, so the 10:30 PM set (inferred). Separate from the Dec 30, 2023 show; the listener attended both.",
+   "source": [
+    "bww-smoke-dec-2023",
+    "francis-club-log"
+   ],
+   "sortKey": "2023-12-28"
+  },
+  {
+   "id": "gig-2023-12-30-smoke-coltrane-milestones",
+   "type": "Gig",
+   "label": "Coltrane Festival: Milestones Sextet III with Buster Williams & Al Foster at Smoke",
+   "date": "2023-12-30",
+   "source": [
+    "aaj-smoke-dec-2023"
+   ],
+   "sortKey": "2023-12-30"
+  },
+  {
+   "id": "gig-2024-12-01-blue-scofield",
+   "type": "Gig",
+   "label": "John Scofield Quartet with Nicholas Payton at the Blue Note",
+   "date": "2024-12-01",
+   "note": "Photo at 8:18 PM, so the 8 PM set (inferred)",
+   "source": [
+    "francis-club-log",
+    "relix-scofield-2024"
+   ],
+   "sortKey": "2024-12-01"
+  },
+  {
+   "id": "gig-2024-12-20-smoke-payton",
+   "type": "Gig",
+   "label": "Countdown 2025 Coltrane Festival: Eric Scott Reed Quintet feat. Nicholas Payton & Eric Alexander at Smoke",
+   "date": "2024-12-20",
+   "note": "Photo at 11:36 PM, so a late set (inferred); the listing names only 7 and 9 PM shows",
+   "source": [
+    "francis-club-log",
+    "smoke-reed-payton-2024"
+   ],
+   "sortKey": "2024-12-20"
+  },
+  {
+   "id": "gig-2024-12-30-smoke-coltrane-turre",
+   "type": "Gig",
+   "label": "Coltrane Festival: Steve Turre with the Vincent Herring Quintet featuring George Cables at Smoke",
+   "date": "2024-12-30",
+   "sets": 2,
+   "note": "Part of Smoke's 12th annual Coltrane Festival, 'Countdown 2025' (this booking Dec 29-30, 2024). Sets at 7 and 9 PM; the listener confirms the 10 PM set (photo at 10:50 PM).",
+   "source": [
+    "aaj-smoke-dec-2024",
+    "smoke-coltrane-2024-12-30"
+   ],
+   "sortKey": "2024-12-30"
+  },
+  {
+   "id": "gig-2025-04-19-smoke-henderson",
+   "type": "Gig",
+   "label": "One for All with special guests: Jim Rotondi Celebration at Smoke",
+   "date": "2025-04-19",
+   "note": "Photo at 11:24 PM, so the 10:30 PM set, when Eddie Henderson played (inferred)",
+   "source": [
+    "francis-club-log",
+    "smoke-2025-04-19"
+   ],
+   "sortKey": "2025-04-19"
+  },
+  {
+   "id": "gig-2025-10-10-smoke-monk-evans",
+   "type": "Gig",
+   "label": "Monk Festival Week I: Orrin Evans, Melissa Aldana, Robert Hurst & Terri Lyne Carrington at Smoke",
+   "date": "2025-10-10",
+   "sets": 3,
+   "source": [
+    "smoke-monk-week1-2025-10-10"
+   ],
+   "sortKey": "2025-10-10"
+  },
+  {
+   "id": "gig-2025-12-24-smoke-herring",
+   "type": "Gig",
+   "label": "Countdown 2026 Coltrane Festival III: Eddie Henderson plus the Vincent Herring Quintet feat. George Cables at Smoke",
+   "date": "2025-12-24",
+   "note": "Photo at 7 PM exactly, which fits the start of the 7 PM set (inferred)",
+   "source": [
+    "francis-club-log",
+    "smoke-2025-12-24"
+   ],
+   "sortKey": "2025-12-24"
+  },
+  {
+   "id": "gig-2026-05-23-smoke-souza",
+   "type": "Gig",
+   "label": "Luciana Souza Trio at Smoke",
+   "date": "2026-05-23",
+   "note": "Photo of the drums at 9:44 PM, before the 10 PM show, which the listener attended. Not Terri Lyne Carrington (listener, Dec 26, 2026). Smoke's May 2026 schedule lists the Luciana Souza trio for May 20-24, and the listener confirms it (he photographed Rogério Boccato's percussion setup).",
+   "source": [
+    "bww-smoke-may-2026",
+    "francis-club-log"
+   ],
+   "sortKey": "2026-05-23"
+  },
+  {
+   "id": "gig-2026-06-21-smoke-carrington",
+   "type": "Gig",
+   "label": "Terri Lyne Carrington's New Standards 2 at Smoke",
+   "date": "2026-06-21",
+   "sets": 2,
+   "source": [
+    "smoke-carrington-2026-06-21"
+   ],
+   "sortKey": "2026-06-21"
+  },
+  {
+   "id": "gig-2026-06-24-smoke-sonny",
+   "type": "Gig",
+   "label": "Celebrating Sonny: Eric Alexander Quintet with Nicholas Payton at Smoke",
+   "date": "2026-06-24",
+   "sets": 2,
+   "source": [
+    "smoke-sonny-2026-06-24",
+    "smoke-sonny-residency"
+   ],
+   "sortKey": "2026-06-24"
+  },
+  {
+   "id": "gig-2026-07-23-blue-note-ursa-major",
+   "type": "Gig",
+   "label": "Christian McBride & Ursa Major at Blue Note",
+   "date": "2026-07-23",
+   "source": [
+    "donyc-ursa-major-2026-07-24",
+    "francis-club-log",
+    "livenation-ursa-major-2026-07-26",
+    "mato-mcbride-2026-07-23"
+   ],
+   "sortKey": "2026-07-23"
+  },
+  {
+   "id": "gig-2026-10-09-smoke-rosnes",
+   "type": "Gig",
+   "label": "Renee Rosnes Quartet \"Monk's Sphere\" at Smoke (Monk Festival)",
+   "date": "2026-10-09",
+   "sets": 3,
+   "source": [
+    "francis-ticket-rosnes",
+    "smoke-rosnes-2026-10-09"
+   ],
+   "sortKey": "2026-10-09"
+  },
+  {
+   "id": "gig-2026-10-14-andys-chicago",
+   "type": "Gig",
+   "label": "Late set at Andy's Jazz Club, Chicago (pianist to identify)",
+   "date": "2026-10-14",
+   "source": [
+    "francis-club-log",
+    "francis-memory-andys"
+   ],
+   "sortKey": "2026-10-14"
+  },
+  {
+   "id": "gig-2026-11-25-smoke-claffy",
+   "type": "Gig",
+   "label": "Claffy Quintet at Smoke",
+   "date": "2026-11-25",
+   "sets": 3,
+   "note": "Wed Nov 25, 2026, the night before Thanksgiving, confirmed by the listener (Dec 26, 2026). The photo log had Nov 26. Photo at 11 PM exactly, so the set is unclear.",
+   "source": [
+    "francis-club-log",
+    "smoke-listing"
+   ],
+   "sortKey": "2026-11-25"
+  },
+  {
+   "id": "gig-2026-12-22-smoke-coltrane-countdown",
+   "type": "Gig",
+   "label": "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Nicolas Bearde (vocals) at Smoke (Tue Dec 22)",
+   "date": "2026-12-22",
+   "sets": 2,
+   "note": "Festival programming from the club's poster.",
+   "source": [
+    "smoke-coltrane-2026-poster"
+   ],
+   "sortKey": "2026-12-22"
+  },
+  {
+   "id": "gig-2026-12-23-smoke-coltrane-countdown",
+   "type": "Gig",
+   "label": "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Jeremy Pelt (trumpet) at Smoke (Wed Dec 23)",
+   "date": "2026-12-23",
+   "sets": 2,
+   "note": "Festival programming from the club's poster.",
+   "source": [
+    "smoke-coltrane-2026-poster"
+   ],
+   "sortKey": "2026-12-23"
+  },
+  {
+   "id": "gig-2026-12-24-smoke-coltrane-turre",
+   "type": "Gig",
+   "label": "Countdown 2027 Coltrane Festival: Steve Turre with the Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed at Smoke",
+   "date": "2026-12-24",
+   "sets": 3,
+   "note": "Christmas Eve 2026, part of Smoke's 14th annual Coltrane Festival. Sets at 6, 8 and 10 PM.",
+   "source": [
+    "smoke-coltrane-2026-12-24",
+    "smoke-coltrane-2026-poster"
+   ],
+   "sortKey": "2026-12-24"
+  },
+  {
+   "id": "gig-2026-12-25-smoke-coltrane-countdown",
+   "type": "Gig",
+   "label": "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Eddie Henderson (trumpet) at Smoke (Fri Dec 25)",
+   "date": "2026-12-25",
+   "sets": 3,
+   "note": "Festival programming from the club's poster.",
+   "source": [
+    "smoke-coltrane-2026-poster"
+   ],
+   "sortKey": "2026-12-25"
+  },
+  {
+   "id": "gig-2026-12-26-smoke-coltrane-countdown",
+   "type": "Gig",
+   "label": "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Tia Fuller (alto saxophone) at Smoke (Sat Dec 26)",
+   "date": "2026-12-26",
+   "sets": 3,
+   "note": "Festival programming from the club's poster.",
+   "source": [
+    "smoke-coltrane-2026-poster"
+   ],
+   "sortKey": "2026-12-26"
+  },
+  {
+   "id": "gig-2026-12-27-smoke-coltrane-countdown",
+   "type": "Gig",
+   "label": "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Randy Brecker (trumpet) at Smoke (Sun Dec 27)",
+   "date": "2026-12-27",
+   "sets": 3,
+   "note": "Festival programming from the club's poster.",
+   "source": [
+    "smoke-coltrane-2026-poster"
+   ],
+   "sortKey": "2026-12-27"
+  },
+  {
+   "id": "andys-jazz-club",
+   "type": "Venue",
+   "label": "Andy's Jazz Club",
+   "city": "Chicago (River North)",
+   "address": "11 E Hubbard Street"
+  },
+  {
+   "id": "birdland",
+   "type": "Venue",
+   "label": "Birdland",
+   "city": "New York (Midtown)"
+  },
+  {
+   "id": "blue-note-nyc",
+   "type": "Venue",
+   "label": "Blue Note Jazz Club",
+   "city": "New York (Greenwich Village)",
+   "address": "131 West Third Street"
+  },
+  {
+   "id": "mezzrow",
+   "type": "Venue",
+   "label": "Mezzrow",
+   "city": "New York (Greenwich Village)"
+  },
+  {
+   "id": "smoke",
+   "type": "Venue",
+   "label": "Smoke Jazz Club",
+   "city": "New York (Upper West Side)",
+   "address": "2751 Broadway, New York, NY"
+  },
+  {
+   "id": "rec-benack-third-time-2023",
+   "type": "Recording",
+   "label": "Third Time's the Charm",
+   "year": "2023",
+   "source": [
+    "wiki-benack"
+   ]
+  },
+  {
+   "id": "rec-blakey-keystone3-1982",
+   "type": "Recording",
+   "label": "Keystone 3 (live at Keystone Korner, January 1982)",
+   "year": "1982",
+   "source": [
+    "wiki-keystone3"
+   ]
+  },
+  {
+   "id": "rec-blakey-straight-ahead-1981",
+   "type": "Recording",
+   "label": "Straight Ahead (live at Keystone Korner, June 1981)",
+   "year": "1981",
+   "source": [
+    "wm-1981-06-03"
+   ]
+  },
+  {
+   "id": "rec-claffy-2016",
+   "type": "Recording",
+   "label": "Claffy",
+   "year": "2016",
+   "source": [
+    "jma-claffy"
+   ]
+  },
+  {
+   "id": "rec-claffy-big-orange-2022",
+   "type": "Recording",
+   "label": "Music From Big Orange",
+   "year": "2022",
+   "source": [
+    "jma-claffy",
+    "smoke-listing"
+   ]
+  },
+  {
+   "id": "rec-claffy-good-spirits-2022",
+   "type": "Recording",
+   "label": "Good Spirits",
+   "year": "2022",
+   "source": [
+    "jma-claffy",
+    "smoke-listing"
+   ]
+  },
+  {
+   "id": "rec-claffy-ii-2019",
+   "type": "Recording",
+   "label": "Claffy II",
+   "year": "2019",
+   "source": [
+    "jma-claffy"
+   ]
+  },
+  {
+   "id": "rec-claffy-memento-2024",
+   "type": "Recording",
+   "label": "Memento",
+   "year": "2024",
+   "source": [
+    "jma-claffy"
+   ]
+  },
+  {
+   "id": "rec-claffy-standards-2018",
+   "type": "Recording",
+   "label": "Standards: What Are You Doing the Rest of Your Life?",
+   "year": "2018",
+   "source": [
+    "jma-claffy",
+    "smoke-listing"
+   ]
+  },
+  {
+   "id": "rec-glover-first-record-2015",
+   "type": "Recording",
+   "label": "First Record",
+   "year": "2015",
+   "source": [
+    "whirlwind-glover"
+   ]
+  },
+  {
+   "id": "rec-henderson-love-endures-2025",
+   "type": "Recording",
+   "label": "Love Endures",
+   "year": "2025",
+   "source": [
+    "aaj-henderson"
+   ]
+  },
+  {
+   "id": "rec-rosnes-beloved-of-the-sky-2018",
+   "type": "Recording",
+   "label": "Beloved of the Sky",
+   "year": "2018",
+   "source": [
+    "wiki-rosnes"
+   ]
+  },
+  {
+   "id": "rec-rosnes-black-narcissus-2009",
+   "type": "Recording",
+   "label": "Black Narcissus: A Tribute to Joe Henderson",
+   "year": "2009",
+   "source": [
+    "wiki-rosnes"
+   ]
+  },
+  {
+   "id": "rec-rosnes-face-to-face-1989",
+   "type": "Recording",
+   "label": "Face to Face",
+   "year": "1989",
+   "source": [
+    "wiki-rosnes"
+   ]
+  },
+  {
+   "id": "rec-rosnes-kinds-of-love-2021",
+   "type": "Recording",
+   "label": "Kinds of Love",
+   "year": "2021",
+   "source": [
+    "wiki-rosnes"
+   ]
+  },
+  {
+   "id": "rec-rosnes-written-in-the-rocks-2016",
+   "type": "Recording",
+   "label": "Written in the Rocks",
+   "year": "2016",
+   "source": [
+    "wiki-rosnes"
+   ]
+  },
+  {
+   "id": "rec-shaw-echoes-2021",
+   "type": "Recording",
+   "label": "Echoes",
+   "year": "2021",
+   "source": [
+    "wiki-shaw"
+   ]
+  },
+  {
+   "id": "rec-shaw-optimism-2008",
+   "type": "Recording",
+   "label": "Optimism",
+   "year": "2008",
+   "source": [
+    "wiki-shaw"
+   ]
+  },
+  {
+   "id": "rec-shaw-painter-2025",
+   "type": "Recording",
+   "label": "Painter of the Invisible",
+   "year": "2025",
+   "source": [
+    "wiki-shaw"
+   ]
+  },
+  {
+   "id": "rec-shaw-perspective-2005",
+   "type": "Recording",
+   "label": "Perspective",
+   "year": "2005",
+   "source": [
+    "wiki-shaw"
+   ]
+  },
+  {
+   "id": "rec-shaw-soundtrack-2013",
+   "type": "Recording",
+   "label": "Soundtrack of Things to Come",
+   "year": "2013",
+   "source": [
+    "wiki-shaw"
+   ]
+  },
+  {
+   "id": "rec-stewart-band-menu-2018",
+   "type": "Recording",
+   "label": "Band Menu",
+   "year": "2018",
+   "source": [
+    "wiki-stewart"
+   ]
+  },
+  {
+   "id": "rec-stewart-snide-remarks-1995",
+   "type": "Recording",
+   "label": "Snide Remarks",
+   "year": "1995",
+   "source": [
+    "wiki-stewart"
+   ]
+  },
+  {
+   "id": "rec-stewart-telepathy-1997",
+   "type": "Recording",
+   "label": "Telepathy",
+   "year": "1997",
+   "source": [
+    "wiki-stewart"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "al-foster",
+   "rel": "plays",
+   "to": "drums"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "plays",
+   "to": "bass",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "plays",
+   "to": "drums",
+   "source": "wiki-blakey"
+  },
+  {
+   "from": "arturo-ofarrill",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "plays",
+   "to": "trumpet",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "plays",
+   "to": "vocals",
+   "source": "wiki-benack"
+  },
+  {
+   "from": "bill-pierce",
+   "rel": "plays",
+   "to": "tenor-sax"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "plays",
+   "to": "drums",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "bobby-watson",
+   "rel": "plays",
+   "to": "alto-sax"
+  },
+  {
+   "from": "buster-williams",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "plays",
+   "to": "drums"
+  },
+  {
+   "from": "caroline-davis",
+   "rel": "plays",
+   "to": "alto-sax"
+  },
+  {
+   "from": "charles-fambrough",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "chico-pinheiro",
+   "rel": "plays",
+   "to": "guitar"
+  },
+  {
+   "from": "christian-mcbride",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "curtis-lundy",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "david-hazeltine",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "david-kikoski",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "plays",
+   "to": "trumpet"
+  },
+  {
+   "from": "david-wong",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "dezron-douglas",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "eddie-henderson",
+   "rel": "plays",
+   "to": "trumpet"
+  },
+  {
+   "from": "ely-perlman",
+   "rel": "plays",
+   "to": "guitar",
+   "note": "Instrument not stated in the listing; from Claude's general knowledge of the band",
+   "confidence": "inferred"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "plays",
+   "to": "tenor-sax"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "george-cables",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "george-coleman-jr",
+   "rel": "plays",
+   "to": "drums"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "plays",
+   "to": "alto-sax",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "james-williams",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "jeremy-pelt",
+   "rel": "plays",
+   "to": "trumpet"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "plays",
+   "to": "drums"
+  },
+  {
+   "from": "joey-defrancesco",
+   "rel": "plays",
+   "to": "organ"
+  },
+  {
+   "from": "john-webber",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "jon-faddis",
+   "rel": "plays",
+   "to": "trumpet"
+  },
+  {
+   "from": "luciana-souza",
+   "rel": "plays",
+   "to": "vocals"
+  },
+  {
+   "from": "matt-brewer",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "matthew-stevens",
+   "rel": "plays",
+   "to": "guitar"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "plays",
+   "to": "tenor-sax"
+  },
+  {
+   "from": "michael-king",
+   "rel": "plays",
+   "to": "keyboards",
+   "note": "Instrument not stated in the listing; from Claude's general knowledge of the band",
+   "confidence": "inferred"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "myron-walden",
+   "rel": "plays",
+   "to": "alto-sax"
+  },
+  {
+   "from": "nicholas-payton",
+   "rel": "plays",
+   "to": "trumpet"
+  },
+  {
+   "from": "nicolas-bearde",
+   "rel": "plays",
+   "to": "vocals"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "plays",
+   "to": "tenor-sax"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "peter-washington",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "randy-brecker",
+   "rel": "plays",
+   "to": "trumpet"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "robert-hurst",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "rogerio-boccato",
+   "rel": "plays",
+   "to": "percussion"
+  },
+  {
+   "from": "ron-carter",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "savannah-harris",
+   "rel": "plays",
+   "to": "drums",
+   "note": "Instrument not stated in the listing; from Claude's general knowledge of the band",
+   "confidence": "inferred"
+  },
+  {
+   "from": "steve-davis",
+   "rel": "plays",
+   "to": "trombone"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "plays",
+   "to": "seashells"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "plays",
+   "to": "trombone"
+  },
+  {
+   "from": "tadataka-unno",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "plays",
+   "to": "drums"
+  },
+  {
+   "from": "tia-fuller",
+   "rel": "plays",
+   "to": "alto-sax"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "plays",
+   "to": "piano",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "vicente-archer",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "victor-gould",
+   "rel": "plays",
+   "to": "piano"
+  },
+  {
+   "from": "victor-jones",
+   "rel": "plays",
+   "to": "drums"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "plays",
+   "to": "alto-sax"
+  },
+  {
+   "from": "wayne-escoffery",
+   "rel": "plays",
+   "to": "tenor-sax"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "plays",
+   "to": "drums"
+  },
+  {
+   "from": "wynton-marsalis",
+   "rel": "plays",
+   "to": "trumpet"
+  },
+  {
+   "from": "yasushi-nakamura",
+   "rel": "plays",
+   "to": "bass"
+  },
+  {
+   "from": "al-foster",
+   "rel": "playedWith",
+   "to": "mccoy-tyner",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "al-foster",
+   "rel": "playedWith",
+   "to": "miles-davis",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "al-foster",
+   "rel": "playedWith",
+   "to": "sonny-rollins",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "christian-scott",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "eric-alexander",
+   "source": "aaj-claffy",
+   "note": "Heavy Hitters; Eric Alexander's 'Timing Is Everything'"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "joey-defrancesco",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "johnny-oneal",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "kurt-rosenwinkel",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "louis-hayes",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "mike-ledonne",
+   "source": "aaj-claffy",
+   "note": "Heavy Hitters"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "orrin-evans",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "randy-brecker",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "russell-malone",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "sean-jones",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "playedWith",
+   "to": "wallace-roney",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "playedWith",
+   "to": "fletcher-henderson",
+   "source": "wiki-blakey",
+   "note": "1939-44, dates vary by source"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "playedWith",
+   "to": "horace-silver",
+   "source": "blackpast-blakey"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "playedWith",
+   "to": "mary-lou-williams",
+   "source": "wiki-blakey",
+   "note": "Went to New York with her band in 1942"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "wm-archive"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "playedWith",
+   "to": "christian-mcbride",
+   "source": "wiki-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "playedWith",
+   "to": "emmet-cohen",
+   "source": "wbgo-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "playedWith",
+   "to": "joey-defrancesco",
+   "source": "wiki-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "playedWith",
+   "to": "peter-bernstein",
+   "source": "wbgo-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "playedWith",
+   "to": "ulysses-owens-jr",
+   "source": "wiki-benack"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "playedWith",
+   "to": "joe-lovano",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "playedWith",
+   "to": "john-scofield",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "playedWith",
+   "to": "larry-goldings",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "playedWith",
+   "to": "maceo-parker",
+   "source": "wiki-stewart",
+   "note": "1990-1991"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "playedWith",
+   "to": "peter-bernstein",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "alexander-claffy",
+   "source": "smoke-sonny-2026-06-24",
+   "note": "Rhythm section for Celebrating Sonny"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "benny-golson",
+   "source": "umkc-allen"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "freddie-hubbard",
+   "source": "umkc-allen",
+   "note": "Joined in 1982; Hubbard's musical director for eight years"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "herbie-hancock",
+   "source": "umkc-allen"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "james-moody",
+   "source": "umkc-allen"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "jj-johnson",
+   "source": "umkc-allen"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "joe-henderson",
+   "source": "umkc-allen"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "michael-brecker",
+   "source": "umkc-allen"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "playedWith",
+   "to": "wayne-shorter",
+   "source": "umkc-allen"
+  },
+  {
+   "from": "cedar-walton",
+   "rel": "playedWith",
+   "to": "john-coltrane",
+   "source": "aaj-walton-giant-steps",
+   "note": "Recorded Giant Steps rehearsal takes with Coltrane on April 1, 1959; Tommy Flanagan played on the released album"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "playedWith",
+   "to": "abbey-lincoln",
+   "source": "sfjazz-weiss"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "playedWith",
+   "to": "freddie-hubbard",
+   "source": "sfjazz-weiss"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "playedWith",
+   "to": "jaki-byard",
+   "source": "sfjazz-weiss"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "barry-harris",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "bill-charlap",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "christian-mcbride",
+   "source": "ucp-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "hank-jones",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "jimmy-heath",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "roy-haynes",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "russell-malone",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "elvin-jones",
+   "rel": "playedWith",
+   "to": "john-coltrane",
+   "source": "wiki-coltrane",
+   "note": "Drummer in Coltrane's quartet from about 1960; the Classic Quartet from 1962"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "playedWith",
+   "to": "freddie-cole",
+   "source": "smoke-sonny-residency"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "playedWith",
+   "to": "george-coleman",
+   "source": "smoke-sonny-residency"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "playedWith",
+   "to": "horace-silver",
+   "source": "smoke-sonny-residency"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "playedWith",
+   "to": "mccoy-tyner",
+   "source": "smoke-sonny-residency"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "playedWith",
+   "to": "pat-martino",
+   "source": "smoke-sonny-residency"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "benny-carter",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "cassandra-wilson",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "christian-mcbride",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "clark-terry",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "cyrus-chestnut",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "elvin-jones",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "freddie-hubbard",
+   "source": "wiki-reed",
+   "note": "1991-92"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "joe-henderson",
+   "source": "wiki-reed",
+   "note": "1991-92"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "ron-carter",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "vincent-herring",
+   "source": "aaj-smoke-dec-2023",
+   "note": "Co-led the Eric Reed / Vincent Herring Quintet"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "wycliffe-gordon",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "wiki-reed",
+   "note": "Met at the Colburn School in 1986"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "abbey-lincoln",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "art-blakey",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "branford-marsalis",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "cedar-walton",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "dexter-gordon",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "elvin-jones",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "jimmy-smith",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "joe-lovano",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "mccoy-tyner",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "pat-martino",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "roy-hargrove",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "stanley-turrentine",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "playedWith",
+   "to": "roy-haynes",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "mccoy-tyner",
+   "rel": "playedWith",
+   "to": "john-coltrane",
+   "source": "wiki-coltrane",
+   "note": "Pianist in Coltrane's quartet from about 1960; the Classic Quartet from 1962"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "playedWith",
+   "to": "benny-golson",
+   "source": "pianyc-ledonne-carter-2023-07-26"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "playedWith",
+   "to": "carl-allen",
+   "source": "pianyc-ledonne-carter-2023-07-26"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "playedWith",
+   "to": "ron-carter",
+   "source": "pianyc-ledonne-carter-2023-07-26"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "playedWith",
+   "to": "sonny-rollins",
+   "source": "pianyc-ledonne-carter-2023-07-26"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "bobby-watson",
+   "source": "whirlwind-glover",
+   "note": "Next Generation Jazz Orchestra tour"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "christian-mcbride",
+   "source": "wbgo-glover"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "dee-dee-bridgewater",
+   "source": "wbgo-glover"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "esperanza-spalding",
+   "source": "whirlwind-glover",
+   "note": "Recorded on Radio Music Society"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "george-colligan",
+   "source": "whirlwind-glover"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "kenny-garrett",
+   "source": "whirlwind-glover"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "mulgrew-miller",
+   "source": "whirlwind-glover"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "renee-rosnes",
+   "source": "wbgo-glover",
+   "note": "Bandmates in Artemis"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "wbgo-glover"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "playedWith",
+   "to": "bobby-watson",
+   "source": "wiki-orrin-evans",
+   "note": "Sideman"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "playedWith",
+   "to": "ralph-peterson",
+   "source": "wiki-orrin-evans",
+   "note": "Sideman"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "playedWith",
+   "to": "terri-lyne-carrington",
+   "source": "smoke-carrington-2026-06-21",
+   "note": "Together at Smoke in Oct 2025 and June 2026"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "bill-charlap",
+   "source": "wiki-rosnes",
+   "note": "Duo album Double Portrait (2010)"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "billy-drummond",
+   "source": "wiki-rosnes",
+   "note": "The Drummonds trio"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "bobby-hutcherson",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "james-moody",
+   "source": "wiki-rosnes",
+   "note": "Moody quartet for about 20 years from 1989"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "jj-johnson",
+   "source": "wiki-rosnes",
+   "note": "J.J. Johnson quintet, 1989-1997"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "joe-henderson",
+   "source": "wiki-rosnes",
+   "note": "Henderson hired her in 1986 (TCE says 1987)"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "ron-carter",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "wayne-shorter",
+   "source": "wiki-rosnes",
+   "note": "Shorter band, 1988"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "robert-hurst",
+   "rel": "playedWith",
+   "to": "branford-marsalis",
+   "source": "smoke-monk-week1-2025-10-10",
+   "note": "Longtime sideman"
+  },
+  {
+   "from": "robert-hurst",
+   "rel": "playedWith",
+   "to": "diana-krall",
+   "source": "smoke-monk-week1-2025-10-10",
+   "note": "Longtime sideman"
+  },
+  {
+   "from": "robert-hurst",
+   "rel": "playedWith",
+   "to": "herbie-hancock",
+   "source": "smoke-monk-week1-2025-10-10",
+   "note": "Longtime sideman"
+  },
+  {
+   "from": "robert-hurst",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "smoke-monk-week1-2025-10-10",
+   "note": "Longtime sideman"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "carlos-santana",
+   "source": "wiki-turre",
+   "note": "Recorded 1970"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "cedar-walton",
+   "source": "wiki-turre-discography",
+   "note": "Cedar Walton albums incl. Animation (1978), Soundscapes (1980), The Bouncer (2011)"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "hannibal-peterson",
+   "source": "wiki-turre",
+   "note": "1968-69"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "mccoy-tyner",
+   "source": "wiki-turre-discography",
+   "note": "McCoy Tyner Big Band: Uptown/Downtown (1988), Turning Point (1991), Journey (1993) and later"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "rahsaan-roland-kirk",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "ray-charles",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "vincent-herring",
+   "source": "smoke-coltrane-2026-12-24",
+   "note": "Smoke Coltrane Festival, Dec 2024 and Dec 2026"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "playedWith",
+   "to": "woody-shaw",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "playedWith",
+   "to": "clark-terry",
+   "source": "wiki-carrington"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "playedWith",
+   "to": "dizzy-gillespie",
+   "source": "wiki-carrington"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "playedWith",
+   "to": "geri-allen",
+   "source": "wiki-carrington"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "playedWith",
+   "to": "herbie-hancock",
+   "source": "wiki-carrington",
+   "note": "Toured with his groups 1997-2007"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "playedWith",
+   "to": "stan-getz",
+   "source": "wiki-carrington"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "playedWith",
+   "to": "wayne-shorter",
+   "source": "wiki-carrington"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "playedWith",
+   "to": "delfeayo-marsalis",
+   "source": "aaj-rising"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "playedWith",
+   "to": "don-braden",
+   "source": "aaj-rising"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "playedWith",
+   "to": "sean-jones",
+   "source": "aaj-rising",
+   "note": "Peer-to-Peer tour"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "playedWith",
+   "to": "wynton-marsalis",
+   "source": "aaj-rising"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "carl-allen",
+   "source": "wiki-herring",
+   "note": "Split Decision (2025)"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "cedar-walton",
+   "source": "wiki-herring",
+   "note": "Over two decades"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "eric-alexander",
+   "source": "wiki-herring",
+   "note": "Co-led The Battle; Split Decision (2025)"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "freddie-hubbard",
+   "source": "wiki-herring"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "horace-silver",
+   "source": "wiki-herring"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "lionel-hampton",
+   "source": "wiki-herring",
+   "note": "First tour, with his big band"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "louis-hayes",
+   "source": "wiki-herring"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "playedWith",
+   "to": "nat-adderley",
+   "source": "wiki-herring",
+   "note": "Nine years, nine albums"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "arturo-sandoval",
+   "source": "wiki-wj3",
+   "note": "Toured 1994-98"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "cedar-walton",
+   "source": "wiki-wj3"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "eric-reed",
+   "source": "wiki-reed",
+   "note": "Both in Black Note"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "hank-jones",
+   "source": "wiki-wj3"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "herbie-hancock",
+   "source": "wiki-wj3"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "horace-silver",
+   "source": "wiki-wj3",
+   "note": "Jazz Has a Sense of Humor (1998)"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "milt-jackson",
+   "source": "wiki-wj3",
+   "note": "1994"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "playedWith",
+   "to": "roy-hargrove",
+   "source": "wiki-wj3"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "influencedBy",
+   "to": "erroll-garner",
+   "source": "enc-blakey",
+   "note": "Hearing Garner convinced him to switch from piano to drums"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "influencedBy",
+   "to": "art-blakey",
+   "source": "wbgo-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "influencedBy",
+   "to": "blue-mitchell",
+   "source": "wbgo-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "influencedBy",
+   "to": "donald-byrd",
+   "source": "wbgo-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "influencedBy",
+   "to": "freddie-hubbard",
+   "source": "wbgo-benack",
+   "note": "\"definitely my North Star\""
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "influencedBy",
+   "to": "horace-silver",
+   "source": "wbgo-benack"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "influencedBy",
+   "to": "lee-morgan",
+   "source": "wbgo-benack"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "influencedBy",
+   "to": "benny-carter",
+   "source": "umkc-allen",
+   "note": "Hearing a Benny Carter record turned him to jazz"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "influencedBy",
+   "to": "buster-williams",
+   "source": "wiki-cannon",
+   "note": "Bassists he says he received knowledge from"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "influencedBy",
+   "to": "ray-brown",
+   "source": "wiki-cannon",
+   "note": "Bassists he says he received knowledge from"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "influencedBy",
+   "to": "ron-carter",
+   "source": "wiki-cannon",
+   "note": "Bassists he says he received knowledge from"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "influencedBy",
+   "to": "sam-jones",
+   "source": "wiki-cannon",
+   "note": "Bassists he says he received knowledge from"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "influencedBy",
+   "to": "cannonball-adderley",
+   "source": "wiki-aldana",
+   "note": "Early alto influence"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "influencedBy",
+   "to": "charlie-parker",
+   "source": "wiki-aldana",
+   "note": "Early alto influence"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "influencedBy",
+   "to": "michael-brecker",
+   "source": "wiki-aldana",
+   "note": "Early alto influence"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "influencedBy",
+   "to": "sonny-rollins",
+   "source": "wiki-aldana",
+   "note": "Switched to tenor after first hearing Rollins"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "influencedBy",
+   "to": "herbie-hancock",
+   "source": "tce-rosnes",
+   "note": "\"playing under the particular influence of Herbie Hancock\""
+  },
+  {
+   "from": "steve-turre",
+   "rel": "influencedBy",
+   "to": "rahsaan-roland-kirk",
+   "source": "wiki-turre",
+   "note": "Kirk encouraged his use of conch shells"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "influencedBy",
+   "to": "bill-evans",
+   "source": "aaj-rising",
+   "note": "\"He became my obsession\""
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "influencedBy",
+   "to": "bud-powell",
+   "source": "aaj-rising"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "influencedBy",
+   "to": "chris-anderson",
+   "source": "aaj-rising"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "influencedBy",
+   "to": "clare-fischer",
+   "source": "aaj-rising"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "influencedBy",
+   "to": "earl-hines",
+   "source": "aaj-rising"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "studiedWith",
+   "to": "ben-wolfe",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "studiedWith",
+   "to": "dwayne-burno",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "studiedWith",
+   "to": "gregg-august",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "studiedWith",
+   "to": "ron-carter",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "studiedWith",
+   "to": "thelonious-monk",
+   "source": "enc-blakey",
+   "note": "Monk took him under his wing when he arrived in New York"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "studiedWith",
+   "to": "sean-jones",
+   "source": "wbgo-benack",
+   "note": "Mentor in Pittsburgh: \"Sean got me on the path\""
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "studiedWith",
+   "to": "eliot-zigmund",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "studiedWith",
+   "to": "rufus-reid",
+   "source": "wiki-stewart",
+   "note": "Played in ensembles Reid directed at William Paterson"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "studiedWith",
+   "to": "art-blakey",
+   "source": "pas-allen",
+   "note": "Allen calls Blakey his mentor; no source says they played together"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "studiedWith",
+   "to": "elvin-jones",
+   "source": "md-allen",
+   "note": "\"his mentors Elvin Jones and Art Blakey\""
+  },
+  {
+   "from": "david-wong",
+   "rel": "studiedWith",
+   "to": "ben-wolfe",
+   "source": "ucp-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "studiedWith",
+   "to": "bob-stewart",
+   "source": "ucp-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "studiedWith",
+   "to": "john-clayton",
+   "source": "ucp-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "studiedWith",
+   "to": "ron-carter",
+   "source": "ucp-wong"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "studiedWith",
+   "to": "harold-mabern",
+   "source": "smoke-sonny-residency",
+   "note": "\"one-time teacher\""
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "studiedWith",
+   "to": "milt-hinton",
+   "source": "wiki-cannon",
+   "note": "Met at UW-La Crosse"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "studiedWith",
+   "to": "bill-pierce",
+   "source": "wiki-aldana",
+   "note": "Berklee teacher"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "studiedWith",
+   "to": "george-coleman",
+   "source": "wiki-aldana",
+   "note": "Moved to New York in 2009 to study with him"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "studiedWith",
+   "to": "george-garzone",
+   "source": "wiki-aldana",
+   "note": "Berklee teacher"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "studiedWith",
+   "to": "greg-osby",
+   "source": "wiki-aldana",
+   "note": "Berklee teacher"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "studiedWith",
+   "to": "joe-lovano",
+   "source": "wiki-aldana",
+   "note": "Berklee teacher"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "studiedWith",
+   "to": "ralph-peterson",
+   "source": "wiki-aldana",
+   "note": "Berklee teacher"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "studiedWith",
+   "to": "kenny-barron",
+   "source": "wiki-orrin-evans"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "studiedWith",
+   "to": "alan-dawson",
+   "source": "wiki-carrington",
+   "note": "Berklee drum teacher"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "studiedWith",
+   "to": "jack-dejohnette",
+   "source": "wiki-carrington",
+   "note": "Mentor; encouraged her move to New York in 1983"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "studiedWith",
+   "to": "tootie-heath",
+   "source": "wiki-wj3",
+   "note": "CalArts, from 1991"
+  },
+  {
+   "from": "al-foster",
+   "rel": "memberOf",
+   "to": "milestones-sextet-2023",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "memberOf",
+   "to": "alexander-quintet-2026",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "memberOf",
+   "to": "claffy-quintet-2026",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "memberOf",
+   "to": "billy-eckstine-orchestra",
+   "source": "wiki-blakey",
+   "note": "1944-47"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "blackpast-blakey"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "memberOf",
+   "to": "claffy-quintet-2026",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "bill-pierce",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wm-1981-06-03"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "memberOf",
+   "to": "claffy-quintet-2026",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "memberOf",
+   "to": "goldings-bernstein-stewart",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "memberOf",
+   "to": "scofield-quartet",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bobby-watson",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wm-1981-06-03",
+   "note": "June 1981 lineup"
+  },
+  {
+   "from": "branford-marsalis",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wm-1982-01-12",
+   "note": "January 1982 lineup"
+  },
+  {
+   "from": "buster-williams",
+   "rel": "memberOf",
+   "to": "milestones-sextet-2023",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "memberOf",
+   "to": "alexander-quintet-2026",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "memberOf",
+   "to": "ledonne-trio-2023"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "memberOf",
+   "to": "rosnes-quartet-2026"
+  },
+  {
+   "from": "caroline-davis",
+   "rel": "memberOf",
+   "to": "new-standards-2",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "charles-fambrough",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wm-1981-06-03"
+  },
+  {
+   "from": "christian-mcbride",
+   "rel": "memberOf",
+   "to": "ursa-major"
+  },
+  {
+   "from": "david-kikoski",
+   "rel": "memberOf",
+   "to": "alexander-quintet-2026",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "memberOf",
+   "to": "david-weiss-sextet",
+   "source": "aaj-smoke-nov-2023"
+  },
+  {
+   "from": "david-wong",
+   "rel": "memberOf",
+   "to": "heath-brothers",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "david-wong",
+   "rel": "memberOf",
+   "to": "rosnes-quartet-2026"
+  },
+  {
+   "from": "david-wong",
+   "rel": "memberOf",
+   "to": "roy-haynes-band",
+   "source": "sjw-wong",
+   "note": "Longtime member of Haynes's Fountain of Youth band"
+  },
+  {
+   "from": "donald-brown",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wm-1982-01-12",
+   "note": "January 1982 lineup"
+  },
+  {
+   "from": "ely-perlman",
+   "rel": "memberOf",
+   "to": "ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "memberOf",
+   "to": "alexander-quintet-2026",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "memberOf",
+   "to": "heavy-hitters",
+   "source": "wiki-herring"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "memberOf",
+   "to": "one-for-all",
+   "source": "smoke-sonny-residency"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "memberOf",
+   "to": "black-note",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "memberOf",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "memberOf",
+   "to": "inside-straight",
+   "source": "wiki-reed",
+   "note": "Joined 2010"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "memberOf",
+   "to": "jlco",
+   "source": "wiki-reed",
+   "note": "1996-98"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "memberOf",
+   "to": "milestones-sextet-2023",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "memberOf",
+   "to": "wynton-septet",
+   "source": "wiki-reed",
+   "note": "1990-91 and 1992-95"
+  },
+  {
+   "from": "george-cables",
+   "rel": "memberOf",
+   "to": "herring-quintet-2024",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "memberOf",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "memberOf",
+   "to": "elvin-jones-band",
+   "source": "wiki-cannon",
+   "note": "Bass chair until Jones died in 2004"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "memberOf",
+   "to": "mccoy-tyner-trio",
+   "source": "wiki-cannon",
+   "note": "Musical director"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "memberOf",
+   "to": "roy-hargrove-quintet",
+   "source": "wiki-cannon",
+   "note": "Seven years"
+  },
+  {
+   "from": "horace-silver",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "blackpast-blakey",
+   "note": "Co-founder with Blakey"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "memberOf",
+   "to": "claffy-quintet-2026",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "memberOf",
+   "to": "mingus-big-band",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "memberOf",
+   "to": "roy-haynes-band",
+   "source": "wiki-shaw",
+   "note": "14 years"
+  },
+  {
+   "from": "james-williams",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wm-1981-06-03",
+   "note": "June 1981 lineup"
+  },
+  {
+   "from": "jeremy-pelt",
+   "rel": "memberOf",
+   "to": "milestones-sextet-2023",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "jimmy-heath",
+   "rel": "memberOf",
+   "to": "heath-brothers",
+   "source": "sjw-wong"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "memberOf",
+   "to": "herring-quintet-2024",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "larry-goldings",
+   "rel": "memberOf",
+   "to": "goldings-bernstein-stewart",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "matt-brewer",
+   "rel": "memberOf",
+   "to": "new-standards-2",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "matthew-stevens",
+   "rel": "memberOf",
+   "to": "new-standards-2",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "memberOf",
+   "to": "evans-quartet-2025",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "michael-king",
+   "rel": "memberOf",
+   "to": "ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "memberOf",
+   "to": "heavy-hitters",
+   "source": "wiki-herring"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "memberOf",
+   "to": "ledonne-trio-2023"
+  },
+  {
+   "from": "myron-walden",
+   "rel": "memberOf",
+   "to": "david-weiss-sextet",
+   "source": "sfjazz-weiss",
+   "note": "Also in the sextet's May 2026 lineup"
+  },
+  {
+   "from": "nicholas-payton",
+   "rel": "memberOf",
+   "to": "alexander-quintet-2026",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "memberOf",
+   "to": "artemis",
+   "source": "wbgo-glover"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "memberOf",
+   "to": "jlco",
+   "source": "wbgo-glover"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "memberOf",
+   "to": "rosnes-quartet-2026"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "memberOf",
+   "to": "ursa-major",
+   "source": "wbgo-glover",
+   "note": "Core member"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "memberOf",
+   "to": "evans-quartet-2025",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "memberOf",
+   "to": "new-standards-2",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "memberOf",
+   "to": "the-bad-plus",
+   "source": "wiki-orrin-evans",
+   "note": "Pianist 2017-2021"
+  },
+  {
+   "from": "peter-bernstein",
+   "rel": "memberOf",
+   "to": "goldings-bernstein-stewart",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "memberOf",
+   "to": "artemis",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "memberOf",
+   "to": "ron-carter-foursight",
+   "source": "wiki-rosnes",
+   "note": "Since 2011"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "memberOf",
+   "to": "rosnes-quartet-2026"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "memberOf",
+   "to": "sfjazz-collective",
+   "source": "wiki-rosnes",
+   "note": "Founding member, 2004-2009"
+  },
+  {
+   "from": "robert-hurst",
+   "rel": "memberOf",
+   "to": "evans-quartet-2025",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "ron-blake",
+   "rel": "memberOf",
+   "to": "david-weiss-sextet",
+   "source": "francis-memory-weiss",
+   "confidence": "inferred"
+  },
+  {
+   "from": "ron-carter",
+   "rel": "memberOf",
+   "to": "ledonne-trio-2023"
+  },
+  {
+   "from": "savannah-harris",
+   "rel": "memberOf",
+   "to": "ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "memberOf",
+   "to": "herring-quintet-2024",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "memberOf",
+   "to": "snl-band",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "memberOf",
+   "to": "evans-quartet-2025",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "memberOf",
+   "to": "new-standards-2",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "memberOf",
+   "to": "claffy-quintet-2026",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "victor-gould",
+   "rel": "memberOf",
+   "to": "david-weiss-sextet",
+   "source": "francis-memory-weiss"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "memberOf",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "memberOf",
+   "to": "heavy-hitters",
+   "source": "wiki-herring",
+   "note": "With Eric Alexander and Mike LeDonne"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "memberOf",
+   "to": "herring-quintet-2024",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "memberOf",
+   "to": "milestones-sextet-2023",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "wayne-escoffery",
+   "rel": "memberOf",
+   "to": "milestones-sextet-2023",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "memberOf",
+   "to": "black-note",
+   "source": "wiki-wj3",
+   "note": "Co-founder, 1990"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "memberOf",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "memberOf",
+   "to": "jlco",
+   "source": "wiki-wj3"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "memberOf",
+   "to": "roy-hargrove-quintet",
+   "source": "wiki-wj3",
+   "note": "1998-2006"
+  },
+  {
+   "from": "wynton-marsalis",
+   "rel": "memberOf",
+   "to": "jazz-messengers",
+   "source": "wm-archive",
+   "note": "Archive lists him with the band June 1980 - Feb 1982"
+  },
+  {
+   "from": "yasushi-nakamura",
+   "rel": "memberOf",
+   "to": "herring-quintet-2024",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "leaderOf",
+   "to": "claffy-quintet-2026",
+   "source": "smoke-listing"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "leaderOf",
+   "to": "rec-claffy-2016",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "leaderOf",
+   "to": "rec-claffy-big-orange-2022",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "leaderOf",
+   "to": "rec-claffy-good-spirits-2022",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "leaderOf",
+   "to": "rec-claffy-ii-2019",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "leaderOf",
+   "to": "rec-claffy-memento-2024",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "leaderOf",
+   "to": "rec-claffy-standards-2018",
+   "source": "jma-claffy"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "leaderOf",
+   "to": "jazz-messengers",
+   "source": "blackpast-blakey",
+   "note": "Sole leader from 1956 to 1990"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "leaderOf",
+   "to": "rec-blakey-keystone3-1982",
+   "source": "wiki-keystone3"
+  },
+  {
+   "from": "art-blakey",
+   "rel": "leaderOf",
+   "to": "rec-blakey-straight-ahead-1981",
+   "source": "wm-1981-06-03"
+  },
+  {
+   "from": "arturo-ofarrill",
+   "rel": "leaderOf",
+   "to": "afro-latin-jazz-orchestra"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "leaderOf",
+   "to": "rec-benack-third-time-2023",
+   "source": "wiki-benack"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "leaderOf",
+   "to": "rec-stewart-band-menu-2018",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "leaderOf",
+   "to": "rec-stewart-snide-remarks-1995",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "leaderOf",
+   "to": "rec-stewart-telepathy-1997",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "billy-eckstine",
+   "rel": "leaderOf",
+   "to": "billy-eckstine-orchestra",
+   "source": "wiki-blakey"
+  },
+  {
+   "from": "christian-mcbride",
+   "rel": "leaderOf",
+   "to": "inside-straight",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "christian-mcbride",
+   "rel": "leaderOf",
+   "to": "ursa-major",
+   "source": "wbgo-glover"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "leaderOf",
+   "to": "david-weiss-sextet",
+   "source": "aaj-smoke-nov-2023",
+   "note": "Formed in 2000 to perform new music"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "leaderOf",
+   "to": "new-jazz-composers-octet",
+   "source": "sfjazz-weiss"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "leaderOf",
+   "to": "point-of-departure",
+   "source": "aaj-smoke-nov-2023"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "leaderOf",
+   "to": "the-cookers",
+   "source": "sfjazz-weiss",
+   "note": "Founded 2007"
+  },
+  {
+   "from": "elvin-jones",
+   "rel": "leaderOf",
+   "to": "elvin-jones-band",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "leaderOf",
+   "to": "alexander-quintet-2026",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "leaderOf",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-12-24",
+   "note": "Co-leader"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "leaderOf",
+   "to": "rec-shaw-echoes-2021",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "leaderOf",
+   "to": "rec-shaw-optimism-2008",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "leaderOf",
+   "to": "rec-shaw-painter-2025",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "leaderOf",
+   "to": "rec-shaw-perspective-2005",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "leaderOf",
+   "to": "rec-shaw-soundtrack-2013",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "john-scofield",
+   "rel": "leaderOf",
+   "to": "scofield-quartet",
+   "source": "wiki-stewart"
+  },
+  {
+   "from": "louis-hayes",
+   "rel": "leaderOf",
+   "to": "cannonball-legacy-band",
+   "source": "wiki-herring"
+  },
+  {
+   "from": "mccoy-tyner",
+   "rel": "leaderOf",
+   "to": "mccoy-tyner-trio",
+   "source": "wiki-cannon"
+  },
+  {
+   "from": "mike-ledonne",
+   "rel": "leaderOf",
+   "to": "ledonne-trio-2023"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "leaderOf",
+   "to": "rec-glover-first-record-2015",
+   "source": "whirlwind-glover"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "leaderOf",
+   "to": "evans-quartet-2025",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "leaderOf",
+   "to": "artemis",
+   "source": "wiki-rosnes",
+   "note": "Founder and musical director"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "leaderOf",
+   "to": "rec-rosnes-beloved-of-the-sky-2018",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "leaderOf",
+   "to": "rec-rosnes-black-narcissus-2009",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "leaderOf",
+   "to": "rec-rosnes-face-to-face-1989",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "leaderOf",
+   "to": "rec-rosnes-kinds-of-love-2021",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "leaderOf",
+   "to": "rec-rosnes-written-in-the-rocks-2016",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "leaderOf",
+   "to": "rosnes-quartet-2026"
+  },
+  {
+   "from": "ron-carter",
+   "rel": "leaderOf",
+   "to": "ron-carter-foursight",
+   "source": "wiki-rosnes"
+  },
+  {
+   "from": "roy-hargrove",
+   "rel": "leaderOf",
+   "to": "roy-hargrove-quintet",
+   "source": "wiki-wj3"
+  },
+  {
+   "from": "roy-haynes",
+   "rel": "leaderOf",
+   "to": "roy-haynes-band",
+   "source": "wiki-shaw"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "leaderOf",
+   "to": "sanctified-shells",
+   "source": "wiki-turre",
+   "note": "Shell choir; debut album 1993"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "leaderOf",
+   "to": "new-standards-2",
+   "source": "smoke-carrington-2026-06-21",
+   "note": "Plays new music from a forthcoming album of the same name"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "leaderOf",
+   "to": "rec-henderson-love-endures-2025",
+   "source": "aaj-henderson"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "leaderOf",
+   "to": "cannonball-legacy-band",
+   "source": "wiki-herring",
+   "note": "Co-formed with Louis Hayes after Nat Adderley died"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "leaderOf",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-12-24",
+   "note": "Co-leader"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "leaderOf",
+   "to": "herring-quintet-2024",
+   "source": "smoke-coltrane-2024-12-30"
+  },
+  {
+   "from": "wynton-marsalis",
+   "rel": "leaderOf",
+   "to": "jlco",
+   "source": "wbgo-glover"
+  },
+  {
+   "from": "wynton-marsalis",
+   "rel": "leaderOf",
+   "to": "wynton-septet",
+   "source": "wiki-reed"
+  },
+  {
+   "from": "al-foster",
+   "rel": "performedAt",
+   "to": "gig-2023-12-30-smoke-coltrane-milestones",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "performedAt",
+   "to": "gig-2026-06-24-smoke-sonny",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "alexander-claffy",
+   "rel": "performedAt",
+   "to": "gig-2026-11-25-smoke-claffy",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "arturo-ofarrill",
+   "rel": "performedAt",
+   "to": "gig-2021-11-28-birdland-ofarrill",
+   "source": "birdland-nov-2021",
+   "note": "Photo at 11:31 PM fits the 10:30 PM main-room set. Confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "arturo-ofarrill",
+   "rel": "performedAt",
+   "to": "gig-2023-03-12-birdland-ofarrill",
+   "source": "bww-birdland-mar-2023",
+   "note": "Photo at 9 PM exactly: the Birdland main room had 8:30 and 10:30 PM sets; the Birdland Theater had an Ornette Coleman tribute at 9:30 PM. Confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "benny-benack-iii",
+   "rel": "performedAt",
+   "to": "gig-2026-11-25-smoke-claffy",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "performedAt",
+   "to": "gig-2024-12-01-blue-scofield",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "bill-stewart",
+   "rel": "performedAt",
+   "to": "gig-2026-11-25-smoke-claffy",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "bobby-watson",
+   "rel": "performedAt",
+   "to": "gig-2022-07-29-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "bobby-watson",
+   "rel": "performedAt",
+   "to": "gig-2022-07-30-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "buster-williams",
+   "rel": "performedAt",
+   "to": "gig-2023-12-30-smoke-coltrane-milestones",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "performedAt",
+   "to": "gig-2026-06-24-smoke-sonny",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "carl-allen",
+   "rel": "performedAt",
+   "to": "gig-2026-10-09-smoke-rosnes",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "caroline-davis",
+   "rel": "performedAt",
+   "to": "gig-2026-06-21-smoke-carrington",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "chico-pinheiro",
+   "rel": "performedAt",
+   "to": "gig-2026-05-23-smoke-souza",
+   "source": "bww-smoke-may-2026",
+   "note": "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "christian-mcbride",
+   "rel": "performedAt",
+   "to": "gig-2026-07-23-blue-note-ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "curtis-lundy",
+   "rel": "performedAt",
+   "to": "gig-2022-07-29-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "curtis-lundy",
+   "rel": "performedAt",
+   "to": "gig-2022-07-30-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "david-hazeltine",
+   "rel": "performedAt",
+   "to": "gig-2025-04-19-smoke-henderson",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis"
+  },
+  {
+   "from": "david-kikoski",
+   "rel": "performedAt",
+   "to": "gig-2026-06-24-smoke-sonny",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "david-weiss",
+   "rel": "performedAt",
+   "to": "gig-2023-11-22-smoke-weiss",
+   "source": "aaj-smoke-nov-2023"
+  },
+  {
+   "from": "david-wong",
+   "rel": "performedAt",
+   "to": "gig-2026-10-09-smoke-rosnes",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "dezron-douglas",
+   "rel": "performedAt",
+   "to": "gig-2023-12-28-smoke-henderson",
+   "source": "bww-smoke-dec-2023",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "eddie-henderson",
+   "rel": "performedAt",
+   "to": "gig-2023-12-28-smoke-henderson",
+   "source": "bww-smoke-dec-2023",
+   "note": "Named by the listener and in the listing"
+  },
+  {
+   "from": "eddie-henderson",
+   "rel": "performedAt",
+   "to": "gig-2025-04-19-smoke-henderson",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "eddie-henderson",
+   "rel": "performedAt",
+   "to": "gig-2025-12-24-smoke-herring",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "eddie-henderson",
+   "rel": "performedAt",
+   "to": "gig-2026-12-25-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster",
+   "note": "Name partly obscured on the poster",
+   "confidence": "tentative"
+  },
+  {
+   "from": "ely-perlman",
+   "rel": "performedAt",
+   "to": "gig-2026-07-23-blue-note-ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "performedAt",
+   "to": "gig-2016-12-22-smoke-mabern",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "performedAt",
+   "to": "gig-2024-12-20-smoke-payton",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "performedAt",
+   "to": "gig-2025-04-19-smoke-henderson",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "eric-alexander",
+   "rel": "performedAt",
+   "to": "gig-2026-06-24-smoke-sonny",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2023-12-28-smoke-henderson",
+   "source": "bww-smoke-dec-2023",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2023-12-30-smoke-coltrane-milestones",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2024-12-20-smoke-payton",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2026-12-22-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2026-12-23-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2026-12-24-smoke-coltrane-turre",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2026-12-25-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2026-12-26-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "eric-reed",
+   "rel": "performedAt",
+   "to": "gig-2026-12-27-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "george-cables",
+   "rel": "performedAt",
+   "to": "gig-2024-12-30-smoke-coltrane-turre",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "george-cables",
+   "rel": "performedAt",
+   "to": "gig-2025-12-24-smoke-herring",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "george-coleman",
+   "rel": "performedAt",
+   "to": "gig-2023-06-01-smoke-coleman",
+   "source": "aaj-smoke-jun-2023",
+   "note": "In the listener's photo and in the listing"
+  },
+  {
+   "from": "george-coleman-jr",
+   "rel": "performedAt",
+   "to": "gig-2023-06-01-smoke-coleman",
+   "source": "aaj-smoke-jun-2023",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "performedAt",
+   "to": "gig-2026-12-22-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "performedAt",
+   "to": "gig-2026-12-23-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "performedAt",
+   "to": "gig-2026-12-24-smoke-coltrane-turre",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "performedAt",
+   "to": "gig-2026-12-25-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "performedAt",
+   "to": "gig-2026-12-26-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gerald-cannon",
+   "rel": "performedAt",
+   "to": "gig-2026-12-27-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "harold-mabern",
+   "rel": "performedAt",
+   "to": "gig-2016-12-22-smoke-mabern",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "jaleel-shaw",
+   "rel": "performedAt",
+   "to": "gig-2026-11-25-smoke-claffy",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "jeremy-pelt",
+   "rel": "performedAt",
+   "to": "gig-2022-06-17-smoke-pelt",
+   "source": "francis-club-log",
+   "note": "Seen in the listener's photo from that night"
+  },
+  {
+   "from": "jeremy-pelt",
+   "rel": "performedAt",
+   "to": "gig-2023-12-30-smoke-coltrane-milestones",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "jeremy-pelt",
+   "rel": "performedAt",
+   "to": "gig-2026-12-23-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "performedAt",
+   "to": "gig-2022-06-17-smoke-pelt",
+   "source": "francis-club-log",
+   "note": "Seen in the listener's photo from that night"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "performedAt",
+   "to": "gig-2022-12-06-mezzrow-farnsworth",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "performedAt",
+   "to": "gig-2023-12-28-smoke-henderson",
+   "source": "bww-smoke-dec-2023",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "performedAt",
+   "to": "gig-2024-12-20-smoke-payton",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "performedAt",
+   "to": "gig-2024-12-30-smoke-coltrane-turre",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "joe-farnsworth",
+   "rel": "performedAt",
+   "to": "gig-2025-04-19-smoke-henderson",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis"
+  },
+  {
+   "from": "john-scofield",
+   "rel": "performedAt",
+   "to": "gig-2024-12-01-blue-scofield",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "john-webber",
+   "rel": "performedAt",
+   "to": "gig-2023-06-01-smoke-coleman",
+   "source": "aaj-smoke-jun-2023",
+   "note": "Lineup from the club listing; not yet confirmed by the listener",
+   "confidence": "tentative"
+  },
+  {
+   "from": "john-webber",
+   "rel": "performedAt",
+   "to": "gig-2025-12-24-smoke-herring",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "luciana-souza",
+   "rel": "performedAt",
+   "to": "gig-2026-05-23-smoke-souza",
+   "source": "bww-smoke-may-2026",
+   "note": "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "matt-brewer",
+   "rel": "performedAt",
+   "to": "gig-2026-06-21-smoke-carrington",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "matthew-stevens",
+   "rel": "performedAt",
+   "to": "gig-2026-06-21-smoke-carrington",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "melissa-aldana",
+   "rel": "performedAt",
+   "to": "gig-2025-10-10-smoke-monk-evans",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "michael-king",
+   "rel": "performedAt",
+   "to": "gig-2026-07-23-blue-note-ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "myron-walden",
+   "rel": "performedAt",
+   "to": "gig-2023-11-22-smoke-weiss",
+   "source": "francis-memory-weiss"
+  },
+  {
+   "from": "nicholas-payton",
+   "rel": "performedAt",
+   "to": "gig-2024-12-01-blue-scofield",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "nicholas-payton",
+   "rel": "performedAt",
+   "to": "gig-2024-12-20-smoke-payton",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "nicholas-payton",
+   "rel": "performedAt",
+   "to": "gig-2026-06-24-smoke-sonny",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "nicolas-bearde",
+   "rel": "performedAt",
+   "to": "gig-2026-12-22-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "performedAt",
+   "to": "gig-2026-07-23-blue-note-ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "nicole-glover",
+   "rel": "performedAt",
+   "to": "gig-2026-10-09-smoke-rosnes",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "performedAt",
+   "to": "gig-2022-07-29-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "performedAt",
+   "to": "gig-2022-07-30-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "performedAt",
+   "to": "gig-2025-10-10-smoke-monk-evans",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "orrin-evans",
+   "rel": "performedAt",
+   "to": "gig-2026-06-21-smoke-carrington",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "peter-bernstein",
+   "rel": "performedAt",
+   "to": "gig-2023-06-01-smoke-coleman",
+   "source": "aaj-smoke-jun-2023",
+   "note": "In the listener's photo and in the listing"
+  },
+  {
+   "from": "peter-washington",
+   "rel": "performedAt",
+   "to": "gig-2024-12-20-smoke-payton",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM"
+  },
+  {
+   "from": "peter-washington",
+   "rel": "performedAt",
+   "to": "gig-2025-04-19-smoke-henderson",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis"
+  },
+  {
+   "from": "randy-brecker",
+   "rel": "performedAt",
+   "to": "gig-2026-12-27-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "renee-rosnes",
+   "rel": "performedAt",
+   "to": "gig-2026-10-09-smoke-rosnes",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "robert-hurst",
+   "rel": "performedAt",
+   "to": "gig-2025-10-10-smoke-monk-evans",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "rogerio-boccato",
+   "rel": "performedAt",
+   "to": "gig-2026-05-23-smoke-souza",
+   "source": "bww-smoke-may-2026",
+   "note": "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "ron-blake",
+   "rel": "performedAt",
+   "to": "gig-2023-11-22-smoke-weiss",
+   "source": "francis-memory-weiss",
+   "confidence": "inferred"
+  },
+  {
+   "from": "savannah-harris",
+   "rel": "performedAt",
+   "to": "gig-2026-07-23-blue-note-ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "steve-davis",
+   "rel": "performedAt",
+   "to": "gig-2023-12-28-smoke-henderson",
+   "source": "bww-smoke-dec-2023",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "steve-davis",
+   "rel": "performedAt",
+   "to": "gig-2025-04-19-smoke-henderson",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "performedAt",
+   "to": "gig-2024-12-30-smoke-coltrane-turre",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "steve-turre",
+   "rel": "performedAt",
+   "to": "gig-2026-12-24-smoke-coltrane-turre",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "tadataka-unno",
+   "rel": "performedAt",
+   "to": "gig-2023-06-01-smoke-coleman",
+   "source": "aaj-smoke-jun-2023",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "performedAt",
+   "to": "gig-2025-10-10-smoke-monk-evans",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "terri-lyne-carrington",
+   "rel": "performedAt",
+   "to": "gig-2026-06-21-smoke-carrington",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "tia-fuller",
+   "rel": "performedAt",
+   "to": "gig-2026-12-26-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "tyler-henderson",
+   "rel": "performedAt",
+   "to": "gig-2026-11-25-smoke-claffy",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "vicente-archer",
+   "rel": "performedAt",
+   "to": "gig-2024-12-01-blue-scofield",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "victor-gould",
+   "rel": "performedAt",
+   "to": "gig-2023-11-22-smoke-weiss",
+   "source": "francis-memory-weiss"
+  },
+  {
+   "from": "victor-jones",
+   "rel": "performedAt",
+   "to": "gig-2022-07-29-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "victor-jones",
+   "rel": "performedAt",
+   "to": "gig-2022-07-30-smoke-watson",
+   "source": "aaj-smoke-reopening-2022",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2023-12-28-smoke-henderson",
+   "source": "bww-smoke-dec-2023",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2023-12-30-smoke-coltrane-milestones",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2024-12-30-smoke-coltrane-turre",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2025-12-24-smoke-herring",
+   "source": "francis-club-log",
+   "note": "Named by the listener; full lineup not yet checked"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2026-12-22-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2026-12-23-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2026-12-24-smoke-coltrane-turre",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2026-12-25-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2026-12-26-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "vincent-herring",
+   "rel": "performedAt",
+   "to": "gig-2026-12-27-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "wayne-escoffery",
+   "rel": "performedAt",
+   "to": "gig-2023-12-30-smoke-coltrane-milestones",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "performedAt",
+   "to": "gig-2025-12-24-smoke-herring",
+   "source": "francis-club-log",
+   "note": "Lineup from the club listing; confirmed by the listener on Dec 26, 2026"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "performedAt",
+   "to": "gig-2026-12-22-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "performedAt",
+   "to": "gig-2026-12-23-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "performedAt",
+   "to": "gig-2026-12-24-smoke-coltrane-turre",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "performedAt",
+   "to": "gig-2026-12-25-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "performedAt",
+   "to": "gig-2026-12-26-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "willie-jones-iii",
+   "rel": "performedAt",
+   "to": "gig-2026-12-27-smoke-coltrane-countdown",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "yasushi-nakamura",
+   "rel": "performedAt",
+   "to": "gig-2024-12-30-smoke-coltrane-turre",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "gig-2016-12-22-smoke-mabern",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2019-12-26-smoke",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-reservation-smoke-2019"
+  },
+  {
+   "from": "gig-2021-11-28-birdland-ofarrill",
+   "rel": "heldAt",
+   "to": "birdland",
+   "source": "birdland-nov-2021"
+  },
+  {
+   "from": "gig-2022-06-17-smoke-pelt",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2022-07-29-smoke-watson",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "aaj-smoke-reopening-2022"
+  },
+  {
+   "from": "gig-2022-07-30-smoke-watson",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "aaj-smoke-reopening-2022"
+  },
+  {
+   "from": "gig-2022-12-06-mezzrow-farnsworth",
+   "rel": "heldAt",
+   "to": "mezzrow",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2023-03-12-birdland-ofarrill",
+   "rel": "heldAt",
+   "to": "birdland",
+   "source": "bww-birdland-mar-2023"
+  },
+  {
+   "from": "gig-2023-06-01-smoke-coleman",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "aaj-smoke-jun-2023"
+  },
+  {
+   "from": "gig-2023-11-22-smoke-weiss",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "aaj-smoke-nov-2023"
+  },
+  {
+   "from": "gig-2023-12-28-smoke-henderson",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "bww-smoke-dec-2023"
+  },
+  {
+   "from": "gig-2023-12-30-smoke-coltrane-milestones",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "gig-2024-12-01-blue-scofield",
+   "rel": "heldAt",
+   "to": "blue-note-nyc",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2024-12-20-smoke-payton",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2024-12-30-smoke-coltrane-turre",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "gig-2025-04-19-smoke-henderson",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2025-10-10-smoke-monk-evans",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "gig-2025-12-24-smoke-herring",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2026-05-23-smoke-souza",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "bww-smoke-may-2026"
+  },
+  {
+   "from": "gig-2026-06-21-smoke-carrington",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "gig-2026-06-24-smoke-sonny",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "gig-2026-07-23-blue-note-ursa-major",
+   "rel": "heldAt",
+   "to": "blue-note-nyc",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "gig-2026-10-09-smoke-rosnes",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "gig-2026-10-14-andys-chicago",
+   "rel": "heldAt",
+   "to": "andys-jazz-club",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2026-11-25-smoke-claffy",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2026-12-22-smoke-coltrane-countdown",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-23-smoke-coltrane-countdown",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-24-smoke-coltrane-turre",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "gig-2026-12-25-smoke-coltrane-countdown",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-26-smoke-coltrane-countdown",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-27-smoke-coltrane-countdown",
+   "rel": "heldAt",
+   "to": "smoke",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2021-11-28-birdland-ofarrill",
+   "rel": "billedAs",
+   "to": "afro-latin-jazz-orchestra",
+   "source": "birdland-nov-2021",
+   "confidence": "tentative"
+  },
+  {
+   "from": "gig-2023-03-12-birdland-ofarrill",
+   "rel": "billedAs",
+   "to": "afro-latin-jazz-orchestra",
+   "source": "bww-birdland-mar-2023",
+   "confidence": "tentative"
+  },
+  {
+   "from": "gig-2023-11-22-smoke-weiss",
+   "rel": "billedAs",
+   "to": "david-weiss-sextet",
+   "source": "aaj-smoke-nov-2023"
+  },
+  {
+   "from": "gig-2023-12-30-smoke-coltrane-milestones",
+   "rel": "billedAs",
+   "to": "milestones-sextet-2023",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "gig-2024-12-30-smoke-coltrane-turre",
+   "rel": "billedAs",
+   "to": "herring-quintet-2024",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "gig-2025-10-10-smoke-monk-evans",
+   "rel": "billedAs",
+   "to": "evans-quartet-2025",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "gig-2026-06-21-smoke-carrington",
+   "rel": "billedAs",
+   "to": "new-standards-2",
+   "source": "smoke-carrington-2026-06-21"
+  },
+  {
+   "from": "gig-2026-06-24-smoke-sonny",
+   "rel": "billedAs",
+   "to": "alexander-quintet-2026",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "gig-2026-07-23-blue-note-ursa-major",
+   "rel": "billedAs",
+   "to": "ursa-major",
+   "source": "donyc-ursa-major-2026-07-24"
+  },
+  {
+   "from": "gig-2026-10-09-smoke-rosnes",
+   "rel": "billedAs",
+   "to": "rosnes-quartet-2026",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "gig-2026-11-25-smoke-claffy",
+   "rel": "billedAs",
+   "to": "claffy-quintet-2026",
+   "source": "francis-club-log"
+  },
+  {
+   "from": "gig-2026-12-22-smoke-coltrane-countdown",
+   "rel": "billedAs",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-23-smoke-coltrane-countdown",
+   "rel": "billedAs",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-24-smoke-coltrane-turre",
+   "rel": "billedAs",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "gig-2026-12-25-smoke-coltrane-countdown",
+   "rel": "billedAs",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-26-smoke-coltrane-countdown",
+   "rel": "billedAs",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-27-smoke-coltrane-countdown",
+   "rel": "billedAs",
+   "to": "countdown-quartet-2026",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2023-12-28-smoke-henderson",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "bww-smoke-dec-2023"
+  },
+  {
+   "from": "gig-2023-12-30-smoke-coltrane-milestones",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "aaj-smoke-dec-2023"
+  },
+  {
+   "from": "gig-2024-12-30-smoke-coltrane-turre",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "aaj-smoke-dec-2024"
+  },
+  {
+   "from": "gig-2025-10-10-smoke-monk-evans",
+   "rel": "tributeTo",
+   "to": "thelonious-monk",
+   "source": "smoke-monk-week1-2025-10-10"
+  },
+  {
+   "from": "gig-2026-06-24-smoke-sonny",
+   "rel": "tributeTo",
+   "to": "sonny-rollins",
+   "source": "smoke-sonny-2026-06-24"
+  },
+  {
+   "from": "gig-2026-10-09-smoke-rosnes",
+   "rel": "tributeTo",
+   "to": "thelonious-monk",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "gig-2026-12-22-smoke-coltrane-countdown",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-23-smoke-coltrane-countdown",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-24-smoke-coltrane-turre",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "smoke-coltrane-2026-12-24"
+  },
+  {
+   "from": "gig-2026-12-25-smoke-coltrane-countdown",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-26-smoke-coltrane-countdown",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "gig-2026-12-27-smoke-coltrane-countdown",
+   "rel": "tributeTo",
+   "to": "john-coltrane",
+   "source": "smoke-coltrane-2026-poster"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2016-12-22-smoke-mabern"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2019-12-26-smoke",
+   "source": "francis-reservation-smoke-2019",
+   "note": "10:30 PM set"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2021-11-28-birdland-ofarrill"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2022-06-17-smoke-pelt"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2022-07-29-smoke-watson"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2022-07-30-smoke-watson"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2022-12-06-mezzrow-farnsworth"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2023-03-12-birdland-ofarrill"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2023-06-01-smoke-coleman"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2023-11-22-smoke-weiss",
+   "source": "francis-ticket-weiss"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2023-12-28-smoke-henderson"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2023-12-30-smoke-coltrane-milestones",
+   "source": "francis-memory-reed"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2024-12-01-blue-scofield"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2024-12-20-smoke-payton"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2024-12-30-smoke-coltrane-turre",
+   "source": "francis-memory-turre",
+   "note": "10 PM set (confirmed Dec 26, 2026)"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2025-04-19-smoke-henderson"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2025-10-10-smoke-monk-evans",
+   "source": "francis-ticket-monk-2025"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2025-12-24-smoke-herring"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-05-23-smoke-souza"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-06-21-smoke-carrington",
+   "source": "francis-memory-carrington"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-06-24-smoke-sonny",
+   "source": "francis-ticket-sonny"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-07-23-blue-note-ursa-major",
+   "source": "francis-club-log",
+   "note": "Photo at 8:50 PM, so the 8 PM set (inferred)"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-10-09-smoke-rosnes",
+   "source": "francis-ticket-rosnes"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-10-14-andys-chicago",
+   "source": "francis-memory-andys",
+   "note": "Around 10 PM; piano player, name unknown"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-11-25-smoke-claffy",
+   "source": "francis-club-log",
+   "note": "Photo at 11 PM exactly; set unclear"
+  },
+  {
+   "from": "francis",
+   "rel": "attended",
+   "to": "gig-2026-12-24-smoke-coltrane-turre",
+   "source": "francis-memory-xmas-2026"
+  }
+ ]
+}
