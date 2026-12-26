@@ -1,0 +1,12 @@
+This repository uses two licenses.
+
+1. Ontology and data: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Applies to: ontology/, data/, jazz-ontology.ttl, viewer/graph.json, images/, results/
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+   Attribution: "Jazz Ontology by Frank Coyle, CC BY 4.0"
+   Facts are drawn from the public sources cited inside the data (mostly Wikipedia,
+   club listings and musicians' own sites). Wikipedia text is not copied; only facts
+   and links are recorded.
+
+2. Code and queries: MIT License (see LICENSE-CODE)
+   Applies to: tools/, queries/, viewer/index.html

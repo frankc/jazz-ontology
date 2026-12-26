@@ -1,0 +1,4980 @@
+# Jazz Ontology (public copy). Ontology and data: CC BY 4.0. See LICENSE.
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix jz: <https://w3id.org/francis/jazz#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix src: <https://w3id.org/francis/jazz/source#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/francis/jazz> a owl:Ontology ;
+    dct:description "Jazz players, their influences and collaborators, the bands and records they lead, and live shows." ;
+    dct:modified "2026-11-26"^^xsd:date ;
+    dct:title "Jazz Ontology"@en ;
+    owl:versionInfo "0.2" .
+
+jz:Listener a owl:Class ;
+    rdfs:label "Listener"@en ;
+    rdfs:subClassOf jz:Person ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty jz:attended ;
+            owl:someValuesFrom jz:Gig ] .
+
+jz:Musician a owl:Class ;
+    rdfs:label "Musician"@en ;
+    rdfs:comment "Defined class: anyone who plays some instrument is a Musician (a reasoner infers this)."@en ;
+    rdfs:subClassOf jz:Person ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty jz:plays ;
+            owl:someValuesFrom jz:Instrument ] .
+
+jz:address a owl:DatatypeProperty ;
+    rdfs:label "address"@en .
+
+jz:alsoKnownAs a owl:DatatypeProperty ;
+    rdfs:label "also known as"@en .
+
+jz:backstory a owl:AnnotationProperty ;
+    rdfs:label "backstory"@en .
+
+jz:birthDate a owl:DatatypeProperty ;
+    rdfs:label "born"@en .
+
+jz:city a owl:DatatypeProperty ;
+    rdfs:label "city"@en .
+
+jz:confidence a owl:AnnotationProperty ;
+    rdfs:label "confidence"@en ;
+    rdfs:comment "'stated' (a source says it), 'inferred' (reasoned from sources) or 'tentative' (the listener's memory, not yet confirmed)." .
+
+jz:date a owl:DatatypeProperty ;
+    rdfs:label "date"@en ;
+    rdfs:range xsd:date .
+
+jz:dateLabel a owl:DatatypeProperty ;
+    rdfs:label "date (as text)"@en ;
+    rdfs:comment "Human-readable date when the exact day is unknown."@en .
+
+jz:deathDate a owl:DatatypeProperty ;
+    rdfs:label "died"@en .
+
+jz:heldAt a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "held at"@en ;
+    rdfs:domain jz:Gig ;
+    rdfs:range jz:Venue .
+
+jz:hometown a owl:DatatypeProperty ;
+    rdfs:label "hometown"@en ;
+    rdfs:range xsd:string .
+
+jz:jon-faddis a jz:Person ;
+    rdfs:label "Jon Faddis"@en ;
+    jz:plays jz:trumpet .
+
+jz:nySceneSince a owl:DatatypeProperty ;
+    rdfs:label "on the NY scene since"@en ;
+    rdfs:range xsd:gYear .
+
+jz:seenLive a owl:DatatypeProperty ;
+    rdfs:label "seen live"@en ;
+    rdfs:range xsd:boolean .
+
+jz:sets a owl:DatatypeProperty ;
+    rdfs:label "sets"@en ;
+    rdfs:range xsd:integer .
+
+jz:sortKey a owl:DatatypeProperty ;
+    rdfs:label "sort key"@en ;
+    rdfs:comment "YYYY or YYYY-MM used to order a gig in the show log when jz:date is unknown."@en .
+
+jz:source a owl:AnnotationProperty ;
+    rdfs:label "source"@en ;
+    rdfs:comment "Points from a node, or from an owl:Axiom annotating one triple, to the jz:Source that backs it. A show link (performedAt, heldAt, billedAs) with no axiom of its own inherits the gig's sources."@en ;
+    rdfs:subPropertyOf dct:source .
+
+jz:tributeTo a owl:ObjectProperty ;
+    rdfs:label "tribute to"@en ;
+    rdfs:comment "The show celebrates this musician's music."@en ;
+    rdfs:domain jz:Gig ;
+    rdfs:range jz:Person .
+
+jz:url a owl:DatatypeProperty ;
+    rdfs:label "url"@en ;
+    rdfs:range xsd:anyURI .
+
+jz:year a owl:DatatypeProperty ;
+    rdfs:label "released"@en ;
+    rdfs:range xsd:gYear .
+
+jz:andys-jazz-club a jz:Venue ;
+    rdfs:label "Andy's Jazz Club"@en ;
+    jz:address "11 E Hubbard Street" ;
+    jz:city "Chicago (River North)" .
+
+jz:billy-eckstine a jz:Person ;
+    rdfs:label "Billy Eckstine"@en ;
+    jz:leaderOf jz:billy-eckstine-orchestra .
+
+jz:caroline-davis a jz:Person ;
+    rdfs:label "Caroline Davis"@en ;
+    jz:memberOf jz:new-standards-2 ;
+    jz:performedAt jz:gig-2026-06-21-smoke-carrington ;
+    jz:plays jz:alto-sax ;
+    jz:seenLive true ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+jz:charles-fambrough a jz:Person ;
+    rdfs:label "Charles Fambrough"@en ;
+    jz:memberOf jz:jazz-messengers ;
+    jz:plays jz:bass .
+
+jz:chico-pinheiro a jz:Person ;
+    rdfs:label "Chico Pinheiro"@en ;
+    jz:performedAt jz:gig-2026-05-23-smoke-souza ;
+    jz:plays jz:guitar .
+
+jz:david-hazeltine a jz:Person ;
+    rdfs:label "David Hazeltine"@en ;
+    jz:performedAt jz:gig-2025-04-19-smoke-henderson ;
+    jz:plays jz:piano .
+
+jz:david-kikoski a jz:Person ;
+    rdfs:label "David Kikoski"@en ;
+    jz:memberOf jz:alexander-quintet-2026 ;
+    jz:performedAt jz:gig-2026-06-24-smoke-sonny ;
+    jz:plays jz:piano ;
+    jz:seenLive true ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+jz:dezron-douglas a jz:Person ;
+    rdfs:label "Dezron Douglas"@en ;
+    jz:performedAt jz:gig-2023-12-28-smoke-henderson ;
+    jz:plays jz:bass .
+
+jz:donald-brown a jz:Person ;
+    rdfs:label "Donald Brown"@en ;
+    jz:memberOf jz:jazz-messengers .
+
+jz:george-coleman-jr a jz:Person ;
+    rdfs:label "George Coleman Jr."@en ;
+    jz:performedAt jz:gig-2023-06-01-smoke-coleman ;
+    jz:plays jz:drums .
+
+jz:hasMember a owl:ObjectProperty ;
+    rdfs:label "has member"@en .
+
+jz:hasPerformer a owl:ObjectProperty ;
+    rdfs:label "performers"@en .
+
+jz:influenced a owl:ObjectProperty ;
+    rdfs:label "influenced"@en .
+
+jz:james-williams a jz:Person ;
+    rdfs:label "James Williams"@en ;
+    jz:memberOf jz:jazz-messengers ;
+    jz:plays jz:piano .
+
+jz:ledBy a owl:ObjectProperty ;
+    rdfs:label "led by"@en .
+
+jz:luciana-souza a jz:Person ;
+    rdfs:label "Luciana Souza"@en ;
+    jz:performedAt jz:gig-2026-05-23-smoke-souza ;
+    jz:plays jz:vocals .
+
+jz:matt-brewer a jz:Person ;
+    rdfs:label "Matt Brewer"@en ;
+    jz:memberOf jz:new-standards-2 ;
+    jz:performedAt jz:gig-2026-06-21-smoke-carrington ;
+    jz:plays jz:bass ;
+    jz:seenLive true ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+jz:matthew-stevens a jz:Person ;
+    rdfs:label "Matthew Stevens"@en ;
+    jz:memberOf jz:new-standards-2 ;
+    jz:performedAt jz:gig-2026-06-21-smoke-carrington ;
+    jz:plays jz:guitar ;
+    jz:seenLive true ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+jz:mezzrow a jz:Venue ;
+    rdfs:label "Mezzrow"@en ;
+    jz:city "New York (Greenwich Village)" .
+
+jz:nicolas-bearde a jz:Person ;
+    rdfs:label "Nicolas Bearde"@en ;
+    jz:performedAt jz:gig-2026-12-22-smoke-coltrane-countdown ;
+    jz:plays jz:vocals .
+
+jz:organ a jz:Instrument ;
+    rdfs:label "Hammond organ"@en .
+
+jz:percussion a jz:Instrument ;
+    rdfs:label "Percussion"@en .
+
+jz:rogerio-boccato a jz:Person ;
+    rdfs:label "Rogério Boccato"@en ;
+    jz:performedAt jz:gig-2026-05-23-smoke-souza ;
+    jz:plays jz:percussion .
+
+jz:seashells a jz:Instrument ;
+    rdfs:label "Seashells"@en .
+
+jz:tadataka-unno a jz:Person ;
+    rdfs:label "Tadataka Unno"@en ;
+    jz:performedAt jz:gig-2023-06-01-smoke-coleman ;
+    jz:plays jz:piano .
+
+jz:taught a owl:ObjectProperty ;
+    rdfs:label "taught or mentored"@en .
+
+jz:tia-fuller a jz:Person ;
+    rdfs:label "Tia Fuller"@en ;
+    jz:performedAt jz:gig-2026-12-26-smoke-coltrane-countdown ;
+    jz:plays jz:alto-sax .
+
+jz:vicente-archer a jz:Person ;
+    rdfs:label "Vicente Archer"@en ;
+    jz:performedAt jz:gig-2024-12-01-blue-scofield ;
+    jz:plays jz:bass .
+
+jz:wayne-escoffery a jz:Person ;
+    rdfs:label "Wayne Escoffery"@en ;
+    jz:memberOf jz:milestones-sextet-2023 ;
+    jz:performedAt jz:gig-2023-12-30-smoke-coltrane-milestones ;
+    jz:plays jz:tenor-sax ;
+    jz:seenLive true ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+jz:yasushi-nakamura a jz:Person ;
+    rdfs:label "Yasushi Nakamura"@en ;
+    jz:memberOf jz:herring-quintet-2024 ;
+    jz:performedAt jz:gig-2024-12-30-smoke-coltrane-turre ;
+    jz:plays jz:bass ;
+    jz:seenLive true ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+src:aaj-smoke-dec-2024 a jz:Source ;
+    rdfs:label "All About Jazz: Smoke Jazz Club December 2024 schedule (12th annual Coltrane Festival)" ;
+    jz:url "https://www.allaboutjazz.com/news/announcing-smoke-jazz-clubs-december-line-up-featuring-the-12th-annual-coltrane-festival-with-ravi-coltranes-smoke-debut-a-spectacular-new-years-eve-celebration-catherine-russell-and-sean-mason-and-more"^^xsd:anyURI .
+
+src:aaj-walton-giant-steps a jz:Source ;
+    rdfs:label "All About Jazz: Cedar Walton on Giant Steps" ;
+    jz:url "https://www.allaboutjazz.com/news/cedar-walton-on-giant-steps/"^^xsd:anyURI .
+
+src:francis-memory-carrington a jz:Source ;
+    rdfs:label "Listener's account: saw Terri Lyne Carrington at Smoke on 6/21/26" ;
+    jz:url "https://tickets.smokejazz.com/r/terri-lyne-carrington-quartet"^^xsd:anyURI .
+
+src:francis-memory-mcbride a jz:Source ;
+    rdfs:label "Listener's account: saw Christian McBride with Ursa Major at Blue Note NYC in the last six months" ;
+    jz:url "https://donyc.com/events/2026/7/24/christian-mcbride-ursa-major-tickets"^^xsd:anyURI .
+
+src:francis-memory-reed a jz:Source ;
+    rdfs:label "Listener's account: 12/30/23 Eric Reed and Steve Turre at Smoke" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-ends-the-year-with-the-11th-annual-coltrane-festival-countdown-2024-new-years-eve-celebration-with-carla-cook-and-more"^^xsd:anyURI .
+
+src:francis-memory-turre a jz:Source ;
+    rdfs:label "Listener's account: saw Vincent Herring and Steve Turre on 12/30/24" ;
+    jz:url "https://tickets.smokejazz.com/r/countdown-2025-coltrane-festival-steve-turre-with-the-vincent-herring-quintet-featuring-george-cables"^^xsd:anyURI .
+
+src:francis-memory-xmas-2026 a jz:Source ;
+    rdfs:label "Listener's note: heard Steve Turre, Vincent Herring, Eric Scott Reed, Gerald Cannon and Willie Jones III at Smoke on Dec 24, 2026 (10 PM set)" ;
+    jz:url "https://tickets.smokejazz.com/shows/13840?date=2026-12-24"^^xsd:anyURI .
+
+src:francis-ticket-monk-2025 a jz:Source ;
+    rdfs:label "Listener's Smoke ticket (Fri Oct 10, 2025)" ;
+    jz:url "https://tickets.smokejazz.com/shows/8375/2025-10-10"^^xsd:anyURI .
+
+src:francis-ticket-sonny a jz:Source ;
+    rdfs:label "Listener's Smoke ticket (Wed June 24, 2026)" ;
+    jz:url "https://tickets.smokejazz.com/shows/11849/2026-06-24"^^xsd:anyURI .
+
+src:francis-ticket-weiss a jz:Source ;
+    rdfs:label "Listener's Smoke ticket (Wed Nov 22, 2023)" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-november-concert-schedule-including-three-virtuosic-trumpeters-nicholas-payton-david-weiss-and-jeremy-pelt"^^xsd:anyURI .
+
+src:livenation-ursa-major-2026-07-26 a jz:Source ;
+    rdfs:label "Live Nation: Christian McBride & Ursa Major at Blue Note, Sun Jul 26, 2026, 8:00 PM" ;
+    jz:url "https://www.livenation.com/event/rZ7HnEZ1AfqMaK/christian-mcbride-ursa-major"^^xsd:anyURI .
+
+src:mato-mcbride-2026-07-23 a jz:Source ;
+    rdfs:label "ma.to: Christian McBride & Ursa Major, Blue Note New York, Thu Jul 23, 2026" ;
+    jz:url "https://ma.to/event/christian-mcbride-ursa-major-23-jul-2026-2230"^^xsd:anyURI .
+
+src:wiki-defrancesco a jz:Source ;
+    rdfs:label "Wikipedia: Joey DeFrancesco" ;
+    jz:url "https://en.wikipedia.org/wiki/Joey_DeFrancesco"^^xsd:anyURI .
+
+jz:alan-dawson a jz:Person ;
+    rdfs:label "Alan Dawson"@en .
+
+jz:arturo-ofarrill a jz:Person ;
+    rdfs:label "Arturo O'Farrill"@en ;
+    jz:leaderOf jz:afro-latin-jazz-orchestra ;
+    jz:performedAt jz:gig-2021-11-28-birdland-ofarrill,
+        jz:gig-2023-03-12-birdland-ofarrill ;
+    jz:plays jz:piano .
+
+jz:arturo-sandoval a jz:Person ;
+    rdfs:label "Arturo Sandoval"@en .
+
+jz:barry-harris a jz:Person ;
+    rdfs:label "Barry Harris"@en .
+
+jz:bill-evans a jz:Person ;
+    rdfs:label "Bill Evans"@en .
+
+jz:billedAs a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "billed as"@en ;
+    rdfs:domain jz:Gig ;
+    rdfs:range jz:Ensemble .
+
+jz:billy-drummond a jz:Person ;
+    rdfs:label "Billy Drummond"@en .
+
+jz:birdland a jz:Venue ;
+    rdfs:label "Birdland"@en ;
+    jz:city "New York (Midtown)" .
+
+jz:blue-mitchell a jz:Person ;
+    rdfs:label "Blue Mitchell"@en .
+
+jz:blue-note-nyc a jz:Venue ;
+    rdfs:label "Blue Note Jazz Club"@en ;
+    jz:address "131 West Third Street" ;
+    jz:city "New York (Greenwich Village)" .
+
+jz:bob-stewart a jz:Person ;
+    rdfs:label "Bob Stewart (tuba)"@en .
+
+jz:bobby-hutcherson a jz:Person ;
+    rdfs:label "Bobby Hutcherson"@en .
+
+jz:bud-powell a jz:Person ;
+    rdfs:label "Bud Powell"@en .
+
+jz:cannonball-adderley a jz:Person ;
+    rdfs:label "Cannonball Adderley"@en .
+
+jz:carlos-santana a jz:Person ;
+    rdfs:label "Carlos Santana"@en .
+
+jz:cassandra-wilson a jz:Person ;
+    rdfs:label "Cassandra Wilson"@en .
+
+jz:charlie-parker a jz:Person ;
+    rdfs:label "Charlie Parker"@en .
+
+jz:chris-anderson a jz:Person ;
+    rdfs:label "Chris Anderson"@en .
+
+jz:christian-scott a jz:Person ;
+    rdfs:label "Christian Scott"@en .
+
+jz:clare-fischer a jz:Person ;
+    rdfs:label "Clare Fischer"@en .
+
+jz:curtis-lundy a jz:Person ;
+    rdfs:label "Curtis Lundy"@en ;
+    jz:performedAt jz:gig-2022-07-29-smoke-watson,
+        jz:gig-2022-07-30-smoke-watson ;
+    jz:plays jz:bass .
+
+jz:cyrus-chestnut a jz:Person ;
+    rdfs:label "Cyrus Chestnut"@en .
+
+jz:dee-dee-bridgewater a jz:Person ;
+    rdfs:label "Dee Dee Bridgewater"@en .
+
+jz:delfeayo-marsalis a jz:Person ;
+    rdfs:label "Delfeayo Marsalis"@en .
+
+jz:dexter-gordon a jz:Person ;
+    rdfs:label "Dexter Gordon"@en .
+
+jz:diana-krall a jz:Person ;
+    rdfs:label "Diana Krall"@en .
+
+jz:dizzy-gillespie a jz:Person ;
+    rdfs:label "Dizzy Gillespie"@en .
+
+jz:don-braden a jz:Person ;
+    rdfs:label "Don Braden"@en .
+
+jz:donald-byrd a jz:Person ;
+    rdfs:label "Donald Byrd"@en .
+
+jz:dwayne-burno a jz:Person ;
+    rdfs:label "Dwayne Burno"@en .
+
+jz:earl-hines a jz:Person ;
+    rdfs:label "Earl Hines"@en .
+
+jz:eliot-zigmund a jz:Person ;
+    rdfs:label "Eliot Zigmund"@en .
+
+jz:ely-perlman a jz:Person ;
+    rdfs:label "Ely Perlman"@en ;
+    jz:memberOf jz:ursa-major ;
+    jz:performedAt jz:gig-2026-07-23-blue-note-ursa-major ;
+    jz:plays jz:guitar ;
+    jz:seenLive true ;
+    jz:source src:donyc-ursa-major-2026-07-24 .
+
+jz:emmet-cohen a jz:Person ;
+    rdfs:label "Emmet Cohen"@en .
+
+jz:erroll-garner a jz:Person ;
+    rdfs:label "Erroll Garner"@en .
+
+jz:esperanza-spalding a jz:Person ;
+    rdfs:label "Esperanza Spalding"@en .
+
+jz:fletcher-henderson a jz:Person ;
+    rdfs:label "Fletcher Henderson"@en .
+
+jz:freddie-cole a jz:Person ;
+    rdfs:label "Freddie Cole"@en .
+
+jz:george-cables a jz:Person ;
+    rdfs:label "George Cables"@en ;
+    jz:memberOf jz:herring-quintet-2024 ;
+    jz:performedAt jz:gig-2024-12-30-smoke-coltrane-turre,
+        jz:gig-2025-12-24-smoke-herring ;
+    jz:plays jz:piano ;
+    jz:seenLive true ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+jz:george-colligan a jz:Person ;
+    rdfs:label "George Colligan"@en .
+
+jz:george-garzone a jz:Person ;
+    rdfs:label "George Garzone"@en .
+
+jz:geri-allen a jz:Person ;
+    rdfs:label "Geri Allen"@en .
+
+jz:gig-2019-12-26-smoke a jz:Gig ;
+    rdfs:label "Late set at Smoke (band to identify; attendance confirmed, no photos)"@en ;
+    jz:date "2019-12-26"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:francis-reservation-smoke-2019 .
+
+jz:gig-2026-10-14-andys-chicago a jz:Gig ;
+    rdfs:label "Late set at Andy's Jazz Club, Chicago (pianist to identify)"@en ;
+    jz:date "2026-10-14"^^xsd:date ;
+    jz:heldAt jz:andys-jazz-club ;
+    jz:source src:francis-club-log,
+        src:francis-memory-andys .
+
+jz:greg-osby a jz:Person ;
+    rdfs:label "Greg Osby"@en .
+
+jz:gregg-august a jz:Person ;
+    rdfs:label "Gregg August"@en .
+
+jz:hannibal-peterson a jz:Person ;
+    rdfs:label "Hannibal Peterson"@en .
+
+jz:jack-dejohnette a jz:Person ;
+    rdfs:label "Jack DeJohnette"@en .
+
+jz:jaki-byard a jz:Person ;
+    rdfs:label "Jaki Byard"@en .
+
+jz:jimmy-smith a jz:Person ;
+    rdfs:label "Jimmy Smith"@en .
+
+jz:john-clayton a jz:Person ;
+    rdfs:label "John Clayton"@en .
+
+jz:john-webber a jz:Person ;
+    rdfs:label "John Webber"@en ;
+    jz:performedAt jz:gig-2023-06-01-smoke-coleman,
+        jz:gig-2025-12-24-smoke-herring ;
+    jz:plays jz:bass .
+
+jz:johnny-oneal a jz:Person ;
+    rdfs:label "Johnny O'Neal"@en .
+
+jz:kenny-barron a jz:Person ;
+    rdfs:label "Kenny Barron"@en .
+
+jz:kenny-garrett a jz:Person ;
+    rdfs:label "Kenny Garrett"@en .
+
+jz:keyboards a jz:Instrument ;
+    rdfs:label "Keyboards"@en .
+
+jz:kurt-rosenwinkel a jz:Person ;
+    rdfs:label "Kurt Rosenwinkel"@en .
+
+jz:lee-morgan a jz:Person ;
+    rdfs:label "Lee Morgan"@en .
+
+jz:lionel-hampton a jz:Person ;
+    rdfs:label "Lionel Hampton"@en .
+
+jz:maceo-parker a jz:Person ;
+    rdfs:label "Maceo Parker"@en .
+
+jz:mary-lou-williams a jz:Person ;
+    rdfs:label "Mary Lou Williams"@en .
+
+jz:michael-king a jz:Person ;
+    rdfs:label "Michael King"@en ;
+    jz:memberOf jz:ursa-major ;
+    jz:performedAt jz:gig-2026-07-23-blue-note-ursa-major ;
+    jz:plays jz:keyboards ;
+    jz:seenLive true ;
+    jz:source src:donyc-ursa-major-2026-07-24 .
+
+jz:miles-davis a jz:Person ;
+    rdfs:label "Miles Davis"@en .
+
+jz:milt-hinton a jz:Person ;
+    rdfs:label "Milt Hinton"@en .
+
+jz:milt-jackson a jz:Person ;
+    rdfs:label "Milt Jackson"@en .
+
+jz:mingus-big-band a jz:Ensemble ;
+    rdfs:label "Mingus Big Band"@en .
+
+jz:mulgrew-miller a jz:Person ;
+    rdfs:label "Mulgrew Miller"@en .
+
+jz:myron-walden a jz:Person ;
+    rdfs:label "Myron Walden"@en ;
+    jz:memberOf jz:david-weiss-sextet ;
+    jz:performedAt jz:gig-2023-11-22-smoke-weiss ;
+    jz:plays jz:alto-sax ;
+    jz:seenLive true ;
+    jz:source src:francis-memory-weiss .
+
+jz:nat-adderley a jz:Person ;
+    rdfs:label "Nat Adderley"@en .
+
+jz:new-jazz-composers-octet a jz:Ensemble ;
+    rdfs:label "New Jazz Composers Octet"@en .
+
+jz:one-for-all a jz:Ensemble ;
+    rdfs:label "One for All"@en .
+
+jz:peter-washington a jz:Person ;
+    rdfs:label "Peter Washington"@en ;
+    jz:performedAt jz:gig-2024-12-20-smoke-payton,
+        jz:gig-2025-04-19-smoke-henderson ;
+    jz:plays jz:bass .
+
+jz:point-of-departure a jz:Ensemble ;
+    rdfs:label "Point of Departure"@en .
+
+jz:ray-brown a jz:Person ;
+    rdfs:label "Ray Brown"@en .
+
+jz:ray-charles a jz:Person ;
+    rdfs:label "Ray Charles"@en .
+
+jz:rec-benack-third-time-2023 a jz:Recording ;
+    rdfs:label "Third Time's the Charm"@en ;
+    jz:source src:wiki-benack ;
+    jz:year "2023"^^xsd:gYear .
+
+jz:rec-blakey-keystone3-1982 a jz:Recording ;
+    rdfs:label "Keystone 3 (live at Keystone Korner, January 1982)"@en ;
+    jz:source src:wiki-keystone3 ;
+    jz:year "1982"^^xsd:gYear .
+
+jz:rec-blakey-straight-ahead-1981 a jz:Recording ;
+    rdfs:label "Straight Ahead (live at Keystone Korner, June 1981)"@en ;
+    jz:source src:wm-1981-06-03 ;
+    jz:year "1981"^^xsd:gYear .
+
+jz:rec-claffy-2016 a jz:Recording ;
+    rdfs:label "Claffy"@en ;
+    jz:source src:jma-claffy ;
+    jz:year "2016"^^xsd:gYear .
+
+jz:rec-claffy-big-orange-2022 a jz:Recording ;
+    rdfs:label "Music From Big Orange"@en ;
+    jz:source src:jma-claffy,
+        src:smoke-listing ;
+    jz:year "2022"^^xsd:gYear .
+
+jz:rec-claffy-good-spirits-2022 a jz:Recording ;
+    rdfs:label "Good Spirits"@en ;
+    jz:source src:jma-claffy,
+        src:smoke-listing ;
+    jz:year "2022"^^xsd:gYear .
+
+jz:rec-claffy-ii-2019 a jz:Recording ;
+    rdfs:label "Claffy II"@en ;
+    jz:source src:jma-claffy ;
+    jz:year "2019"^^xsd:gYear .
+
+jz:rec-claffy-memento-2024 a jz:Recording ;
+    rdfs:label "Memento"@en ;
+    jz:source src:jma-claffy ;
+    jz:year "2024"^^xsd:gYear .
+
+jz:rec-claffy-standards-2018 a jz:Recording ;
+    rdfs:label "Standards: What Are You Doing the Rest of Your Life?"@en ;
+    jz:source src:jma-claffy,
+        src:smoke-listing ;
+    jz:year "2018"^^xsd:gYear .
+
+jz:rec-glover-first-record-2015 a jz:Recording ;
+    rdfs:label "First Record"@en ;
+    jz:source src:whirlwind-glover ;
+    jz:year "2015"^^xsd:gYear .
+
+jz:rec-henderson-love-endures-2025 a jz:Recording ;
+    rdfs:label "Love Endures"@en ;
+    jz:source src:aaj-henderson ;
+    jz:year "2025"^^xsd:gYear .
+
+jz:rec-rosnes-beloved-of-the-sky-2018 a jz:Recording ;
+    rdfs:label "Beloved of the Sky"@en ;
+    jz:source src:wiki-rosnes ;
+    jz:year "2018"^^xsd:gYear .
+
+jz:rec-rosnes-black-narcissus-2009 a jz:Recording ;
+    rdfs:label "Black Narcissus: A Tribute to Joe Henderson"@en ;
+    jz:source src:wiki-rosnes ;
+    jz:year "2009"^^xsd:gYear .
+
+jz:rec-rosnes-face-to-face-1989 a jz:Recording ;
+    rdfs:label "Face to Face"@en ;
+    jz:source src:wiki-rosnes ;
+    jz:year "1989"^^xsd:gYear .
+
+jz:rec-rosnes-kinds-of-love-2021 a jz:Recording ;
+    rdfs:label "Kinds of Love"@en ;
+    jz:source src:wiki-rosnes ;
+    jz:year "2021"^^xsd:gYear .
+
+jz:rec-rosnes-written-in-the-rocks-2016 a jz:Recording ;
+    rdfs:label "Written in the Rocks"@en ;
+    jz:source src:wiki-rosnes ;
+    jz:year "2016"^^xsd:gYear .
+
+jz:rec-shaw-echoes-2021 a jz:Recording ;
+    rdfs:label "Echoes"@en ;
+    jz:source src:wiki-shaw ;
+    jz:year "2021"^^xsd:gYear .
+
+jz:rec-shaw-optimism-2008 a jz:Recording ;
+    rdfs:label "Optimism"@en ;
+    jz:source src:wiki-shaw ;
+    jz:year "2008"^^xsd:gYear .
+
+jz:rec-shaw-painter-2025 a jz:Recording ;
+    rdfs:label "Painter of the Invisible"@en ;
+    jz:source src:wiki-shaw ;
+    jz:year "2025"^^xsd:gYear .
+
+jz:rec-shaw-perspective-2005 a jz:Recording ;
+    rdfs:label "Perspective"@en ;
+    jz:source src:wiki-shaw ;
+    jz:year "2005"^^xsd:gYear .
+
+jz:rec-shaw-soundtrack-2013 a jz:Recording ;
+    rdfs:label "Soundtrack of Things to Come"@en ;
+    jz:source src:wiki-shaw ;
+    jz:year "2013"^^xsd:gYear .
+
+jz:rec-stewart-band-menu-2018 a jz:Recording ;
+    rdfs:label "Band Menu"@en ;
+    jz:source src:wiki-stewart ;
+    jz:year "2018"^^xsd:gYear .
+
+jz:rec-stewart-snide-remarks-1995 a jz:Recording ;
+    rdfs:label "Snide Remarks"@en ;
+    jz:source src:wiki-stewart ;
+    jz:year "1995"^^xsd:gYear .
+
+jz:rec-stewart-telepathy-1997 a jz:Recording ;
+    rdfs:label "Telepathy"@en ;
+    jz:source src:wiki-stewart ;
+    jz:year "1997"^^xsd:gYear .
+
+jz:ron-blake a jz:Person ;
+    rdfs:label "Ron Blake"@en ;
+    jz:confidence "inferred" ;
+    jz:memberOf jz:david-weiss-sextet ;
+    jz:performedAt jz:gig-2023-11-22-smoke-weiss ;
+    jz:seenLive true ;
+    jz:source src:francis-memory-weiss .
+
+jz:rufus-reid a jz:Person ;
+    rdfs:label "Rufus Reid"@en .
+
+jz:sam-jones a jz:Person ;
+    rdfs:label "Sam Jones"@en .
+
+jz:sanctified-shells a jz:Ensemble ;
+    rdfs:label "Sanctified Shells"@en .
+
+jz:savannah-harris a jz:Person ;
+    rdfs:label "Savannah Harris"@en ;
+    jz:memberOf jz:ursa-major ;
+    jz:performedAt jz:gig-2026-07-23-blue-note-ursa-major ;
+    jz:plays jz:drums ;
+    jz:seenLive true ;
+    jz:source src:donyc-ursa-major-2026-07-24 .
+
+jz:sfjazz-collective a jz:Ensemble ;
+    rdfs:label "SFJAZZ Collective"@en .
+
+jz:snl-band a jz:Ensemble ;
+    rdfs:label "Saturday Night Live house band"@en .
+
+jz:stan-getz a jz:Person ;
+    rdfs:label "Stan Getz"@en .
+
+jz:stanley-turrentine a jz:Person ;
+    rdfs:label "Stanley Turrentine"@en .
+
+jz:steve-davis a jz:Person ;
+    rdfs:label "Steve Davis"@en ;
+    jz:performedAt jz:gig-2023-12-28-smoke-henderson,
+        jz:gig-2025-04-19-smoke-henderson ;
+    jz:plays jz:trombone .
+
+jz:the-bad-plus a jz:Ensemble ;
+    rdfs:label "The Bad Plus"@en .
+
+jz:the-cookers a jz:Ensemble ;
+    rdfs:label "The Cookers"@en .
+
+jz:tootie-heath a jz:Person ;
+    rdfs:label "Albert \"Tootie\" Heath"@en .
+
+jz:trombone a jz:Instrument ;
+    rdfs:label "Trombone"@en .
+
+jz:ulysses-owens-jr a jz:Person ;
+    rdfs:label "Ulysses Owens Jr."@en .
+
+jz:victor-gould a jz:Person ;
+    rdfs:label "Victor Gould"@en ;
+    jz:memberOf jz:david-weiss-sextet ;
+    jz:performedAt jz:gig-2023-11-22-smoke-weiss ;
+    jz:plays jz:piano ;
+    jz:seenLive true ;
+    jz:source src:francis-memory-weiss .
+
+jz:victor-jones a jz:Person ;
+    rdfs:label "Victor Jones"@en ;
+    jz:performedAt jz:gig-2022-07-29-smoke-watson,
+        jz:gig-2022-07-30-smoke-watson ;
+    jz:plays jz:drums .
+
+jz:wallace-roney a jz:Person ;
+    rdfs:label "Wallace Roney"@en .
+
+jz:woody-shaw a jz:Person ;
+    rdfs:label "Woody Shaw"@en .
+
+jz:wycliffe-gordon a jz:Person ;
+    rdfs:label "Wycliffe Gordon"@en .
+
+src:aaj-claffy a jz:Source ;
+    rdfs:label "All About Jazz: Alexander Claffy" ;
+    jz:url "https://www.allaboutjazz.com/musicians/alexander-claffy"^^xsd:anyURI .
+
+src:francis-memory-andys a jz:Source ;
+    rdfs:label "Listener's account: at Andy's Jazz Club, Chicago, Oct 14, around 10 PM, piano player" ;
+    jz:url "https://andysjazzclub.com/music-calendar/"^^xsd:anyURI .
+
+src:francis-reservation-smoke-2019 a jz:Source ;
+    rdfs:label "Listener's Smoke reservation: Thursday, December 26, 2019 at 10:30 PM" ;
+    jz:url "https://www.smokejazz.com"^^xsd:anyURI .
+
+src:francis-ticket-rosnes a jz:Source ;
+    rdfs:label "Listener's Smoke ticket (Fri Oct 9, 2026)" ;
+    jz:url "https://tickets.smokejazz.com/r/monk-festival-renee-rosnes-quartet-moknks-sphere"^^xsd:anyURI .
+
+src:md-allen a jz:Source ;
+    rdfs:label "Modern Drummer (2016): Carl Allen, Learning From the Giants" ;
+    jz:url "https://www.moderndrummer.com/2016/06/carl-allen-learning-giants/"^^xsd:anyURI .
+
+src:pas-allen a jz:Source ;
+    rdfs:label "Percussive Arts Society (2022): Impressions of Art Blakey, a conversation with Carl Allen" ;
+    jz:url "https://pas.org/pas-blog/impressions-of-art-blakey-a-conversation-with-carl-allen/"^^xsd:anyURI .
+
+src:tce-rosnes a jz:Source ;
+    rdfs:label "The Canadian Encyclopedia: Renee Rosnes" ;
+    jz:url "https://thecanadianencyclopedia.ca/en/article/renee-rosnes-emc"^^xsd:anyURI .
+
+src:wiki-coltrane a jz:Source ;
+    rdfs:label "Wikipedia: John Coltrane" ;
+    jz:url "https://en.wikipedia.org/wiki/John_Coltrane"^^xsd:anyURI .
+
+src:wiki-keystone3 a jz:Source ;
+    rdfs:label "Wikipedia: Keystone 3" ;
+    jz:url "https://en.wikipedia.org/wiki/Keystone_3"^^xsd:anyURI .
+
+src:wiki-turre-discography a jz:Source ;
+    rdfs:label "Wikipedia: Steve Turre discography (sideman albums)" ;
+    jz:url "https://en.wikipedia.org/wiki/Steve_Turre_discography"^^xsd:anyURI .
+
+src:wm-1982-01-12 a jz:Source ;
+    rdfs:label "Wynton Marsalis tour archive: Keystone Korner, January 12, 1982" ;
+    jz:url "https://wyntonmarsalis.org/tour/detail/15879"^^xsd:anyURI .
+
+src:wm-archive a jz:Source ;
+    rdfs:label "Wynton Marsalis tour archive: Art Blakey and the Jazz Messengers (Jun 1980 - Feb 1982)" ;
+    jz:url "https://wyntonmarsalis.org/tour/archive/ensemble/art-blakey-and-the-jazz-messengers"^^xsd:anyURI .
+
+jz:bill-pierce a jz:Person ;
+    rdfs:label "Bill Pierce"@en ;
+    jz:memberOf jz:jazz-messengers ;
+    jz:plays jz:tenor-sax .
+
+jz:buster-williams a jz:Person ;
+    rdfs:label "Buster Williams"@en ;
+    jz:memberOf jz:milestones-sextet-2023 ;
+    jz:performedAt jz:gig-2023-12-30-smoke-coltrane-milestones ;
+    jz:plays jz:bass ;
+    jz:seenLive true ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+jz:gig-2022-12-06-mezzrow-farnsworth a jz:Gig ;
+    rdfs:label "Joe Farnsworth at Mezzrow"@en ;
+    rdfs:comment "Date from the photo log; no lineup listing found" ;
+    jz:date "2022-12-06"^^xsd:date ;
+    jz:heldAt jz:mezzrow ;
+    jz:source src:francis-club-log .
+
+jz:harold-mabern a jz:Person ;
+    rdfs:label "Harold Mabern"@en ;
+    jz:performedAt jz:gig-2016-12-22-smoke-mabern ;
+    jz:seenLive true .
+
+jz:jeremy-pelt a jz:Person ;
+    rdfs:label "Jeremy Pelt"@en ;
+    jz:memberOf jz:milestones-sextet-2023 ;
+    jz:performedAt jz:gig-2022-06-17-smoke-pelt,
+        jz:gig-2023-12-30-smoke-coltrane-milestones,
+        jz:gig-2026-12-23-smoke-coltrane-countdown ;
+    jz:plays jz:trumpet ;
+    jz:seenLive true ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+jz:jimmy-heath a jz:Person ;
+    rdfs:label "Jimmy Heath"@en ;
+    jz:memberOf jz:heath-brothers .
+
+jz:larry-goldings a jz:Person ;
+    rdfs:label "Larry Goldings"@en ;
+    jz:memberOf jz:goldings-bernstein-stewart .
+
+jz:nicholas-payton a jz:Person ;
+    rdfs:label "Nicholas Payton"@en ;
+    jz:memberOf jz:alexander-quintet-2026 ;
+    jz:performedAt jz:gig-2024-12-01-blue-scofield,
+        jz:gig-2024-12-20-smoke-payton,
+        jz:gig-2026-06-24-smoke-sonny ;
+    jz:plays jz:trumpet ;
+    jz:seenLive true ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+jz:randy-brecker a jz:Person ;
+    rdfs:label "Randy Brecker"@en ;
+    jz:performedAt jz:gig-2026-12-27-smoke-coltrane-countdown ;
+    jz:plays jz:trumpet .
+
+src:aaj-henderson a jz:Source ;
+    rdfs:label "All About Jazz: Tyler Henderson" ;
+    jz:url "https://www.allaboutjazz.com/musicians/tyler-henderson"^^xsd:anyURI .
+
+src:birdland-nov-2021 a jz:Source ;
+    rdfs:label "Birdland November 2021 schedule (Sun Nov 28: Arturo O'Farrill & the Afro Latin Jazz Orchestra, 8:30 & 10:30 PM)" ;
+    jz:url "https://lydialiebman.com/index.php/2021/10/13/live-at-birdland-jazz-club-and-birdland-theater-november-2021/"^^xsd:anyURI .
+
+src:bww-birdland-mar-2023 a jz:Source ;
+    rdfs:label "BroadwayWorld: Birdland March 2023 schedule (Sun Mar 12: Arturo O'Farrill & the Afro Latin Jazz Orchestra, 8:30 & 10:30 PM)" ;
+    jz:url "https://broadwayworld.com/cabaret/article/Jane-Bunnett-and-Maqueque-Generation-Gap-Jazz-Orchestra-and-More-to-Play-Birdland-This-Month-20230305"^^xsd:anyURI .
+
+src:enc-blakey a jz:Source ;
+    rdfs:label "Encyclopedia.com: Blakey, Art 1919-1990" ;
+    jz:url "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/art-blakey"^^xsd:anyURI .
+
+jz:Agent a owl:Class ;
+    rdfs:label "Agent"@en ;
+    rdfs:comment "Anything that can perform or lead: a person or an ensemble."@en .
+
+jz:abbey-lincoln a jz:Person ;
+    rdfs:label "Abbey Lincoln"@en .
+
+jz:al-foster a jz:Person ;
+    rdfs:label "Al Foster"@en ;
+    jz:memberOf jz:milestones-sextet-2023 ;
+    jz:performedAt jz:gig-2023-12-30-smoke-coltrane-milestones ;
+    jz:playedWith jz:mccoy-tyner,
+        jz:miles-davis,
+        jz:sonny-rollins ;
+    jz:plays jz:drums ;
+    jz:seenLive true ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+jz:ben-wolfe a jz:Person ;
+    rdfs:label "Ben Wolfe"@en .
+
+jz:benny-carter a jz:Person ;
+    rdfs:label "Benny Carter"@en .
+
+jz:benny-golson a jz:Person ;
+    rdfs:label "Benny Golson"@en .
+
+jz:bill-charlap a jz:Person ;
+    rdfs:label "Bill Charlap"@en .
+
+jz:billy-eckstine-orchestra a jz:Ensemble ;
+    rdfs:label "Billy Eckstine Orchestra"@en .
+
+jz:black-note a jz:Ensemble ;
+    rdfs:label "Black Note"@en .
+
+jz:cannonball-legacy-band a jz:Ensemble ;
+    rdfs:label "Cannonball Adderley Legacy Band"@en .
+
+jz:clark-terry a jz:Person ;
+    rdfs:label "Clark Terry"@en .
+
+jz:eddie-henderson a jz:Person ;
+    rdfs:label "Eddie Henderson"@en ;
+    jz:performedAt jz:gig-2023-12-28-smoke-henderson,
+        jz:gig-2025-04-19-smoke-henderson,
+        jz:gig-2025-12-24-smoke-herring,
+        jz:gig-2026-12-25-smoke-coltrane-countdown ;
+    jz:plays jz:trumpet ;
+    jz:seenLive true .
+
+jz:elvin-jones-band a jz:Ensemble ;
+    rdfs:label "Elvin Jones band"@en .
+
+jz:gig-2021-11-28-birdland-ofarrill a jz:Gig ;
+    rdfs:label "Arturo O'Farrill & the Afro Latin Jazz Orchestra at Birdland"@en ;
+    rdfs:comment "Photo at 11:31 PM, so the 10:30 PM set (inferred)" ;
+    jz:billedAs jz:afro-latin-jazz-orchestra ;
+    jz:date "2021-11-28"^^xsd:date ;
+    jz:heldAt jz:birdland ;
+    jz:source src:birdland-nov-2021,
+        src:francis-club-log .
+
+jz:gig-2023-03-12-birdland-ofarrill a jz:Gig ;
+    rdfs:label "Arturo O'Farrill & the Afro Latin Jazz Orchestra at Birdland"@en ;
+    rdfs:comment "Photo at 9 PM, during the 8:30 PM main-room set; the listener confirms it was Arturo O'Farrill's big band." ;
+    jz:billedAs jz:afro-latin-jazz-orchestra ;
+    jz:date "2023-03-12"^^xsd:date ;
+    jz:heldAt jz:birdland ;
+    jz:source src:bww-birdland-mar-2023,
+        src:francis-club-log .
+
+jz:guitar a jz:Instrument ;
+    rdfs:label "Guitar"@en .
+
+jz:hank-jones a jz:Person ;
+    rdfs:label "Hank Jones"@en .
+
+jz:heath-brothers a jz:Ensemble ;
+    rdfs:label "The Heath Brothers"@en .
+
+jz:inside-straight a jz:Ensemble ;
+    rdfs:label "Christian McBride's Inside Straight"@en .
+
+jz:james-moody a jz:Person ;
+    rdfs:label "James Moody"@en .
+
+jz:jj-johnson a jz:Person ;
+    rdfs:label "J.J. Johnson"@en .
+
+jz:joey-defrancesco a jz:Person ;
+    rdfs:label "Joey DeFrancesco"@en ;
+    jz:deathDate "2022-08-25"^^xsd:date ;
+    jz:plays jz:organ ;
+    jz:source src:wiki-defrancesco .
+
+jz:john-scofield a jz:Person ;
+    rdfs:label "John Scofield"@en ;
+    jz:leaderOf jz:scofield-quartet ;
+    jz:performedAt jz:gig-2024-12-01-blue-scofield ;
+    jz:seenLive true .
+
+jz:ledonne-trio-2023 a jz:Ensemble ;
+    rdfs:label "Mike LeDonne Trio featuring Ron Carter (July 2023)"@en .
+
+jz:mccoy-tyner-trio a jz:Ensemble ;
+    rdfs:label "McCoy Tyner Trio"@en .
+
+jz:michael-brecker a jz:Person ;
+    rdfs:label "Michael Brecker"@en .
+
+jz:pat-martino a jz:Person ;
+    rdfs:label "Pat Martino"@en .
+
+jz:rahsaan-roland-kirk a jz:Person ;
+    rdfs:label "Rahsaan Roland Kirk"@en .
+
+jz:ralph-peterson a jz:Person ;
+    rdfs:label "Ralph Peterson"@en .
+
+jz:ron-carter-foursight a jz:Ensemble ;
+    rdfs:label "Ron Carter's Foursight"@en .
+
+jz:russell-malone a jz:Person ;
+    rdfs:label "Russell Malone"@en .
+
+jz:scofield-quartet a jz:Ensemble ;
+    rdfs:label "John Scofield Quartet"@en .
+
+jz:thelonious-monk a jz:Person ;
+    rdfs:label "Thelonious Monk"@en .
+
+jz:vocals a jz:Instrument ;
+    rdfs:label "Vocals"@en .
+
+jz:wynton-septet a jz:Ensemble ;
+    rdfs:label "Wynton Marsalis Septet"@en .
+
+src:bww-smoke-may-2026 a jz:Source ;
+    rdfs:label "BroadwayWorld: Smoke Jazz Club May 2026 line-up (Luciana Souza trio, May 20-24)" ;
+    jz:url "https://www.broadwayworld.com/article/Smoke-Jazz-Club-Reveals-May-Line-up-featuring-Miles-Davis-Centennial-Celebration-Billy-Childs-and-More-20260401"^^xsd:anyURI .
+
+src:pianyc-ledonne-carter-2023-07-26 a jz:Source ;
+    rdfs:label "PIANYC: Mike LeDonne Trio featuring Ron Carter at Smoke, Wed July 26, 2023" ;
+    jz:url "https://www.pianyc.net/event/mike-ledonne-trio-featuring-ron-carter-at-smoke-jazz-club/2023-07-26/"^^xsd:anyURI .
+
+src:relix-scofield-2024 a jz:Source ;
+    rdfs:label "Relix: John Scofield Quartet at Blue Note New York (Nov 26-Dec 1, 2024)" ;
+    jz:url "https://relix.com/news/detail/john-scofield-quartet-at-blue-note-new-york-a-photo-gallery/"^^xsd:anyURI .
+
+src:smoke-2025-12-24 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Countdown 2026 Coltrane Festival III, Eddie Henderson plus the Vincent Herring Quintet feat. George Cables, Wed Dec 24, 2025" ;
+    jz:url "https://tickets.smokejazz.com/shows/9098/2025-12-24"^^xsd:anyURI .
+
+jz:afro-latin-jazz-orchestra a jz:Ensemble ;
+    rdfs:label "Arturo O'Farrill & the Afro Latin Jazz Orchestra"@en .
+
+jz:branford-marsalis a jz:Person ;
+    rdfs:label "Branford Marsalis"@en ;
+    jz:memberOf jz:jazz-messengers .
+
+jz:george-coleman a jz:Person ;
+    rdfs:label "George Coleman"@en ;
+    jz:performedAt jz:gig-2023-06-01-smoke-coleman .
+
+jz:gig-2016-12-22-smoke-mabern a jz:Gig ;
+    rdfs:label "Harold Mabern and Eric Alexander at Smoke"@en ;
+    rdfs:comment "Photo at 11:37 PM, so a late set (inferred); no dated listing found" ;
+    jz:date "2016-12-22"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:francis-club-log .
+
+jz:gig-2022-06-17-smoke-pelt a jz:Gig ;
+    rdfs:label "Jeremy Pelt and Joe Farnsworth at Smoke"@en ;
+    rdfs:comment "Photo at 9:23 PM showing the Smoke logo, Jeremy Pelt (trumpet) and Joe Farnsworth (drums). No listing found: published schedules have Smoke reopening on Jul 21, 2022 after renovation. The listener is sure of the photo's date and believes Smoke opened early." ;
+    jz:date "2022-06-17"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:francis-club-log .
+
+jz:louis-hayes a jz:Person ;
+    rdfs:label "Louis Hayes"@en ;
+    jz:leaderOf jz:cannonball-legacy-band .
+
+jz:robert-hurst a jz:Person ;
+    rdfs:label "Robert Hurst"@en ;
+    jz:memberOf jz:evans-quartet-2025 ;
+    jz:performedAt jz:gig-2025-10-10-smoke-monk-evans ;
+    jz:playedWith jz:branford-marsalis,
+        jz:diana-krall,
+        jz:herbie-hancock,
+        jz:wynton-marsalis ;
+    jz:plays jz:bass ;
+    jz:seenLive true ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+jz:roy-hargrove a jz:Person ;
+    rdfs:label "Roy Hargrove"@en ;
+    jz:leaderOf jz:roy-hargrove-quintet .
+
+jz:roy-haynes a jz:Person ;
+    rdfs:label "Roy Haynes"@en ;
+    jz:leaderOf jz:roy-haynes-band .
+
+jz:tenor-sax a jz:Instrument ;
+    rdfs:label "Tenor saxophone"@en .
+
+src:aaj-smoke-nov-2023 a jz:Source ;
+    rdfs:label "All About Jazz: Smoke Jazz Club November 2023 concert schedule (David Weiss Sextet, Nov 22)" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-november-concert-schedule-including-three-virtuosic-trumpeters-nicholas-payton-david-weiss-and-jeremy-pelt"^^xsd:anyURI .
+
+src:blackpast-blakey a jz:Source ;
+    rdfs:label "BlackPast: Art Blakey (1919-1990)" ;
+    jz:url "https://new.blackpast.org/african-american-history/blakey-art-1919-1990"^^xsd:anyURI .
+
+src:smoke-2025-04-19 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: One for All featuring Special Guests, Jim Rotondi Celebration, Sat Apr 19, 2025" ;
+    jz:url "https://tickets.smokejazz.com/shows/6258/2025-04-19"^^xsd:anyURI .
+
+src:smoke-reed-payton-2024 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Countdown 2025 Coltrane Festival, Eric Scott Reed Quintet feat. Nicholas Payton & Eric Alexander, Dec 18-22, 2024" ;
+    jz:url "https://tickets.smokejazz.com/r/countdown-2025-coltrane-festival-eric-scott-reed-quintet-feat-nicholas-payton-eric-alexander"^^xsd:anyURI .
+
+src:smoke-rosnes-2026-10-09 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Monk Festival, Renee Rosnes Quartet \"Monk's Sphere\", Oct 9, 2026" ;
+    jz:url "https://tickets.smokejazz.com/shows/13070/2026-10-09"^^xsd:anyURI .
+
+src:wiki-orrin-evans a jz:Source ;
+    rdfs:label "Wikipedia: Orrin Evans" ;
+    jz:url "https://en.wikipedia.org/wiki/Orrin_Evans"^^xsd:anyURI .
+
+src:wiki-turre a jz:Source ;
+    rdfs:label "Wikipedia: Steve Turre" ;
+    jz:url "https://en.wikipedia.org/wiki/Steve_Turre"^^xsd:anyURI .
+
+jz:artemis a jz:Ensemble ;
+    rdfs:label "Artemis"@en .
+
+jz:gig-2025-10-10-smoke-monk-evans a jz:Gig ;
+    rdfs:label "Monk Festival Week I: Orrin Evans, Melissa Aldana, Robert Hurst & Terri Lyne Carrington at Smoke"@en ;
+    jz:billedAs jz:evans-quartet-2025 ;
+    jz:date "2025-10-10"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 3 ;
+    jz:source src:smoke-monk-week1-2025-10-10 ;
+    jz:tributeTo jz:thelonious-monk .
+
+jz:gig-2026-10-09-smoke-rosnes a jz:Gig ;
+    rdfs:label "Renee Rosnes Quartet \"Monk's Sphere\" at Smoke (Monk Festival)"@en ;
+    jz:billedAs jz:rosnes-quartet-2026 ;
+    jz:date "2026-10-09"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 3 ;
+    jz:source src:francis-ticket-rosnes,
+        src:smoke-rosnes-2026-10-09 ;
+    jz:tributeTo jz:thelonious-monk .
+
+jz:gig-2026-12-22-smoke-coltrane-countdown a jz:Gig ;
+    rdfs:label "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Nicolas Bearde (vocals) at Smoke (Tue Dec 22)"@en ;
+    rdfs:comment "Festival programming from the club's poster." ;
+    jz:billedAs jz:countdown-quartet-2026 ;
+    jz:date "2026-12-22"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 2 ;
+    jz:source src:smoke-coltrane-2026-poster ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:gig-2026-12-23-smoke-coltrane-countdown a jz:Gig ;
+    rdfs:label "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Jeremy Pelt (trumpet) at Smoke (Wed Dec 23)"@en ;
+    rdfs:comment "Festival programming from the club's poster." ;
+    jz:billedAs jz:countdown-quartet-2026 ;
+    jz:date "2026-12-23"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 2 ;
+    jz:source src:smoke-coltrane-2026-poster ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:gig-2026-12-25-smoke-coltrane-countdown a jz:Gig ;
+    rdfs:label "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Eddie Henderson (trumpet) at Smoke (Fri Dec 25)"@en ;
+    rdfs:comment "Festival programming from the club's poster." ;
+    jz:billedAs jz:countdown-quartet-2026 ;
+    jz:date "2026-12-25"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 3 ;
+    jz:source src:smoke-coltrane-2026-poster ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:gig-2026-12-26-smoke-coltrane-countdown a jz:Gig ;
+    rdfs:label "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Tia Fuller (alto saxophone) at Smoke (Sat Dec 26)"@en ;
+    rdfs:comment "Festival programming from the club's poster." ;
+    jz:billedAs jz:countdown-quartet-2026 ;
+    jz:date "2026-12-26"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 3 ;
+    jz:source src:smoke-coltrane-2026-poster ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:gig-2026-12-27-smoke-coltrane-countdown a jz:Gig ;
+    rdfs:label "Countdown 2027 Coltrane Festival: Countdown Festival Quartet with special guest Randy Brecker (trumpet) at Smoke (Sun Dec 27)"@en ;
+    rdfs:comment "Festival programming from the club's poster." ;
+    jz:billedAs jz:countdown-quartet-2026 ;
+    jz:date "2026-12-27"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 3 ;
+    jz:source src:smoke-coltrane-2026-poster ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:goldings-bernstein-stewart a jz:Ensemble ;
+    rdfs:label "Goldings / Bernstein / Stewart trio"@en .
+
+jz:heavy-hitters a jz:Ensemble ;
+    rdfs:label "The Heavy Hitters"@en .
+
+jz:joe-farnsworth a jz:Person ;
+    rdfs:label "Joe Farnsworth"@en ;
+    jz:memberOf jz:herring-quintet-2024 ;
+    jz:performedAt jz:gig-2022-06-17-smoke-pelt,
+        jz:gig-2022-12-06-mezzrow-farnsworth,
+        jz:gig-2023-12-28-smoke-henderson,
+        jz:gig-2024-12-20-smoke-payton,
+        jz:gig-2024-12-30-smoke-coltrane-turre,
+        jz:gig-2025-04-19-smoke-henderson ;
+    jz:plays jz:drums ;
+    jz:seenLive true ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+jz:joe-henderson a jz:Person ;
+    rdfs:label "Joe Henderson"@en .
+
+jz:joe-lovano a jz:Person ;
+    rdfs:label "Joe Lovano"@en .
+
+jz:peter-bernstein a jz:Person ;
+    rdfs:label "Peter Bernstein"@en ;
+    jz:memberOf jz:goldings-bernstein-stewart ;
+    jz:performedAt jz:gig-2023-06-01-smoke-coleman .
+
+jz:rosnes-quartet-2026 a jz:Ensemble ;
+    rdfs:label "Renee Rosnes Quartet (Oct 2026 lineup)"@en .
+
+jz:roy-hargrove-quintet a jz:Ensemble ;
+    rdfs:label "Roy Hargrove Quintet"@en .
+
+jz:roy-haynes-band a jz:Ensemble ;
+    rdfs:label "Roy Haynes band"@en .
+
+jz:sean-jones a jz:Person ;
+    rdfs:label "Sean Jones"@en .
+
+jz:wayne-shorter a jz:Person ;
+    rdfs:label "Wayne Shorter"@en .
+
+src:aaj-smoke-jun-2023 a jz:Source ;
+    rdfs:label "All About Jazz: Smoke Jazz Club June 2023 line-up (George Coleman Quintet, Jun 1-4)" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-line-up-for-june-with-nea-jazz-master-george-coleman-vocal-great-mary-stallings-a-new-project-from-vincent-herring-an-album-release-by-orrin-evans-all-star-quintet-and-more"^^xsd:anyURI .
+
+src:ucp-wong a jz:Source ;
+    rdfs:label "UChicago Presents: David Wong, bass" ;
+    jz:url "https://chicagopresents.uchicago.edu/people/david-wong-bass"^^xsd:anyURI .
+
+src:wiki-blakey a jz:Source ;
+    rdfs:label "Wikipedia: Art Blakey" ;
+    jz:url "https://en.wikipedia.org/wiki/Art_Blakey"^^xsd:anyURI .
+
+src:wm-1981-06-03 a jz:Source ;
+    rdfs:label "Wynton Marsalis tour archive: Keystone Korner, June 3, 1981" ;
+    jz:url "https://wyntonmarsalis.org/tour/detail/19684"^^xsd:anyURI .
+
+jz:Venue a owl:Class ;
+    rdfs:label "Venue"@en ;
+    rdfs:subClassOf schema:MusicVenue .
+
+jz:alto-sax a jz:Instrument ;
+    rdfs:label "Alto saxophone"@en .
+
+jz:bobby-watson a jz:Person ;
+    rdfs:label "Bobby Watson"@en ;
+    jz:memberOf jz:jazz-messengers ;
+    jz:performedAt jz:gig-2022-07-29-smoke-watson,
+        jz:gig-2022-07-30-smoke-watson ;
+    jz:plays jz:alto-sax ;
+    jz:seenLive true .
+
+jz:gig-2024-12-30-smoke-coltrane-turre a jz:Gig ;
+    rdfs:label "Coltrane Festival: Steve Turre with the Vincent Herring Quintet featuring George Cables at Smoke"@en ;
+    rdfs:comment "Part of Smoke's 12th annual Coltrane Festival, 'Countdown 2025' (this booking Dec 29-30, 2024). Sets at 7 and 9 PM; the listener confirms the 10 PM set (photo at 10:50 PM)." ;
+    jz:billedAs jz:herring-quintet-2024 ;
+    jz:date "2024-12-30"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 2 ;
+    jz:source src:aaj-smoke-dec-2024,
+        src:smoke-coltrane-2024-12-30 ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:gig-2026-05-23-smoke-souza a jz:Gig ;
+    rdfs:label "Luciana Souza Trio at Smoke"@en ;
+    rdfs:comment "Photo of the drums at 9:44 PM, before the 10 PM show, which the listener attended. Not Terri Lyne Carrington (listener, Dec 26, 2026). Smoke's May 2026 schedule lists the Luciana Souza trio for May 20-24, and the listener confirms it (he photographed Rogério Boccato's percussion setup)." ;
+    jz:date "2026-05-23"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:bww-smoke-may-2026,
+        src:francis-club-log .
+
+jz:gig-2026-06-21-smoke-carrington a jz:Gig ;
+    rdfs:label "Terri Lyne Carrington's New Standards 2 at Smoke"@en ;
+    jz:billedAs jz:new-standards-2 ;
+    jz:date "2026-06-21"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 2 ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+jz:gig-2026-06-24-smoke-sonny a jz:Gig ;
+    rdfs:label "Celebrating Sonny: Eric Alexander Quintet with Nicholas Payton at Smoke"@en ;
+    jz:billedAs jz:alexander-quintet-2026 ;
+    jz:date "2026-06-24"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 2 ;
+    jz:source src:smoke-sonny-2026-06-24,
+        src:smoke-sonny-residency ;
+    jz:tributeTo jz:sonny-rollins .
+
+jz:gig-2026-07-23-blue-note-ursa-major a jz:Gig ;
+    rdfs:label "Christian McBride & Ursa Major at Blue Note"@en ;
+    jz:billedAs jz:ursa-major ;
+    jz:date "2026-07-23"^^xsd:date ;
+    jz:heldAt jz:blue-note-nyc ;
+    jz:source src:donyc-ursa-major-2026-07-24,
+        src:francis-club-log,
+        src:livenation-ursa-major-2026-07-26,
+        src:mato-mcbride-2026-07-23 .
+
+jz:gig-2026-11-25-smoke-claffy a jz:Gig ;
+    rdfs:label "Claffy Quintet at Smoke"@en ;
+    rdfs:comment "Wed Nov 25, 2026, the night before Thanksgiving, confirmed by the listener (Dec 26, 2026). The photo log had Nov 26. Photo at 11 PM exactly, so the set is unclear." ;
+    jz:billedAs jz:claffy-quintet-2026 ;
+    jz:date "2026-11-25"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 3 ;
+    jz:source src:francis-club-log,
+        src:smoke-listing .
+
+jz:gig-2026-12-24-smoke-coltrane-turre a jz:Gig ;
+    rdfs:label "Countdown 2027 Coltrane Festival: Steve Turre with the Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed at Smoke"@en ;
+    rdfs:comment "Christmas Eve 2026, part of Smoke's 14th annual Coltrane Festival. Sets at 6, 8 and 10 PM." ;
+    jz:billedAs jz:countdown-quartet-2026 ;
+    jz:date "2026-12-24"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:sets 3 ;
+    jz:source src:smoke-coltrane-2026-12-24,
+        src:smoke-coltrane-2026-poster ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:mike-ledonne a jz:Person ;
+    rdfs:label "Mike LeDonne"@en ;
+    jz:leaderOf jz:ledonne-trio-2023 ;
+    jz:memberOf jz:heavy-hitters,
+        jz:ledonne-trio-2023 ;
+    jz:playedWith jz:benny-golson,
+        jz:carl-allen,
+        jz:ron-carter,
+        jz:sonny-rollins ;
+    jz:plays jz:piano .
+
+jz:sonny-rollins a jz:Person ;
+    rdfs:label "Sonny Rollins"@en .
+
+src:bww-smoke-dec-2023 a jz:Source ;
+    rdfs:label "BroadwayWorld: Smoke Jazz Club December 2023 schedule (Coltrane Festival Countdown 2024)" ;
+    jz:url "https://www.broadwayworld.com/bwwclassical/article/SMOKE-Jazz-Club-Unveils-December-Schedule-Including-Coltrane-Festival-And-New-Years-Eve-Celebrations-20231102"^^xsd:anyURI .
+
+src:donyc-ursa-major-2026-07-24 a jz:Source ;
+    rdfs:label "DoNYC: Christian McBride & Ursa Major at Blue Note, Jul 24, 2026" ;
+    jz:url "https://donyc.com/events/2026/7/24/christian-mcbride-ursa-major-tickets"^^xsd:anyURI .
+
+src:sfjazz-weiss a jz:Source ;
+    rdfs:label "SFJAZZ: David Weiss Sextet (May 2026) bio" ;
+    jz:url "https://www.sfjazz.org/tickets/productions/25-26/david-weiss-sextet/"^^xsd:anyURI .
+
+src:wiki-benack a jz:Source ;
+    rdfs:label "Wikipedia: Benny Benack III" ;
+    jz:url "https://en.wikipedia.org/wiki/Benny_Benack_III"^^xsd:anyURI .
+
+jz:david-weiss a jz:Person ;
+    rdfs:label "David Weiss"@en ;
+    rdfs:comment "Began on keyboards at 10, trumpet at 13; studied at the University of North Texas." ;
+    jz:hometown "Queens, New York" ;
+    jz:leaderOf jz:david-weiss-sextet,
+        jz:new-jazz-composers-octet,
+        jz:point-of-departure,
+        jz:the-cookers ;
+    jz:memberOf jz:david-weiss-sextet ;
+    jz:performedAt jz:gig-2023-11-22-smoke-weiss ;
+    jz:playedWith jz:abbey-lincoln,
+        jz:freddie-hubbard,
+        jz:jaki-byard ;
+    jz:plays jz:trumpet ;
+    jz:seenLive true ;
+    jz:source src:aaj-smoke-nov-2023,
+        src:sfjazz-weiss .
+
+jz:elvin-jones a jz:Person ;
+    rdfs:label "Elvin Jones"@en ;
+    jz:leaderOf jz:elvin-jones-band ;
+    jz:playedWith jz:john-coltrane .
+
+jz:gig-2023-12-30-smoke-coltrane-milestones a jz:Gig ;
+    rdfs:label "Coltrane Festival: Milestones Sextet III with Buster Williams & Al Foster at Smoke"@en ;
+    jz:billedAs jz:milestones-sextet-2023 ;
+    jz:date "2023-12-30"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:aaj-smoke-dec-2023 ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:jlco a jz:Ensemble ;
+    rdfs:label "Jazz at Lincoln Center Orchestra"@en .
+
+src:francis-memory-weiss a jz:Source ;
+    rdfs:label "Listener's account: 11/22/23 at Smoke with David Weiss, Myron Walden, Ron Blake, Victor Gould" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-november-concert-schedule-including-three-virtuosic-trumpeters-nicholas-payton-david-weiss-and-jeremy-pelt"^^xsd:anyURI .
+
+src:smoke-sonny-residency a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Celebrating Sonny residency page (June 24-28, 2026), with Eric Alexander bio" ;
+    jz:url "https://tickets.smokejazz.com/r/celebrating-sonny-a-tribute-to-sonny-rollins-featuring-the-eric-alexander-quintet-with-special-guest-nicholas-payton"^^xsd:anyURI .
+
+src:whirlwind-glover a jz:Source ;
+    rdfs:label "Whirlwind Recordings: Nicole Glover" ;
+    jz:url "https://www.whirlwindrecordings.com/nicole-glover/"^^xsd:anyURI .
+
+jz:cedar-walton a jz:Person ;
+    rdfs:label "Cedar Walton"@en ;
+    jz:playedWith jz:john-coltrane .
+
+jz:gig-2022-07-29-smoke-watson a jz:Gig ;
+    rdfs:label "Bobby Watson Quartet at Smoke"@en ;
+    rdfs:comment "Photo at 9:51 PM, so the 9 PM set (inferred)" ;
+    jz:date "2022-07-29"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+jz:gig-2022-07-30-smoke-watson a jz:Gig ;
+    rdfs:label "Bobby Watson Quartet at Smoke"@en ;
+    rdfs:comment "Photo at 11:29 PM, so the 10:30 PM set (inferred)" ;
+    jz:date "2022-07-30"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+jz:gig-2023-11-22-smoke-weiss a jz:Gig ;
+    rdfs:label "David Weiss Sextet at Smoke"@en ;
+    jz:billedAs jz:david-weiss-sextet ;
+    jz:date "2023-11-22"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:aaj-smoke-nov-2023 .
+
+jz:gig-2024-12-01-blue-scofield a jz:Gig ;
+    rdfs:label "John Scofield Quartet with Nicholas Payton at the Blue Note"@en ;
+    rdfs:comment "Photo at 8:18 PM, so the 8 PM set (inferred)" ;
+    jz:date "2024-12-01"^^xsd:date ;
+    jz:heldAt jz:blue-note-nyc ;
+    jz:source src:francis-club-log,
+        src:relix-scofield-2024 .
+
+jz:trumpet a jz:Instrument ;
+    rdfs:label "Trumpet"@en .
+
+src:aaj-rising a jz:Source ;
+    rdfs:label "All About Jazz (2021): Rising Stars, Tyler Henderson and Summer Camargo" ;
+    jz:url "https://www.allaboutjazz.com/rising-stars-pianist-tyler-henderson-and-trumpeter-summer-camargo"^^xsd:anyURI .
+
+src:wbgo-benack a jz:Source ;
+    rdfs:label "WBGO (2023): 'I was born in the swing' Benny Benack III interview" ;
+    jz:url "https://www.wbgo.org/music/2023-07-03/i-was-born-in-the-swing-benny-benack-iii-on-his-lifelong-immersion-in-the-jazz-tradition"^^xsd:anyURI .
+
+src:wiki-carrington a jz:Source ;
+    rdfs:label "Wikipedia: Terri Lyne Carrington" ;
+    jz:url "https://en.wikipedia.org/wiki/Terri_Lyne_Carrington"^^xsd:anyURI .
+
+jz:christian-mcbride a jz:Person ;
+    rdfs:label "Christian McBride"@en ;
+    jz:leaderOf jz:inside-straight,
+        jz:ursa-major ;
+    jz:memberOf jz:ursa-major ;
+    jz:performedAt jz:gig-2026-07-23-blue-note-ursa-major ;
+    jz:plays jz:bass ;
+    jz:seenLive true .
+
+jz:freddie-hubbard a jz:Person ;
+    rdfs:label "Freddie Hubbard"@en .
+
+jz:herbie-hancock a jz:Person ;
+    rdfs:label "Herbie Hancock"@en .
+
+jz:jaleel-shaw a jz:Person ;
+    rdfs:label "Jaleel Shaw"@en ;
+    jz:birthDate "1978"^^xsd:gYear ;
+    jz:hometown "Philadelphia" ;
+    jz:leaderOf jz:rec-shaw-echoes-2021,
+        jz:rec-shaw-optimism-2008,
+        jz:rec-shaw-painter-2025,
+        jz:rec-shaw-perspective-2005,
+        jz:rec-shaw-soundtrack-2013 ;
+    jz:memberOf jz:claffy-quintet-2026,
+        jz:mingus-big-band,
+        jz:roy-haynes-band ;
+    jz:performedAt jz:gig-2026-11-25-smoke-claffy ;
+    jz:playedWith jz:roy-haynes ;
+    jz:plays jz:alto-sax ;
+    jz:seenLive true ;
+    jz:source src:wiki-shaw .
+
+jz:mccoy-tyner a jz:Person ;
+    rdfs:label "McCoy Tyner"@en ;
+    jz:leaderOf jz:mccoy-tyner-trio ;
+    jz:playedWith jz:john-coltrane .
+
+src:aaj-smoke-reopening-2022 a jz:Source ;
+    rdfs:label "All About Jazz: Smoke reopening schedule from Jul 21, 2022 (Bobby Watson Quartet Jul 28-31)" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-celebrates-its-highly-anticipated-reopening-and-expansion"^^xsd:anyURI .
+
+src:smoke-coltrane-2026-12-24 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Countdown 2027 Coltrane Festival, Steve Turre with the Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed, Thu Dec 24, 2026" ;
+    jz:url "https://tickets.smokejazz.com/shows/13840?date=2026-12-24"^^xsd:anyURI .
+
+src:smoke-sonny-2026-06-24 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Celebrating Sonny, Eric Alexander Quintet with Nicholas Payton, June 24, 2026" ;
+    jz:url "https://tickets.smokejazz.com/shows/11849/2026-06-24"^^xsd:anyURI .
+
+src:umkc-allen a jz:Source ;
+    rdfs:label "UMKC Conservatory: Carl Allen" ;
+    jz:url "https://conservatory.umkc.edu/profiles/carl-allen.html"^^xsd:anyURI .
+
+src:wbgo-glover a jz:Source ;
+    rdfs:label "WBGO Jazz Night in America (2025): The fall and rise of saxophonist Nicole Glover" ;
+    jz:url "https://www.wbgo.org/show/jazz-night-in-america/2025-10-17/the-fall-and-rise-of-saxophonist-nicole-glover"^^xsd:anyURI .
+
+jz:david-weiss-sextet a jz:Ensemble ;
+    rdfs:label "David Weiss Sextet"@en .
+
+jz:evans-quartet-2025 a jz:Ensemble ;
+    rdfs:label "Orrin Evans Quartet, Monk Festival (Oct 2025)"@en .
+
+jz:gig-2023-06-01-smoke-coleman a jz:Gig ;
+    rdfs:label "George Coleman Quintet at Smoke"@en ;
+    rdfs:comment "Thu Jun 1, 2023, the first night of a Jun 1-4 run. Date and Coleman with Peter Bernstein from the listener's photo; the rest of the quintet from the club's June 2023 schedule." ;
+    jz:date "2023-06-01"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+jz:gig-2024-12-20-smoke-payton a jz:Gig ;
+    rdfs:label "Countdown 2025 Coltrane Festival: Eric Scott Reed Quintet feat. Nicholas Payton & Eric Alexander at Smoke"@en ;
+    rdfs:comment "Photo at 11:36 PM, so a late set (inferred); the listing names only 7 and 9 PM shows" ;
+    jz:date "2024-12-20"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+jz:gig-2025-12-24-smoke-herring a jz:Gig ;
+    rdfs:label "Countdown 2026 Coltrane Festival III: Eddie Henderson plus the Vincent Herring Quintet feat. George Cables at Smoke"@en ;
+    rdfs:comment "Photo at 7 PM exactly, which fits the start of the 7 PM set (inferred)" ;
+    jz:date "2025-12-24"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-12-24 .
+
+jz:horace-silver a jz:Person ;
+    rdfs:label "Horace Silver"@en ;
+    jz:memberOf jz:jazz-messengers .
+
+jz:melissa-aldana a jz:Person ;
+    rdfs:label "Melissa Aldana"@en ;
+    rdfs:comment "2013: first woman, first South American and youngest winner of the Thelonious Monk International Jazz Saxophone Competition." ;
+    jz:birthDate "1988-12-03"^^xsd:date ;
+    jz:hometown "Santiago, Chile" ;
+    jz:influencedBy jz:cannonball-adderley,
+        jz:charlie-parker,
+        jz:michael-brecker,
+        jz:sonny-rollins ;
+    jz:memberOf jz:evans-quartet-2025 ;
+    jz:performedAt jz:gig-2025-10-10-smoke-monk-evans ;
+    jz:plays jz:tenor-sax ;
+    jz:seenLive true ;
+    jz:source src:smoke-monk-week1-2025-10-10,
+        src:wiki-aldana ;
+    jz:studiedWith jz:bill-pierce,
+        jz:george-coleman,
+        jz:george-garzone,
+        jz:greg-osby,
+        jz:joe-lovano,
+        jz:ralph-peterson .
+
+jz:plays a owl:ObjectProperty ;
+    rdfs:label "plays"@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Instrument .
+
+src:sjw-wong a jz:Source ;
+    rdfs:label "Stanford Jazz Workshop faculty: David Wong" ;
+    jz:url "https://stanfordjazz.org/faculty/david-wong/"^^xsd:anyURI .
+
+src:smoke-carrington-2026-06-21 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Terri Lyne Carrington's New Standards 2, Sun June 21, 2026" ;
+    jz:url "https://tickets.smokejazz.com/shows/11362/2026-06-21"^^xsd:anyURI .
+
+src:smoke-coltrane-2026-poster a jz:Source ;
+    rdfs:label "Smoke Jazz Club poster: Countdown 2027 Coltrane Festival, Dec 22-27, 2026 (transcribed; the poster itself is not included)" ;
+    jz:url "https://tickets.smokejazz.com/shows/13840?date=2026-12-24"^^xsd:anyURI .
+
+src:wiki-aldana a jz:Source ;
+    rdfs:label "Wikipedia: Melissa Aldana" ;
+    jz:url "https://en.wikipedia.org/wiki/Melissa_Aldana"^^xsd:anyURI .
+
+jz:francis a jz:Person ;
+    rdfs:label "Francis" ;
+    rdfs:comment "listener" ;
+    jz:attended jz:gig-2016-12-22-smoke-mabern,
+        jz:gig-2019-12-26-smoke,
+        jz:gig-2021-11-28-birdland-ofarrill,
+        jz:gig-2022-06-17-smoke-pelt,
+        jz:gig-2022-07-29-smoke-watson,
+        jz:gig-2022-07-30-smoke-watson,
+        jz:gig-2022-12-06-mezzrow-farnsworth,
+        jz:gig-2023-03-12-birdland-ofarrill,
+        jz:gig-2023-06-01-smoke-coleman,
+        jz:gig-2023-11-22-smoke-weiss,
+        jz:gig-2023-12-28-smoke-henderson,
+        jz:gig-2023-12-30-smoke-coltrane-milestones,
+        jz:gig-2024-12-01-blue-scofield,
+        jz:gig-2024-12-20-smoke-payton,
+        jz:gig-2024-12-30-smoke-coltrane-turre,
+        jz:gig-2025-04-19-smoke-henderson,
+        jz:gig-2025-10-10-smoke-monk-evans,
+        jz:gig-2025-12-24-smoke-herring,
+        jz:gig-2026-05-23-smoke-souza,
+        jz:gig-2026-06-21-smoke-carrington,
+        jz:gig-2026-06-24-smoke-sonny,
+        jz:gig-2026-07-23-blue-note-ursa-major,
+        jz:gig-2026-10-09-smoke-rosnes,
+        jz:gig-2026-10-14-andys-chicago,
+        jz:gig-2026-11-25-smoke-claffy,
+        jz:gig-2026-12-24-smoke-coltrane-turre .
+
+jz:orrin-evans a jz:Person ;
+    rdfs:label "Orrin Evans"@en ;
+    jz:birthDate "1975-03-28"^^xsd:date ;
+    jz:hometown "Born in Trenton, NJ; raised in Philadelphia" ;
+    jz:leaderOf jz:evans-quartet-2025 ;
+    jz:memberOf jz:evans-quartet-2025,
+        jz:new-standards-2,
+        jz:the-bad-plus ;
+    jz:performedAt jz:gig-2022-07-29-smoke-watson,
+        jz:gig-2022-07-30-smoke-watson,
+        jz:gig-2025-10-10-smoke-monk-evans,
+        jz:gig-2026-06-21-smoke-carrington ;
+    jz:playedWith jz:bobby-watson,
+        jz:ralph-peterson,
+        jz:terri-lyne-carrington ;
+    jz:plays jz:piano ;
+    jz:seenLive true ;
+    jz:source src:wiki-orrin-evans ;
+    jz:studiedWith jz:kenny-barron .
+
+jz:steve-turre a jz:Person ;
+    rdfs:label "Steve Turre"@en ;
+    jz:birthDate "1948-09-12"^^xsd:date ;
+    jz:hometown "Omaha, Nebraska" ;
+    jz:influencedBy jz:rahsaan-roland-kirk ;
+    jz:leaderOf jz:sanctified-shells ;
+    jz:memberOf jz:herring-quintet-2024,
+        jz:snl-band ;
+    jz:performedAt jz:gig-2024-12-30-smoke-coltrane-turre,
+        jz:gig-2026-12-24-smoke-coltrane-turre ;
+    jz:playedWith jz:carlos-santana,
+        jz:cedar-walton,
+        jz:hannibal-peterson,
+        jz:mccoy-tyner,
+        jz:rahsaan-roland-kirk,
+        jz:ray-charles,
+        jz:vincent-herring,
+        jz:woody-shaw ;
+    jz:plays jz:seashells,
+        jz:trombone ;
+    jz:seenLive true ;
+    jz:source src:smoke-coltrane-2024-12-30,
+        src:wiki-turre .
+
+jz:tyler-henderson a jz:Person ;
+    rdfs:label "Tyler Henderson"@en ;
+    jz:hometown "Oneonta, NY (raised partly in Houston)" ;
+    jz:influencedBy jz:bill-evans,
+        jz:bud-powell,
+        jz:chris-anderson,
+        jz:clare-fischer,
+        jz:earl-hines ;
+    jz:leaderOf jz:rec-henderson-love-endures-2025 ;
+    jz:memberOf jz:claffy-quintet-2026 ;
+    jz:performedAt jz:gig-2026-11-25-smoke-claffy ;
+    jz:playedWith jz:delfeayo-marsalis,
+        jz:don-braden,
+        jz:sean-jones,
+        jz:wynton-marsalis ;
+    jz:plays jz:piano ;
+    jz:seenLive true ;
+    jz:source src:aaj-henderson .
+
+jz:ursa-major a jz:Ensemble ;
+    rdfs:label "Christian McBride's Ursa Major"@en .
+
+jz:alexander-quintet-2026 a jz:Ensemble ;
+    rdfs:label "Eric Alexander Quintet with Nicholas Payton (June 2026)"@en .
+
+jz:attended a owl:ObjectProperty ;
+    rdfs:label "attended"@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Gig .
+
+jz:claffy-quintet-2026 a jz:Ensemble ;
+    rdfs:label "Alexander Claffy Quintet (Nov 2026 lineup)"@en .
+
+jz:drums a jz:Instrument ;
+    rdfs:label "Drums"@en .
+
+jz:gig-2023-12-28-smoke-henderson a jz:Gig ;
+    rdfs:label "Coltrane Festival Countdown 2024, Sextet II \"Blue Train\" with Eddie Henderson & Steve Davis at Smoke"@en ;
+    rdfs:comment "Photo at 11:27 PM, so the 10:30 PM set (inferred). Separate from the Dec 30, 2023 show; the listener attended both." ;
+    jz:date "2023-12-28"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log ;
+    jz:tributeTo jz:john-coltrane .
+
+jz:gig-2025-04-19-smoke-henderson a jz:Gig ;
+    rdfs:label "One for All with special guests: Jim Rotondi Celebration at Smoke"@en ;
+    rdfs:comment "Photo at 11:24 PM, so the 10:30 PM set, when Eddie Henderson played (inferred)" ;
+    jz:date "2025-04-19"^^xsd:date ;
+    jz:heldAt jz:smoke ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+jz:herring-quintet-2024 a jz:Ensemble ;
+    rdfs:label "Steve Turre with the Vincent Herring Quintet featuring George Cables (Dec 2024)"@en .
+
+jz:milestones-sextet-2023 a jz:Ensemble ;
+    rdfs:label "Coltrane Festival Milestones Sextet III (Dec 2023)"@en .
+
+jz:new-standards-2 a jz:Ensemble ;
+    rdfs:label "Terri Lyne Carrington's New Standards 2"@en .
+
+jz:nicole-glover a jz:Person ;
+    rdfs:label "Nicole Glover"@en ;
+    jz:leaderOf jz:rec-glover-first-record-2015 ;
+    jz:memberOf jz:artemis,
+        jz:jlco,
+        jz:rosnes-quartet-2026,
+        jz:ursa-major ;
+    jz:performedAt jz:gig-2026-07-23-blue-note-ursa-major,
+        jz:gig-2026-10-09-smoke-rosnes ;
+    jz:playedWith jz:bobby-watson,
+        jz:christian-mcbride,
+        jz:dee-dee-bridgewater,
+        jz:esperanza-spalding,
+        jz:george-colligan,
+        jz:kenny-garrett,
+        jz:mulgrew-miller,
+        jz:renee-rosnes,
+        jz:wynton-marsalis ;
+    jz:plays jz:tenor-sax ;
+    jz:seenLive true ;
+    jz:source src:smoke-rosnes-2026-10-09,
+        src:wbgo-glover,
+        src:whirlwind-glover .
+
+jz:piano a jz:Instrument ;
+    rdfs:label "Piano"@en .
+
+jz:ron-carter a jz:Person ;
+    rdfs:label "Ron Carter"@en ;
+    jz:leaderOf jz:ron-carter-foursight ;
+    jz:memberOf jz:ledonne-trio-2023 ;
+    jz:plays jz:bass .
+
+jz:terri-lyne-carrington a jz:Person ;
+    rdfs:label "Terri Lyne Carrington"@en ;
+    rdfs:comment "NEA Jazz Master (2021); Grammy for Money Jungle (2013)." ;
+    jz:birthDate "1965-08-04"^^xsd:date ;
+    jz:hometown "Medford, Massachusetts" ;
+    jz:leaderOf jz:new-standards-2 ;
+    jz:memberOf jz:evans-quartet-2025,
+        jz:new-standards-2 ;
+    jz:performedAt jz:gig-2025-10-10-smoke-monk-evans,
+        jz:gig-2026-06-21-smoke-carrington ;
+    jz:playedWith jz:clark-terry,
+        jz:dizzy-gillespie,
+        jz:geri-allen,
+        jz:herbie-hancock,
+        jz:stan-getz,
+        jz:wayne-shorter ;
+    jz:plays jz:drums ;
+    jz:seenLive true ;
+    jz:source src:smoke-monk-week1-2025-10-10,
+        src:wiki-carrington ;
+    jz:studiedWith jz:alan-dawson,
+        jz:jack-dejohnette .
+
+src:smoke-monk-week1-2025-10-10 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Thelonious Monk Festival Week I, Fri Oct 10, 2025" ;
+    jz:url "https://tickets.smokejazz.com/shows/8375/2025-10-10"^^xsd:anyURI .
+
+src:wiki-wj3 a jz:Source ;
+    rdfs:label "Wikipedia: Willie Jones III" ;
+    jz:url "https://en.wikipedia.org/wiki/Willie_Jones_III"^^xsd:anyURI .
+
+jz:david-wong a jz:Person ;
+    rdfs:label "David Wong"@en ;
+    jz:hometown "New York City" ;
+    jz:memberOf jz:heath-brothers,
+        jz:rosnes-quartet-2026,
+        jz:roy-haynes-band ;
+    jz:performedAt jz:gig-2026-10-09-smoke-rosnes ;
+    jz:playedWith jz:barry-harris,
+        jz:bill-charlap,
+        jz:christian-mcbride,
+        jz:hank-jones,
+        jz:jimmy-heath,
+        jz:roy-haynes,
+        jz:russell-malone,
+        jz:wynton-marsalis ;
+    jz:plays jz:bass ;
+    jz:seenLive true ;
+    jz:source src:sjw-wong,
+        src:smoke-rosnes-2026-10-09,
+        src:ucp-wong ;
+    jz:studiedWith jz:ben-wolfe,
+        jz:bob-stewart,
+        jz:john-clayton,
+        jz:ron-carter .
+
+jz:willie-jones-iii a jz:Person ;
+    rdfs:label "Willie Jones III"@en ;
+    jz:birthDate "1968-06-08"^^xsd:date ;
+    jz:hometown "Los Angeles, California" ;
+    jz:memberOf jz:black-note,
+        jz:countdown-quartet-2026,
+        jz:jlco,
+        jz:roy-hargrove-quintet ;
+    jz:performedAt jz:gig-2025-12-24-smoke-herring,
+        jz:gig-2026-12-22-smoke-coltrane-countdown,
+        jz:gig-2026-12-23-smoke-coltrane-countdown,
+        jz:gig-2026-12-24-smoke-coltrane-turre,
+        jz:gig-2026-12-25-smoke-coltrane-countdown,
+        jz:gig-2026-12-26-smoke-coltrane-countdown,
+        jz:gig-2026-12-27-smoke-coltrane-countdown ;
+    jz:playedWith jz:arturo-sandoval,
+        jz:cedar-walton,
+        jz:eric-reed,
+        jz:hank-jones,
+        jz:herbie-hancock,
+        jz:horace-silver,
+        jz:milt-jackson,
+        jz:roy-hargrove ;
+    jz:plays jz:drums ;
+    jz:seenLive true ;
+    jz:source src:smoke-coltrane-2026-12-24,
+        src:wiki-wj3 ;
+    jz:studiedWith jz:tootie-heath .
+
+src:wiki-herring a jz:Source ;
+    rdfs:label "Wikipedia: Vincent Herring" ;
+    jz:url "https://en.wikipedia.org/wiki/Vincent_Herring"^^xsd:anyURI .
+
+jz:bill-stewart a jz:Person ;
+    rdfs:label "Bill Stewart"@en ;
+    jz:birthDate "1966"^^xsd:gYear ;
+    jz:hometown "Des Moines, Iowa" ;
+    jz:leaderOf jz:rec-stewart-band-menu-2018,
+        jz:rec-stewart-snide-remarks-1995,
+        jz:rec-stewart-telepathy-1997 ;
+    jz:memberOf jz:claffy-quintet-2026,
+        jz:goldings-bernstein-stewart,
+        jz:scofield-quartet ;
+    jz:performedAt jz:gig-2024-12-01-blue-scofield,
+        jz:gig-2026-11-25-smoke-claffy ;
+    jz:playedWith jz:joe-lovano,
+        jz:john-scofield,
+        jz:larry-goldings,
+        jz:maceo-parker,
+        jz:peter-bernstein ;
+    jz:plays jz:drums ;
+    jz:seenLive true ;
+    jz:source src:wiki-stewart ;
+    jz:studiedWith jz:eliot-zigmund,
+        jz:rufus-reid .
+
+jz:john-coltrane a jz:Person ;
+    rdfs:label "John Coltrane"@en .
+
+src:wiki-shaw a jz:Source ;
+    rdfs:label "Wikipedia: Jaleel Shaw" ;
+    jz:url "https://en.wikipedia.org/wiki/Jaleel_Shaw"^^xsd:anyURI .
+
+jz:Instrument a owl:Class ;
+    rdfs:label "Instrument"@en .
+
+jz:bass a jz:Instrument ;
+    rdfs:label "Bass"@en .
+
+jz:benny-benack-iii a jz:Person ;
+    rdfs:label "Benny Benack III"@en ;
+    jz:birthDate "1990"^^xsd:gYear ;
+    jz:hometown "Pittsburgh" ;
+    jz:influencedBy jz:art-blakey,
+        jz:blue-mitchell,
+        jz:donald-byrd,
+        jz:freddie-hubbard,
+        jz:horace-silver,
+        jz:lee-morgan ;
+    jz:leaderOf jz:rec-benack-third-time-2023 ;
+    jz:memberOf jz:claffy-quintet-2026 ;
+    jz:performedAt jz:gig-2026-11-25-smoke-claffy ;
+    jz:playedWith jz:christian-mcbride,
+        jz:emmet-cohen,
+        jz:joey-defrancesco,
+        jz:peter-bernstein,
+        jz:ulysses-owens-jr ;
+    jz:plays jz:trumpet,
+        jz:vocals ;
+    jz:seenLive true ;
+    jz:source src:wiki-benack ;
+    jz:studiedWith jz:sean-jones .
+
+src:aaj-smoke-dec-2023 a jz:Source ;
+    rdfs:label "All About Jazz: Smoke Jazz Club December 2023 schedule (11th annual Coltrane Festival, 'Countdown 2024')" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-ends-the-year-with-the-11th-annual-coltrane-festival-countdown-2024-new-years-eve-celebration-with-carla-cook-and-more"^^xsd:anyURI .
+
+src:smoke-coltrane-2024-12-30 a jz:Source ;
+    rdfs:label "Smoke Jazz Club: Countdown 2025 Coltrane Festival, Steve Turre with the Vincent Herring Quintet featuring George Cables (Dec 29-30, 2024)" ;
+    jz:url "https://tickets.smokejazz.com/r/countdown-2025-coltrane-festival-steve-turre-with-the-vincent-herring-quintet-featuring-george-cables"^^xsd:anyURI .
+
+jz:carl-allen a jz:Person ;
+    rdfs:label "Carl Allen"@en ;
+    jz:hometown "Milwaukee, Wisconsin" ;
+    jz:influencedBy jz:benny-carter ;
+    jz:memberOf jz:alexander-quintet-2026,
+        jz:ledonne-trio-2023,
+        jz:rosnes-quartet-2026 ;
+    jz:performedAt jz:gig-2026-06-24-smoke-sonny,
+        jz:gig-2026-10-09-smoke-rosnes ;
+    jz:playedWith jz:alexander-claffy,
+        jz:benny-golson,
+        jz:freddie-hubbard,
+        jz:herbie-hancock,
+        jz:james-moody,
+        jz:jj-johnson,
+        jz:joe-henderson,
+        jz:michael-brecker,
+        jz:wayne-shorter ;
+    jz:plays jz:drums ;
+    jz:seenLive true ;
+    jz:source src:md-allen,
+        src:pas-allen,
+        src:smoke-rosnes-2026-10-09,
+        src:umkc-allen ;
+    jz:studiedWith jz:art-blakey,
+        jz:elvin-jones .
+
+jz:eric-alexander a jz:Person ;
+    rdfs:label "Eric Alexander"@en ;
+    jz:leaderOf jz:alexander-quintet-2026 ;
+    jz:memberOf jz:alexander-quintet-2026,
+        jz:heavy-hitters,
+        jz:one-for-all ;
+    jz:performedAt jz:gig-2016-12-22-smoke-mabern,
+        jz:gig-2024-12-20-smoke-payton,
+        jz:gig-2025-04-19-smoke-henderson,
+        jz:gig-2026-06-24-smoke-sonny ;
+    jz:playedWith jz:freddie-cole,
+        jz:george-coleman,
+        jz:horace-silver,
+        jz:mccoy-tyner,
+        jz:pat-martino ;
+    jz:plays jz:tenor-sax ;
+    jz:seenLive true ;
+    jz:studiedWith jz:harold-mabern .
+
+jz:art-blakey a jz:Person ;
+    rdfs:label "Art Blakey"@en ;
+    jz:alsoKnownAs "Abdullah Ibn Buhaina (\"Bu\")" ;
+    jz:backstory "Raised in Pittsburgh; his mother died when he was an infant and his father had left (BlackPast, Encyclopedia.com). As a young teen he worked in a steel mill while playing piano in clubs at night (Encyclopedia.com; BlackPast dates the mill job to around 1932). He married as a teenager and was a father by about 15 (Encyclopedia.com; Wikipedia says he married Clarice Stewart while still a teen). He switched from piano to drums after hearing Erroll Garner (Encyclopedia.com). He went to New York in 1942 with Mary Lou Williams's band, then played with Fletcher Henderson and Billy Eckstine's orchestra (1944-47) (Wikipedia, Encyclopedia.com). Spent 1948-49 in West Africa and briefly converted to Islam, taking the name Abdullah Ibn Buhaina. Co-founded the Jazz Messengers with Horace Silver around 1954-55 and led it alone from 1956 until his death in 1990 (BlackPast, Encyclopedia.com)." ;
+    jz:birthDate "1919-10-11"^^xsd:date ;
+    jz:deathDate "1990-10-16"^^xsd:date ;
+    jz:hometown "Pittsburgh, Pennsylvania" ;
+    jz:influencedBy jz:erroll-garner ;
+    jz:leaderOf jz:jazz-messengers,
+        jz:rec-blakey-keystone3-1982,
+        jz:rec-blakey-straight-ahead-1981 ;
+    jz:memberOf jz:billy-eckstine-orchestra,
+        jz:jazz-messengers ;
+    jz:playedWith jz:fletcher-henderson,
+        jz:horace-silver,
+        jz:mary-lou-williams,
+        jz:wynton-marsalis ;
+    jz:plays jz:drums ;
+    jz:source src:blackpast-blakey,
+        src:enc-blakey,
+        src:wiki-blakey ;
+    jz:studiedWith jz:thelonious-monk .
+
+jz:countdown-quartet-2026 a jz:Ensemble ;
+    rdfs:label "Countdown Festival Quartet featuring Vincent Herring & Eric Scott Reed (Dec 2026)"@en .
+
+jz:wynton-marsalis a jz:Person ;
+    rdfs:label "Wynton Marsalis"@en ;
+    jz:leaderOf jz:jlco,
+        jz:wynton-septet ;
+    jz:memberOf jz:jazz-messengers ;
+    jz:plays jz:trumpet .
+
+src:wiki-reed a jz:Source ;
+    rdfs:label "Wikipedia: Eric Reed (musician)" ;
+    jz:url "https://en.wikipedia.org/wiki/Eric_Reed_(musician)"^^xsd:anyURI .
+
+src:wiki-stewart a jz:Source ;
+    rdfs:label "Wikipedia: Bill Stewart (musician)" ;
+    jz:url "https://en.wikipedia.org/wiki/Bill_Stewart_(musician)"^^xsd:anyURI .
+
+src:smoke-listing a jz:Source ;
+    rdfs:label "Smoke Jazz Club listing for the Alexander Claffy quintet" ;
+    jz:url "https://smokejazz.com"^^xsd:anyURI .
+
+jz:renee-rosnes a jz:Person ;
+    rdfs:label "Renee Rosnes"@en ;
+    jz:birthDate "1962-03-24"^^xsd:date ;
+    jz:hometown "Born in Regina, Saskatchewan; raised in North Vancouver, BC" ;
+    jz:influencedBy jz:herbie-hancock ;
+    jz:leaderOf jz:artemis,
+        jz:rec-rosnes-beloved-of-the-sky-2018,
+        jz:rec-rosnes-black-narcissus-2009,
+        jz:rec-rosnes-face-to-face-1989,
+        jz:rec-rosnes-kinds-of-love-2021,
+        jz:rec-rosnes-written-in-the-rocks-2016,
+        jz:rosnes-quartet-2026 ;
+    jz:memberOf jz:artemis,
+        jz:ron-carter-foursight,
+        jz:rosnes-quartet-2026,
+        jz:sfjazz-collective ;
+    jz:performedAt jz:gig-2026-10-09-smoke-rosnes ;
+    jz:playedWith jz:bill-charlap,
+        jz:billy-drummond,
+        jz:bobby-hutcherson,
+        jz:james-moody,
+        jz:jj-johnson,
+        jz:joe-henderson,
+        jz:ron-carter,
+        jz:wayne-shorter,
+        jz:wynton-marsalis ;
+    jz:plays jz:piano ;
+    jz:seenLive true ;
+    jz:source src:smoke-rosnes-2026-10-09,
+        src:tce-rosnes,
+        src:wiki-rosnes .
+
+jz:vincent-herring a jz:Person ;
+    rdfs:label "Vincent Herring"@en ;
+    jz:birthDate "1964-11-19"^^xsd:date ;
+    jz:hometown "Born in Hopkinsville, Kentucky; studied in Vallejo, California" ;
+    jz:leaderOf jz:cannonball-legacy-band,
+        jz:countdown-quartet-2026,
+        jz:herring-quintet-2024 ;
+    jz:memberOf jz:countdown-quartet-2026,
+        jz:heavy-hitters,
+        jz:herring-quintet-2024,
+        jz:milestones-sextet-2023 ;
+    jz:performedAt jz:gig-2023-12-28-smoke-henderson,
+        jz:gig-2023-12-30-smoke-coltrane-milestones,
+        jz:gig-2024-12-30-smoke-coltrane-turre,
+        jz:gig-2025-12-24-smoke-herring,
+        jz:gig-2026-12-22-smoke-coltrane-countdown,
+        jz:gig-2026-12-23-smoke-coltrane-countdown,
+        jz:gig-2026-12-24-smoke-coltrane-turre,
+        jz:gig-2026-12-25-smoke-coltrane-countdown,
+        jz:gig-2026-12-26-smoke-coltrane-countdown,
+        jz:gig-2026-12-27-smoke-coltrane-countdown ;
+    jz:playedWith jz:carl-allen,
+        jz:cedar-walton,
+        jz:eric-alexander,
+        jz:freddie-hubbard,
+        jz:horace-silver,
+        jz:lionel-hampton,
+        jz:louis-hayes,
+        jz:nat-adderley ;
+    jz:plays jz:alto-sax ;
+    jz:seenLive true ;
+    jz:source src:smoke-coltrane-2024-12-30,
+        src:wiki-herring .
+
+jz:jazz-messengers a jz:Ensemble ;
+    rdfs:label "Art Blakey and the Jazz Messengers"@en .
+
+jz:eric-reed a jz:Person ;
+    rdfs:label "Eric Reed"@en ;
+    jz:birthDate "1970-06-21"^^xsd:date ;
+    jz:hometown "Philadelphia; raised partly in Los Angeles" ;
+    jz:leaderOf jz:countdown-quartet-2026 ;
+    jz:memberOf jz:black-note,
+        jz:countdown-quartet-2026,
+        jz:inside-straight,
+        jz:jlco,
+        jz:milestones-sextet-2023,
+        jz:wynton-septet ;
+    jz:performedAt jz:gig-2023-12-28-smoke-henderson,
+        jz:gig-2023-12-30-smoke-coltrane-milestones,
+        jz:gig-2024-12-20-smoke-payton,
+        jz:gig-2026-12-22-smoke-coltrane-countdown,
+        jz:gig-2026-12-23-smoke-coltrane-countdown,
+        jz:gig-2026-12-24-smoke-coltrane-turre,
+        jz:gig-2026-12-25-smoke-coltrane-countdown,
+        jz:gig-2026-12-26-smoke-coltrane-countdown,
+        jz:gig-2026-12-27-smoke-coltrane-countdown ;
+    jz:playedWith jz:benny-carter,
+        jz:cassandra-wilson,
+        jz:christian-mcbride,
+        jz:clark-terry,
+        jz:cyrus-chestnut,
+        jz:elvin-jones,
+        jz:freddie-hubbard,
+        jz:joe-henderson,
+        jz:ron-carter,
+        jz:vincent-herring,
+        jz:wycliffe-gordon,
+        jz:wynton-marsalis ;
+    jz:plays jz:piano ;
+    jz:seenLive true ;
+    jz:source src:aaj-smoke-dec-2023,
+        src:wiki-reed .
+
+jz:gerald-cannon a jz:Person ;
+    rdfs:label "Gerald Cannon"@en ;
+    jz:birthDate "1958-03-15"^^xsd:date ;
+    jz:hometown "Racine, Wisconsin" ;
+    jz:influencedBy jz:buster-williams,
+        jz:ray-brown,
+        jz:ron-carter,
+        jz:sam-jones ;
+    jz:memberOf jz:countdown-quartet-2026,
+        jz:elvin-jones-band,
+        jz:jazz-messengers,
+        jz:mccoy-tyner-trio,
+        jz:roy-hargrove-quintet ;
+    jz:performedAt jz:gig-2026-12-22-smoke-coltrane-countdown,
+        jz:gig-2026-12-23-smoke-coltrane-countdown,
+        jz:gig-2026-12-24-smoke-coltrane-turre,
+        jz:gig-2026-12-25-smoke-coltrane-countdown,
+        jz:gig-2026-12-26-smoke-coltrane-countdown,
+        jz:gig-2026-12-27-smoke-coltrane-countdown ;
+    jz:playedWith jz:abbey-lincoln,
+        jz:art-blakey,
+        jz:branford-marsalis,
+        jz:cedar-walton,
+        jz:dexter-gordon,
+        jz:elvin-jones,
+        jz:jimmy-smith,
+        jz:joe-lovano,
+        jz:mccoy-tyner,
+        jz:pat-martino,
+        jz:roy-hargrove,
+        jz:stanley-turrentine,
+        jz:wynton-marsalis ;
+    jz:plays jz:bass ;
+    jz:seenLive true ;
+    jz:source src:smoke-coltrane-2026-12-24,
+        src:wiki-cannon ;
+    jz:studiedWith jz:milt-hinton .
+
+src:jma-claffy a jz:Source ;
+    rdfs:label "Jazz Music Archives: Alexander Claffy" ;
+    jz:url "https://www.jazzmusicarchives.com/artist/alexander-claffy"^^xsd:anyURI .
+
+jz:influencedBy a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "influenced by"@en ;
+    rdfs:comment "Assert only when a cited source says so."@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Person ;
+    owl:inverseOf jz:influenced .
+
+jz:Recording a owl:Class ;
+    rdfs:label "Recording"@en ;
+    rdfs:subClassOf schema:MusicAlbum .
+
+jz:smoke a jz:Venue ;
+    rdfs:label "Smoke Jazz Club"@en ;
+    jz:address "2751 Broadway, New York, NY" ;
+    jz:city "New York (Upper West Side)" .
+
+src:wiki-cannon a jz:Source ;
+    rdfs:label "Wikipedia: Gerald L. Cannon" ;
+    jz:url "https://en.wikipedia.org/wiki/Gerald_L._Cannon"^^xsd:anyURI .
+
+src:wiki-rosnes a jz:Source ;
+    rdfs:label "Wikipedia: Renee Rosnes" ;
+    jz:url "https://en.wikipedia.org/wiki/Renee_Rosnes"^^xsd:anyURI .
+
+jz:studiedWith a owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "studied with"@en ;
+    rdfs:comment "Student to teacher or mentor. A teacher counts as an influence (subproperty)."@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Person ;
+    rdfs:subPropertyOf jz:influencedBy ;
+    owl:inverseOf jz:taught .
+
+jz:alexander-claffy a jz:Person ;
+    rdfs:label "Alexander Claffy"@en ;
+    jz:hometown "Philadelphia area" ;
+    jz:leaderOf jz:claffy-quintet-2026,
+        jz:rec-claffy-2016,
+        jz:rec-claffy-big-orange-2022,
+        jz:rec-claffy-good-spirits-2022,
+        jz:rec-claffy-ii-2019,
+        jz:rec-claffy-memento-2024,
+        jz:rec-claffy-standards-2018 ;
+    jz:memberOf jz:alexander-quintet-2026,
+        jz:claffy-quintet-2026 ;
+    jz:nySceneSince "2011"^^xsd:gYear ;
+    jz:performedAt jz:gig-2026-06-24-smoke-sonny,
+        jz:gig-2026-11-25-smoke-claffy ;
+    jz:playedWith jz:christian-scott,
+        jz:eric-alexander,
+        jz:joey-defrancesco,
+        jz:johnny-oneal,
+        jz:kurt-rosenwinkel,
+        jz:louis-hayes,
+        jz:mike-ledonne,
+        jz:orrin-evans,
+        jz:randy-brecker,
+        jz:russell-malone,
+        jz:sean-jones,
+        jz:wallace-roney ;
+    jz:plays jz:bass ;
+    jz:seenLive true ;
+    jz:source src:jma-claffy,
+        src:smoke-listing ;
+    jz:studiedWith jz:ben-wolfe,
+        jz:dwayne-burno,
+        jz:gregg-august,
+        jz:ron-carter .
+
+jz:Gig a owl:Class ;
+    rdfs:label "Gig"@en ;
+    rdfs:comment "One live show (a night or a run of nights) at one venue."@en ;
+    rdfs:subClassOf schema:MusicEvent .
+
+jz:Ensemble a owl:Class ;
+    rdfs:label "Ensemble"@en ;
+    rdfs:subClassOf schema:MusicGroup,
+        jz:Agent .
+
+jz:leaderOf a owl:ObjectProperty ;
+    rdfs:label "leader of"@en ;
+    rdfs:comment "Leads an ensemble or is the named leader on a recording."@en ;
+    rdfs:domain jz:Person ;
+    owl:inverseOf jz:ledBy .
+
+jz:performedAt a owl:ObjectProperty ;
+    rdfs:label "performed at"@en ;
+    rdfs:domain jz:Agent ;
+    rdfs:range jz:Gig ;
+    owl:inverseOf jz:hasPerformer .
+
+src:francis-club-log a jz:Source ;
+    rdfs:label "Listener's list of jazz club visits with show times (checked by the listener, Dec 26, 2026)" ;
+    jz:url "https://w3id.org/francis/jazz"^^xsd:anyURI .
+
+jz:Source a owl:Class ;
+    rdfs:label "Source"@en ;
+    rdfs:comment "A web page or document a fact was taken from."@en .
+
+jz:memberOf a owl:ObjectProperty ;
+    rdfs:label "member of"@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Ensemble ;
+    owl:inverseOf jz:hasMember .
+
+jz:playedWith a owl:IrreflexiveProperty,
+        owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:label "played with"@en ;
+    rdfs:comment "Worked together on a gig, in a band, or on a record. Symmetric: stating it once is enough."@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Person .
+
+jz:Person a owl:Class ;
+    rdfs:label "Person"@en ;
+    rdfs:subClassOf foaf:Person,
+        schema:Person,
+        jz:Agent ;
+    owl:disjointWith jz:Ensemble .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( jz:Agent jz:Instrument jz:Gig jz:Venue jz:Recording jz:Source ) .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:claffy-quintet-2026 ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:alto-sax ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    rdfs:comment "January 1982 lineup" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:donald-brown ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wm-1982-01-12 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:rec-blakey-straight-ahead-1981 ;
+    jz:source src:wm-1981-06-03 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:rec-blakey-keystone3-1982 ;
+    jz:source src:wiki-keystone3 .
+
+[] a owl:Axiom ;
+    rdfs:comment "\"playing under the particular influence of Herbie Hancock\"" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:herbie-hancock ;
+    jz:source src:tce-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "Henderson hired her in 1986 (TCE says 1987)" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:joe-henderson ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "Shorter band, 1988" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:wayne-shorter ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "J.J. Johnson quintet, 1989-1997" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:jj-johnson ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "Moody quartet for about 20 years from 1989" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:james-moody ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:bobby-hutcherson ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:ron-carter ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:piano ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "The Drummonds trio" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:billy-drummond ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "Duo album Double Portrait (2010)" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:bill-charlap ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "Founder and musical director" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:artemis ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:artemis ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "Since 2011" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:ron-carter-foursight ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:ron-carter ;
+    owl:annotatedTarget jz:ron-carter-foursight ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    rdfs:comment "Founding member, 2004-2009" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:sfjazz-collective ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:rec-rosnes-face-to-face-1989 ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:rec-rosnes-black-narcissus-2009 ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:drums ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:rec-rosnes-written-in-the-rocks-2016 ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:rec-rosnes-beloved-of-the-sky-2018 ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:renee-rosnes ;
+    owl:annotatedTarget jz:rec-rosnes-kinds-of-love-2021 ;
+    jz:source src:wiki-rosnes .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:artemis ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    rdfs:comment "Core member" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:ursa-major ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:christian-mcbride ;
+    owl:annotatedTarget jz:ursa-major ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:christian-mcbride ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:jlco ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:wynton-marsalis ;
+    owl:annotatedTarget jz:jlco ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:rec-claffy-2016 ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:dee-dee-bridgewater ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    rdfs:comment "Recorded on Radio Music Society" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:esperanza-spalding ;
+    jz:source src:whirlwind-glover .
+
+[] a owl:Axiom ;
+    rdfs:comment "Next Generation Jazz Orchestra tour" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:bobby-watson ;
+    jz:source src:whirlwind-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:mulgrew-miller ;
+    jz:source src:whirlwind-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:kenny-garrett ;
+    jz:source src:whirlwind-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:george-colligan ;
+    jz:source src:whirlwind-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:rec-glover-first-record-2015 ;
+    jz:source src:whirlwind-glover .
+
+[] a owl:Axiom ;
+    rdfs:comment "Bandmates in Artemis" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:nicole-glover ;
+    owl:annotatedTarget jz:renee-rosnes ;
+    jz:source src:wbgo-glover .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:bob-stewart ;
+    jz:source src:ucp-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:ron-carter ;
+    jz:source src:ucp-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:rec-claffy-standards-2018 ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:ben-wolfe ;
+    jz:source src:ucp-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:john-clayton ;
+    jz:source src:ucp-wong .
+
+[] a owl:Axiom ;
+    rdfs:comment "Longtime member of Haynes's Fountain of Youth band" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:roy-haynes-band ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:roy-haynes ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:heath-brothers ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:jimmy-heath ;
+    owl:annotatedTarget jz:heath-brothers ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:jimmy-heath ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:hank-jones ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:barry-harris ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:russell-malone ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:rec-claffy-ii-2019 ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:bill-charlap ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:sjw-wong .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-wong ;
+    owl:annotatedTarget jz:christian-mcbride ;
+    jz:source src:ucp-wong .
+
+[] a owl:Axiom ;
+    rdfs:comment "Allen calls Blakey his mentor; no source says they played together" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:art-blakey ;
+    jz:source src:pas-allen .
+
+[] a owl:Axiom ;
+    rdfs:comment "\"his mentors Elvin Jones and Art Blakey\"" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:elvin-jones ;
+    jz:source src:md-allen .
+
+[] a owl:Axiom ;
+    rdfs:comment "Hearing a Benny Carter record turned him to jazz" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:benny-carter ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    rdfs:comment "Joined in 1982; Hubbard's musical director for eight years" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:freddie-hubbard ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:michael-brecker ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:benny-golson ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:jj-johnson ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:rec-claffy-good-spirits-2022 ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:wayne-shorter ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:herbie-hancock ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:joe-henderson ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:james-moody ;
+    jz:source src:umkc-allen .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:alexander-quintet-2026 ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:alexander-quintet-2026 ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:nicholas-payton ;
+    owl:annotatedTarget jz:alexander-quintet-2026 ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:david-kikoski ;
+    owl:annotatedTarget jz:alexander-quintet-2026 ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:alexander-quintet-2026 ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:alexander-quintet-2026 ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:rec-claffy-big-orange-2022 ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    rdfs:comment "\"one-time teacher\"" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:harold-mabern ;
+    jz:source src:smoke-sonny-residency .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:pat-martino ;
+    jz:source src:smoke-sonny-residency .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:horace-silver ;
+    jz:source src:smoke-sonny-residency .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:mccoy-tyner ;
+    jz:source src:smoke-sonny-residency .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:george-coleman ;
+    jz:source src:smoke-sonny-residency .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:freddie-cole ;
+    jz:source src:smoke-sonny-residency .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:one-for-all ;
+    jz:source src:smoke-sonny-residency .
+
+[] a owl:Axiom ;
+    rdfs:comment "Rhythm section for Celebrating Sonny" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:carl-allen ;
+    owl:annotatedTarget jz:alexander-claffy ;
+    jz:source src:smoke-sonny-2026-06-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:evans-quartet-2025 ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:evans-quartet-2025 ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:rec-claffy-memento-2024 ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:evans-quartet-2025 ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:robert-hurst ;
+    owl:annotatedTarget jz:evans-quartet-2025 ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:evans-quartet-2025 ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:kenny-barron ;
+    jz:source src:wiki-orrin-evans .
+
+[] a owl:Axiom ;
+    rdfs:comment "Sideman" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:bobby-watson ;
+    jz:source src:wiki-orrin-evans .
+
+[] a owl:Axiom ;
+    rdfs:comment "Sideman" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:ralph-peterson ;
+    jz:source src:wiki-orrin-evans .
+
+[] a owl:Axiom ;
+    rdfs:comment "Pianist 2017-2021" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:the-bad-plus ;
+    jz:source src:wiki-orrin-evans .
+
+[] a owl:Axiom ;
+    rdfs:comment "Early alto influence" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:charlie-parker ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Early alto influence" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:cannonball-adderley ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Early alto influence" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:michael-brecker ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:rec-benack-third-time-2023 ;
+    jz:source src:wiki-benack .
+
+[] a owl:Axiom ;
+    rdfs:comment "Switched to tenor after first hearing Rollins" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:sonny-rollins ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Berklee teacher" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:joe-lovano ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Berklee teacher" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:george-garzone ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Berklee teacher" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:greg-osby ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Berklee teacher" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:bill-pierce ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Berklee teacher" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:ralph-peterson ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Moved to New York in 2009 to study with him" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:melissa-aldana ;
+    owl:annotatedTarget jz:george-coleman ;
+    jz:source src:wiki-aldana .
+
+[] a owl:Axiom ;
+    rdfs:comment "Longtime sideman" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:robert-hurst ;
+    owl:annotatedTarget jz:diana-krall ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Longtime sideman" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:robert-hurst ;
+    owl:annotatedTarget jz:herbie-hancock ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Longtime sideman" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:robert-hurst ;
+    owl:annotatedTarget jz:branford-marsalis ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:claffy-quintet-2026 ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:rec-shaw-perspective-2005 ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    rdfs:comment "Longtime sideman" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:robert-hurst ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:smoke-monk-week1-2025-10-10 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Berklee drum teacher" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:alan-dawson ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    rdfs:comment "Mentor; encouraged her move to New York in 1983" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:jack-dejohnette ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    rdfs:comment "Toured with his groups 1997-2007" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:herbie-hancock ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:wayne-shorter ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:dizzy-gillespie ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:stan-getz ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:clark-terry ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:geri-allen ;
+    jz:source src:wiki-carrington .
+
+[] a owl:Axiom ;
+    rdfs:comment "Formed in 2000 to perform new music" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:david-weiss-sextet ;
+    jz:source src:aaj-smoke-nov-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:rec-shaw-optimism-2008 ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:david-weiss-sextet ;
+    jz:source src:aaj-smoke-nov-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Founded 2007" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:the-cookers ;
+    jz:source src:sfjazz-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:point-of-departure ;
+    jz:source src:aaj-smoke-nov-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:new-jazz-composers-octet ;
+    jz:source src:sfjazz-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:freddie-hubbard ;
+    jz:source src:sfjazz-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:jaki-byard ;
+    jz:source src:sfjazz-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:david-weiss ;
+    owl:annotatedTarget jz:abbey-lincoln ;
+    jz:source src:sfjazz-weiss .
+
+[] a owl:Axiom ;
+    rdfs:comment "Plays new music from a forthcoming album of the same name" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:new-standards-2 ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:terri-lyne-carrington ;
+    owl:annotatedTarget jz:new-standards-2 ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:caroline-davis ;
+    owl:annotatedTarget jz:new-standards-2 ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:rec-shaw-soundtrack-2013 ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:matthew-stevens ;
+    owl:annotatedTarget jz:new-standards-2 ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:new-standards-2 ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:matt-brewer ;
+    owl:annotatedTarget jz:new-standards-2 ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Together at Smoke in Oct 2025 and June 2026" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:terri-lyne-carrington ;
+    jz:source src:smoke-carrington-2026-06-21 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:herring-quintet-2024 ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:herring-quintet-2024 ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:herring-quintet-2024 ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:george-cables ;
+    owl:annotatedTarget jz:herring-quintet-2024 ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:yasushi-nakamura ;
+    owl:annotatedTarget jz:herring-quintet-2024 ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:herring-quintet-2024 ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:rec-shaw-echoes-2021 ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:ray-charles ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:rahsaan-roland-kirk ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:woody-shaw ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:snl-band ;
+    jz:source src:smoke-coltrane-2024-12-30 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:jeremy-pelt ;
+    owl:annotatedTarget jz:milestones-sextet-2023 ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:milestones-sextet-2023 ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:wayne-escoffery ;
+    owl:annotatedTarget jz:milestones-sextet-2023 ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:milestones-sextet-2023 ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:buster-williams ;
+    owl:annotatedTarget jz:milestones-sextet-2023 ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:al-foster ;
+    owl:annotatedTarget jz:milestones-sextet-2023 ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:rec-shaw-painter-2025 ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:al-foster ;
+    owl:annotatedTarget jz:miles-davis ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:al-foster ;
+    owl:annotatedTarget jz:mccoy-tyner ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:al-foster ;
+    owl:annotatedTarget jz:sonny-rollins ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Co-led the Eric Reed / Vincent Herring Quintet" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:vincent-herring ;
+    jz:source src:aaj-smoke-dec-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Also in the sextet's May 2026 lineup" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:myron-walden ;
+    owl:annotatedTarget jz:david-weiss-sextet ;
+    jz:source src:sfjazz-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:victor-gould ;
+    owl:annotatedTarget jz:david-weiss-sextet ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:ron-blake ;
+    owl:annotatedTarget jz:david-weiss-sextet ;
+    jz:confidence "inferred" ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:mike-ledonne ;
+    owl:annotatedTarget jz:ron-carter ;
+    jz:source src:pianyc-ledonne-carter-2023-07-26 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:mike-ledonne ;
+    owl:annotatedTarget jz:carl-allen ;
+    jz:source src:pianyc-ledonne-carter-2023-07-26 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:mike-ledonne ;
+    owl:annotatedTarget jz:sonny-rollins ;
+    jz:source src:pianyc-ledonne-carter-2023-07-26 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:rec-henderson-love-endures-2025 ;
+    jz:source src:aaj-henderson .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:mike-ledonne ;
+    owl:annotatedTarget jz:benny-golson ;
+    jz:source src:pianyc-ledonne-carter-2023-07-26 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Instrument not stated in the listing; from Claude's general knowledge of the band" ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:ely-perlman ;
+    owl:annotatedTarget jz:guitar ;
+    jz:confidence "inferred" .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:ely-perlman ;
+    owl:annotatedTarget jz:ursa-major ;
+    jz:source src:donyc-ursa-major-2026-07-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Instrument not stated in the listing; from Claude's general knowledge of the band" ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:michael-king ;
+    owl:annotatedTarget jz:keyboards ;
+    jz:confidence "inferred" .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:michael-king ;
+    owl:annotatedTarget jz:ursa-major ;
+    jz:source src:donyc-ursa-major-2026-07-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Instrument not stated in the listing; from Claude's general knowledge of the band" ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:savannah-harris ;
+    owl:annotatedTarget jz:drums ;
+    jz:confidence "inferred" .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:savannah-harris ;
+    owl:annotatedTarget jz:ursa-major ;
+    jz:source src:donyc-ursa-major-2026-07-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Co-leader" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:countdown-quartet-2026 ;
+    jz:source src:smoke-coltrane-2026-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Co-leader" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:countdown-quartet-2026 ;
+    jz:source src:smoke-coltrane-2026-12-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:countdown-quartet-2026 ;
+    jz:source src:smoke-coltrane-2026-12-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:rec-stewart-snide-remarks-1995 ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:countdown-quartet-2026 ;
+    jz:source src:smoke-coltrane-2026-12-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:countdown-quartet-2026 ;
+    jz:source src:smoke-coltrane-2026-12-24 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:countdown-quartet-2026 ;
+    jz:source src:smoke-coltrane-2026-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Nine years, nine albums" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:nat-adderley ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    rdfs:comment "Over two decades" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:cedar-walton ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    rdfs:comment "First tour, with his big band" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:lionel-hampton ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:horace-silver ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:freddie-hubbard ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    rdfs:comment "Co-formed with Louis Hayes after Nat Adderley died" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:cannonball-legacy-band ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:louis-hayes ;
+    owl:annotatedTarget jz:cannonball-legacy-band ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:rec-stewart-telepathy-1997 ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:louis-hayes ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    rdfs:comment "With Eric Alexander and Mike LeDonne" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:heavy-hitters ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:heavy-hitters ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:mike-ledonne ;
+    owl:annotatedTarget jz:heavy-hitters ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    rdfs:comment "Co-led The Battle; Split Decision (2025)" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:eric-alexander ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    rdfs:comment "Split Decision (2025)" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:carl-allen ;
+    jz:source src:wiki-herring .
+
+[] a owl:Axiom ;
+    rdfs:comment "1990-91 and 1992-95" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:wynton-septet ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:wynton-marsalis ;
+    owl:annotatedTarget jz:wynton-septet ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    rdfs:comment "Met at the Colburn School in 1986" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    rdfs:comment "1991-92" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:joe-henderson ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:rec-stewart-band-menu-2018 ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    rdfs:comment "1991-92" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:freddie-hubbard ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    rdfs:comment "1996-98" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:jlco ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    rdfs:comment "Joined 2010" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:inside-straight ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:christian-mcbride ;
+    owl:annotatedTarget jz:inside-straight ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:christian-mcbride ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:black-note ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:elvin-jones ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:ron-carter ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:benny-carter ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:clark-terry ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:randy-brecker ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:cassandra-wilson ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:wycliffe-gordon ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:cyrus-chestnut ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    rdfs:comment "CalArts, from 1991" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:tootie-heath ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Co-founder, 1990" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:black-note ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    rdfs:comment "1998-2006" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:roy-hargrove-quintet ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:roy-hargrove ;
+    owl:annotatedTarget jz:roy-hargrove-quintet ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:jlco ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    rdfs:comment "1994" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:milt-jackson ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Toured 1994-98" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:arturo-sandoval ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:claffy-quintet-2026 ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:orrin-evans ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:roy-hargrove ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Jazz Has a Sense of Humor (1998)" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:horace-silver ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:hank-jones ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:cedar-walton ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:herbie-hancock ;
+    jz:source src:wiki-wj3 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Bassists he says he received knowledge from" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:ray-brown ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    rdfs:comment "Bassists he says he received knowledge from" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:sam-jones ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    rdfs:comment "Bassists he says he received knowledge from" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:ron-carter ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    rdfs:comment "Bassists he says he received knowledge from" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:buster-williams ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    rdfs:comment "Met at UW-La Crosse" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:milt-hinton ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:joey-defrancesco ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    rdfs:comment "Bass chair until Jones died in 2004" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:elvin-jones-band ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:elvin-jones ;
+    owl:annotatedTarget jz:elvin-jones-band ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    rdfs:comment "Musical director" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:mccoy-tyner-trio ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:mccoy-tyner ;
+    owl:annotatedTarget jz:mccoy-tyner-trio ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    rdfs:comment "Seven years" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:roy-hargrove-quintet ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:elvin-jones ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:mccoy-tyner ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:roy-hargrove ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:art-blakey ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:kurt-rosenwinkel ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:dexter-gordon ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:cedar-walton ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:jimmy-smith ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:stanley-turrentine ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:branford-marsalis ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:pat-martino ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:joe-lovano ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:gerald-cannon ;
+    owl:annotatedTarget jz:abbey-lincoln ;
+    jz:source src:wiki-cannon .
+
+[] a owl:Axiom ;
+    rdfs:comment "Kirk encouraged his use of conch shells" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:rahsaan-roland-kirk ;
+    jz:source src:wiki-turre .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:johnny-oneal ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    rdfs:comment "1968-69" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:hannibal-peterson ;
+    jz:source src:wiki-turre .
+
+[] a owl:Axiom ;
+    rdfs:comment "Recorded 1970" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:carlos-santana ;
+    jz:source src:wiki-turre .
+
+[] a owl:Axiom ;
+    rdfs:comment "Shell choir; debut album 1993" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:sanctified-shells ;
+    jz:source src:wiki-turre .
+
+[] a owl:Axiom ;
+    rdfs:comment "Smoke Coltrane Festival, Dec 2024 and Dec 2026" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:vincent-herring ;
+    jz:source src:smoke-coltrane-2026-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Both in Black Note" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:eric-reed ;
+    jz:source src:wiki-reed .
+
+[] a owl:Axiom ;
+    rdfs:comment "McCoy Tyner Big Band: Uptown/Downtown (1988), Turning Point (1991), Journey (1993) and later" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:mccoy-tyner ;
+    jz:source src:wiki-turre-discography .
+
+[] a owl:Axiom ;
+    rdfs:comment "Cedar Walton albums incl. Animation (1978), Soundscapes (1980), The Bouncer (2011)" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:steve-turre ;
+    owl:annotatedTarget jz:cedar-walton ;
+    jz:source src:wiki-turre-discography .
+
+[] a owl:Axiom ;
+    rdfs:comment "Drummer in Coltrane's quartet from about 1960; the Classic Quartet from 1962" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:elvin-jones ;
+    owl:annotatedTarget jz:john-coltrane ;
+    jz:source src:wiki-coltrane .
+
+[] a owl:Axiom ;
+    rdfs:comment "Pianist in Coltrane's quartet from about 1960; the Classic Quartet from 1962" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:mccoy-tyner ;
+    owl:annotatedTarget jz:john-coltrane ;
+    jz:source src:wiki-coltrane .
+
+[] a owl:Axiom ;
+    rdfs:comment "Recorded Giant Steps rehearsal takes with Coltrane on April 1, 1959; Tommy Flanagan played on the released album" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:cedar-walton ;
+    owl:annotatedTarget jz:john-coltrane ;
+    jz:source src:aaj-walton-giant-steps .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:louis-hayes ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:russell-malone ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:wallace-roney ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:christian-scott ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:sean-jones ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    rdfs:comment "Heavy Hitters; Eric Alexander's 'Timing Is Everything'" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:eric-alexander ;
+    jz:source src:aaj-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:claffy-quintet-2026 ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    rdfs:comment "Heavy Hitters" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:mike-ledonne ;
+    jz:source src:aaj-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:ron-carter ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:dwayne-burno ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:ben-wolfe ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:gregg-august ;
+    jz:source src:jma-claffy .
+
+[] a owl:Axiom ;
+    rdfs:comment "\"definitely my North Star\"" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:freddie-hubbard ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:lee-morgan ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:donald-byrd ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:blue-mitchell ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:art-blakey ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:claffy-quintet-2026 ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:horace-silver ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    rdfs:comment "Mentor in Pittsburgh: \"Sean got me on the path\"" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:sean-jones ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:christian-mcbride ;
+    jz:source src:wiki-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:joey-defrancesco ;
+    jz:source src:wiki-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:ulysses-owens-jr ;
+    jz:source src:wiki-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:emmet-cohen ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:peter-bernstein ;
+    jz:source src:wbgo-benack .
+
+[] a owl:Axiom ;
+    rdfs:comment "14 years" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:roy-haynes-band ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:roy-haynes ;
+    owl:annotatedTarget jz:roy-haynes-band ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:roy-haynes ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:claffy-quintet-2026 ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:jaleel-shaw ;
+    owl:annotatedTarget jz:mingus-big-band ;
+    jz:source src:wiki-shaw .
+
+[] a owl:Axiom ;
+    rdfs:comment "\"He became my obsession\"" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:bill-evans ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:earl-hines ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:bud-powell ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:chris-anderson ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:clare-fischer ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:delfeayo-marsalis ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:don-braden ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    rdfs:comment "Peer-to-Peer tour" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:tyler-henderson ;
+    owl:annotatedTarget jz:sean-jones ;
+    jz:source src:aaj-rising .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:alexander-claffy ;
+    owl:annotatedTarget jz:bass ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:scofield-quartet ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:john-scofield ;
+    owl:annotatedTarget jz:scofield-quartet ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:john-scofield ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:goldings-bernstein-stewart ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:larry-goldings ;
+    owl:annotatedTarget jz:goldings-bernstein-stewart ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:peter-bernstein ;
+    owl:annotatedTarget jz:goldings-bernstein-stewart ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:larry-goldings ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:peter-bernstein ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:joe-lovano ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    rdfs:comment "1990-1991" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:maceo-parker ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:trumpet ;
+    jz:source src:smoke-listing .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:eliot-zigmund ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    rdfs:comment "Played in ensembles Reid directed at William Paterson" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:rufus-reid ;
+    jz:source src:wiki-stewart .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:drums ;
+    jz:source src:wiki-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "Hearing Garner convinced him to switch from piano to drums" ;
+    owl:annotatedProperty jz:influencedBy ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:erroll-garner ;
+    jz:source src:enc-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "Monk took him under his wing when he arrived in New York" ;
+    owl:annotatedProperty jz:studiedWith ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:thelonious-monk ;
+    jz:source src:enc-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "Went to New York with her band in 1942" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:mary-lou-williams ;
+    jz:source src:wiki-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "1939-44, dates vary by source" ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:fletcher-henderson ;
+    jz:source src:wiki-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "1944-47" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:billy-eckstine-orchestra ;
+    jz:source src:wiki-blakey .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:billy-eckstine ;
+    owl:annotatedTarget jz:billy-eckstine-orchestra ;
+    jz:source src:wiki-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "Sole leader from 1956 to 1990" ;
+    owl:annotatedProperty jz:leaderOf ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:blackpast-blakey .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:benny-benack-iii ;
+    owl:annotatedTarget jz:vocals ;
+    jz:source src:wiki-benack .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:blackpast-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "Co-founder with Blakey" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:horace-silver ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:blackpast-blakey .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:horace-silver ;
+    jz:source src:blackpast-blakey .
+
+[] a owl:Axiom ;
+    rdfs:comment "Archive lists him with the band June 1980 - Feb 1982" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:wynton-marsalis ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wm-archive .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:playedWith ;
+    owl:annotatedSource jz:art-blakey ;
+    owl:annotatedTarget jz:wynton-marsalis ;
+    jz:source src:wm-archive .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:bill-pierce ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wm-1981-06-03 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:charles-fambrough ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wm-1981-06-03 .
+
+[] a owl:Axiom ;
+    rdfs:comment "June 1981 lineup" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:bobby-watson ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wm-1981-06-03 .
+
+[] a owl:Axiom ;
+    rdfs:comment "June 1981 lineup" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:james-williams ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wm-1981-06-03 .
+
+[] a owl:Axiom ;
+    rdfs:comment "January 1982 lineup" ;
+    owl:annotatedProperty jz:memberOf ;
+    owl:annotatedSource jz:branford-marsalis ;
+    owl:annotatedTarget jz:jazz-messengers ;
+    jz:source src:wm-1982-01-12 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:nicolas-bearde ;
+    owl:annotatedTarget jz:gig-2026-12-22-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 8:50 PM, so the 8 PM set (inferred)" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-07-23-blue-note-ursa-major ;
+    jz:source src:francis-club-log,
+        src:francis-memory-mcbride .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-06-24-smoke-sonny ;
+    jz:source src:francis-ticket-sonny .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-06-21-smoke-carrington ;
+    jz:source src:francis-memory-carrington .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2025-10-10-smoke-monk-evans ;
+    jz:source src:francis-ticket-monk-2025 .
+
+[] a owl:Axiom ;
+    rdfs:comment "10 PM set (confirmed Dec 26, 2026)" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2024-12-30-smoke-coltrane-turre ;
+    jz:source src:francis-memory-turre .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2023-12-30-smoke-coltrane-milestones ;
+    jz:source src:francis-memory-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:myron-walden ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:ron-blake ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:confidence "inferred" ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:victor-gould ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:source src:francis-ticket-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:jeremy-pelt ;
+    owl:annotatedTarget jz:gig-2026-12-23-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "10:30 PM set" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2019-12-26-smoke ;
+    jz:source src:francis-reservation-smoke-2019 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:nicholas-payton ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:john-scofield ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Name partly obscured on the poster" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2026-12-25-smoke-coltrane-countdown ;
+    jz:confidence "tentative" ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2022-12-06-mezzrow-farnsworth ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:harold-mabern ;
+    owl:annotatedTarget jz:gig-2016-12-22-smoke-mabern ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:gig-2016-12-22-smoke-mabern ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:george-cables ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:john-webber ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:steve-davis ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:david-hazeltine ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:peter-washington ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:tia-fuller ;
+    owl:annotatedTarget jz:gig-2026-12-26-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:peter-washington ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:nicholas-payton ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log,
+        src:relix-scofield-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:vicente-archer ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log,
+        src:relix-scofield-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log,
+        src:relix-scofield-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 9 PM exactly: the Birdland main room had 8:30 and 10:30 PM sets; the Birdland Theater had an Ornette Coleman tribute at 9:30 PM. Confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:arturo-ofarrill ;
+    owl:annotatedTarget jz:gig-2023-03-12-birdland-ofarrill ;
+    jz:source src:bww-birdland-mar-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:billedAs ;
+    owl:annotatedSource jz:gig-2023-03-12-birdland-ofarrill ;
+    owl:annotatedTarget jz:afro-latin-jazz-orchestra ;
+    jz:confidence "tentative" ;
+    jz:source src:bww-birdland-mar-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:bobby-watson ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:randy-brecker ;
+    owl:annotatedTarget jz:gig-2026-12-27-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:curtis-lundy ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:victor-jones ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:bobby-watson ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:curtis-lundy ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:victor-jones ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 11:31 PM fits the 10:30 PM main-room set. Confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:arturo-ofarrill ;
+    owl:annotatedTarget jz:gig-2021-11-28-birdland-ofarrill ;
+    jz:source src:birdland-nov-2021,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:billedAs ;
+    owl:annotatedSource jz:gig-2021-11-28-birdland-ofarrill ;
+    owl:annotatedTarget jz:afro-latin-jazz-orchestra ;
+    jz:confidence "tentative" ;
+    jz:source src:birdland-nov-2021 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener and in the listing" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-12-24-smoke-coltrane-turre ;
+    jz:source src:francis-memory-xmas-2026 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:steve-davis ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:dezron-douglas ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Seen in the listener's photo from that night" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:jeremy-pelt ;
+    owl:annotatedTarget jz:gig-2022-06-17-smoke-pelt ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Seen in the listener's photo from that night" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2022-06-17-smoke-pelt ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:luciana-souza ;
+    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
+    jz:source src:bww-smoke-may-2026,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:chico-pinheiro ;
+    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
+    jz:source src:bww-smoke-may-2026,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:rogerio-boccato ;
+    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
+    jz:source src:bww-smoke-may-2026,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 11 PM exactly; set unclear" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-11-25-smoke-claffy ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "In the listener's photo and in the listing" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:george-coleman ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "In the listener's photo and in the listing" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:peter-bernstein ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:tadataka-unno ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; not yet confirmed by the listener" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:john-webber ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:confidence "tentative" ;
+    jz:source src:aaj-smoke-jun-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:george-coleman-jr ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Around 10 PM; piano player, name unknown" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-10-14-andys-chicago ;
+    jz:source src:francis-memory-andys .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-10-09-smoke-rosnes ;
+    jz:source src:francis-ticket-rosnes .
+
