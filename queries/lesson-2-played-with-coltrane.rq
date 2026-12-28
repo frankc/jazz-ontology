@@ -1,0 +1,9 @@
+# Who played with John Coltrane?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?name
+WHERE {
+  ?player jz:playedWith jz:john-coltrane .
+  ?player rdfs:label ?name .
+}
+ORDER BY ?name

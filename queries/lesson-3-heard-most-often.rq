@@ -1,0 +1,12 @@
+# Who have I heard most often?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?name (COUNT(?show) AS ?shows)
+WHERE {
+  jz:francis jz:attended ?show .
+  ?player jz:performedAt ?show .
+  ?player rdfs:label ?name .
+}
+GROUP BY ?name
+ORDER BY DESC(?shows) ?name
+LIMIT 5

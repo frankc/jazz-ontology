@@ -11,7 +11,7 @@ A knowledge graph of jazz musicians: who played with whom, who influenced whom, 
 | `jazz-ontology.ttl` | Everything in one Turtle file (ontology + data). Start here. |
 | `ontology/jazz.ttl` | The OWL ontology (classes and properties) |
 | `data/jazz-data.ttl` | Musicians, bands, recordings, shows and sources |
-| `queries/*.rq` | Example SPARQL queries; their output is in `results/` |
+| `queries/*.rq` | Example SPARQL queries (start with the four `lesson-` files); their output is in `results/` |
 | `tools/` | Python scripts: check and build, run a query, draw the graph |
 | `viewer/index.html` | Interactive graph viewer (open with a local web server) |
 
@@ -43,7 +43,136 @@ python tools/draw_graph.py         # redraw images/jazz-ontology-graph.png
 
 Or load `jazz-ontology.ttl` into any triple store or into Protégé.
 
-## Example queries
+## SPARQL mini-lesson
+
+Four queries from simple to complex, used in the article *The Power of Connections*. "I" is the listener, `jz:francis`. Run one with `python tools/query.py queries/lesson-1-sax-players.rq`.
+
+### 1. Which saxophone players have I seen?
+
+Triples chained by a shared variable, plus `DISTINCT` and `FILTER`.
+
+```sparql
+# Which saxophone players have I seen?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?name ?instrument
+WHERE {
+  jz:francis jz:attended ?show .
+  ?player jz:performedAt ?show .
+  ?player jz:plays ?horn .
+  ?player rdfs:label ?name .
+  ?horn rdfs:label ?instrument .
+  FILTER(CONTAINS(?instrument, "saxophone"))
+}
+ORDER BY ?name
+```
+
+Result:
+
+```
+Bobby Watson | Alto saxophone
+Caroline Davis | Alto saxophone
+Eric Alexander | Tenor saxophone
+George Coleman | Tenor saxophone
+Jaleel Shaw | Alto saxophone
+Melissa Aldana | Tenor saxophone
+Myron Walden | Alto saxophone
+Nicole Glover | Tenor saxophone
+Ron Blake | Tenor saxophone
+Vincent Herring | Alto saxophone
+Wayne Escoffery | Tenor saxophone
+```
+
+### 2. Who played with John Coltrane?
+
+The blank can go at either end of the triple. Only links recorded in the graph are found.
+
+```sparql
+# Who played with John Coltrane?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?name
+WHERE {
+  ?player jz:playedWith jz:john-coltrane .
+  ?player rdfs:label ?name .
+}
+ORDER BY ?name
+```
+
+Result:
+
+```
+Cedar Walton
+Elvin Jones
+McCoy Tyner
+```
+
+### 3. Who have I heard most often?
+
+Counting with `COUNT`, `GROUP BY`, `ORDER BY` and `LIMIT`.
+
+```sparql
+# Who have I heard most often?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?name (COUNT(?show) AS ?shows)
+WHERE {
+  jz:francis jz:attended ?show .
+  ?player jz:performedAt ?show .
+  ?player rdfs:label ?name .
+}
+GROUP BY ?name
+ORDER BY DESC(?shows) ?name
+LIMIT 5
+```
+
+Result:
+
+```
+Joe Farnsworth | 6
+Vincent Herring | 5
+Eric Alexander | 4
+Eric Reed | 4
+Orrin Evans | 4
+```
+
+### 4. How are the band members connected to John Coltrane?
+
+Two steps through the person in the middle, `?x`. The more general version is `01-band-to-coltrane.rq` below.
+
+```sparql
+# How are the band members connected to John Coltrane?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?player ?connector
+WHERE {
+  # Who was on stage on Christmas Eve?
+  ?p jz:performedAt jz:gig-2026-12-24-smoke-coltrane-turre .
+  # Who has each of them played with?
+  ?p jz:playedWith ?x .
+  # Keep only the people who played with Coltrane
+  ?x jz:playedWith jz:john-coltrane .
+  # Swap the ids for readable names
+  ?p rdfs:label ?player .
+  ?x rdfs:label ?connector .
+}
+ORDER BY ?player ?connector
+```
+
+Result:
+
+```
+Eric Reed | Elvin Jones
+Gerald Cannon | Cedar Walton
+Gerald Cannon | Elvin Jones
+Gerald Cannon | McCoy Tyner
+Steve Turre | Cedar Walton
+Steve Turre | McCoy Tyner
+Vincent Herring | Cedar Walton
+Willie Jones III | Cedar Walton
+```
+
+## More example queries
 
 `playedWith` is symmetric, but each fact is stored once, so the queries follow it in both directions with `(jz:playedWith|^jz:playedWith)`.
 

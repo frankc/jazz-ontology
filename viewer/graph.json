@@ -51,6 +51,10 @@
    "title": "ma.to: Christian McBride & Ursa Major, Blue Note New York, Thu Jul 23, 2026",
    "url": "https://ma.to/event/christian-mcbride-ursa-major-23-jul-2026-2230"
   },
+  "ron-blake-bio": {
+   "title": "Ron Blake: biography on his own site",
+   "url": "https://ronblakemusic.com/bio"
+  },
   "wiki-defrancesco": {
    "title": "Wikipedia: Joey DeFrancesco",
    "url": "https://en.wikipedia.org/wiki/Joey_DeFrancesco"
@@ -163,10 +167,6 @@
    "title": "Wikipedia: Steve Turre",
    "url": "https://en.wikipedia.org/wiki/Steve_Turre"
   },
-  "aaj-smoke-jun-2023": {
-   "title": "All About Jazz: Smoke Jazz Club June 2023 line-up (George Coleman Quintet, Jun 1-4)",
-   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-line-up-for-june-with-nea-jazz-master-george-coleman-vocal-great-mary-stallings-a-new-project-from-vincent-herring-an-album-release-by-orrin-evans-all-star-quintet-and-more"
-  },
   "ucp-wong": {
    "title": "UChicago Presents: David Wong, bass",
    "url": "https://chicagopresents.uchicago.edu/people/david-wong-bass"
@@ -178,6 +178,10 @@
   "wm-1981-06-03": {
    "title": "Wynton Marsalis tour archive: Keystone Korner, June 3, 1981",
    "url": "https://wyntonmarsalis.org/tour/detail/19684"
+  },
+  "aaj-smoke-jun-2023": {
+   "title": "All About Jazz: Smoke Jazz Club June 2023 line-up (George Coleman Quintet, Jun 1-4)",
+   "url": "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-line-up-for-june-with-nea-jazz-master-george-coleman-vocal-great-mary-stallings-a-new-project-from-vincent-herring-an-album-release-by-orrin-evans-all-star-quintet-and-more"
   },
   "bww-smoke-dec-2023": {
    "title": "BroadwayWorld: Smoke Jazz Club December 2023 schedule (Coltrane Festival Countdown 2024)",
@@ -2406,6 +2410,12 @@
    "to": "piano"
   },
   {
+   "from": "george-coleman",
+   "rel": "plays",
+   "to": "tenor-sax",
+   "source": "aaj-smoke-jun-2023"
+  },
+  {
    "from": "george-coleman-jr",
    "rel": "plays",
    "to": "drums"
@@ -2532,6 +2542,13 @@
    "from": "rogerio-boccato",
    "rel": "plays",
    "to": "percussion"
+  },
+  {
+   "from": "ron-blake",
+   "rel": "plays",
+   "to": "tenor-sax",
+   "source": "ron-blake-bio",
+   "note": "Tenor is his main horn; he also plays alto, baritone and soprano"
   },
   {
    "from": "ron-carter",

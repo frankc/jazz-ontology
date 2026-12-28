@@ -1,0 +1,13 @@
+# Which saxophone players have I seen?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?name ?instrument
+WHERE {
+  jz:francis jz:attended ?show .
+  ?player jz:performedAt ?show .
+  ?player jz:plays ?horn .
+  ?player rdfs:label ?name .
+  ?horn rdfs:label ?instrument .
+  FILTER(CONTAINS(?instrument, "saxophone"))
+}
+ORDER BY ?name

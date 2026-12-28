@@ -1,0 +1,16 @@
+# How are the band members connected to John Coltrane?
+PREFIX jz:   <https://w3id.org/francis/jazz#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?player ?connector
+WHERE {
+  # Who was on stage on Christmas Eve?
+  ?p jz:performedAt jz:gig-2026-12-24-smoke-coltrane-turre .
+  # Who has each of them played with?
+  ?p jz:playedWith ?x .
+  # Keep only the people who played with Coltrane
+  ?x jz:playedWith jz:john-coltrane .
+  # Swap the ids for readable names
+  ?p rdfs:label ?player .
+  ?x rdfs:label ?connector .
+}
+ORDER BY ?player ?connector

@@ -306,6 +306,10 @@ src:mato-mcbride-2026-07-23 a jz:Source ;
     rdfs:label "ma.to: Christian McBride & Ursa Major, Blue Note New York, Thu Jul 23, 2026" ;
     jz:url "https://ma.to/event/christian-mcbride-ursa-major-23-jul-2026-2230"^^xsd:anyURI .
 
+src:ron-blake-bio a jz:Source ;
+    rdfs:label "Ron Blake: biography on his own site" ;
+    jz:url "https://ronblakemusic.com/bio"^^xsd:anyURI .
+
 src:wiki-defrancesco a jz:Source ;
     rdfs:label "Wikipedia: Joey DeFrancesco" ;
     jz:url "https://en.wikipedia.org/wiki/Joey_DeFrancesco"^^xsd:anyURI .
@@ -705,14 +709,6 @@ jz:rec-stewart-telepathy-1997 a jz:Recording ;
     jz:source src:wiki-stewart ;
     jz:year "1997"^^xsd:gYear .
 
-jz:ron-blake a jz:Person ;
-    rdfs:label "Ron Blake"@en ;
-    jz:confidence "inferred" ;
-    jz:memberOf jz:david-weiss-sextet ;
-    jz:performedAt jz:gig-2023-11-22-smoke-weiss ;
-    jz:seenLive true ;
-    jz:source src:francis-memory-weiss .
-
 jz:rufus-reid a jz:Person ;
     rdfs:label "Rufus Reid"@en .
 
@@ -892,6 +888,15 @@ jz:randy-brecker a jz:Person ;
     jz:performedAt jz:gig-2026-12-27-smoke-coltrane-countdown ;
     jz:plays jz:trumpet .
 
+jz:ron-blake a jz:Person ;
+    rdfs:label "Ron Blake"@en ;
+    jz:confidence "inferred" ;
+    jz:memberOf jz:david-weiss-sextet ;
+    jz:performedAt jz:gig-2023-11-22-smoke-weiss ;
+    jz:plays jz:tenor-sax ;
+    jz:seenLive true ;
+    jz:source src:francis-memory-weiss .
+
 src:aaj-henderson a jz:Source ;
     rdfs:label "All About Jazz: Tyler Henderson" ;
     jz:url "https://www.allaboutjazz.com/musicians/tyler-henderson"^^xsd:anyURI .
@@ -1069,10 +1074,6 @@ jz:branford-marsalis a jz:Person ;
     rdfs:label "Branford Marsalis"@en ;
     jz:memberOf jz:jazz-messengers .
 
-jz:george-coleman a jz:Person ;
-    rdfs:label "George Coleman"@en ;
-    jz:performedAt jz:gig-2023-06-01-smoke-coleman .
-
 jz:gig-2016-12-22-smoke-mabern a jz:Gig ;
     rdfs:label "Harold Mabern and Eric Alexander at Smoke"@en ;
     rdfs:comment "Photo at 11:37 PM, so a late set (inferred); no dated listing found" ;
@@ -1111,9 +1112,6 @@ jz:roy-haynes a jz:Person ;
     rdfs:label "Roy Haynes"@en ;
     jz:leaderOf jz:roy-haynes-band .
 
-jz:tenor-sax a jz:Instrument ;
-    rdfs:label "Tenor saxophone"@en .
-
 src:aaj-smoke-nov-2023 a jz:Source ;
     rdfs:label "All About Jazz: Smoke Jazz Club November 2023 concert schedule (David Weiss Sextet, Nov 22)" ;
     jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-november-concert-schedule-including-three-virtuosic-trumpeters-nicholas-payton-david-weiss-and-jeremy-pelt"^^xsd:anyURI .
@@ -1144,6 +1142,11 @@ src:wiki-turre a jz:Source ;
 
 jz:artemis a jz:Ensemble ;
     rdfs:label "Artemis"@en .
+
+jz:george-coleman a jz:Person ;
+    rdfs:label "George Coleman"@en ;
+    jz:performedAt jz:gig-2023-06-01-smoke-coleman ;
+    jz:plays jz:tenor-sax .
 
 jz:gig-2025-10-10-smoke-monk-evans a jz:Gig ;
     rdfs:label "Monk Festival Week I: Orrin Evans, Melissa Aldana, Robert Hurst & Terri Lyne Carrington at Smoke"@en ;
@@ -1259,10 +1262,6 @@ jz:sean-jones a jz:Person ;
 jz:wayne-shorter a jz:Person ;
     rdfs:label "Wayne Shorter"@en .
 
-src:aaj-smoke-jun-2023 a jz:Source ;
-    rdfs:label "All About Jazz: Smoke Jazz Club June 2023 line-up (George Coleman Quintet, Jun 1-4)" ;
-    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-line-up-for-june-with-nea-jazz-master-george-coleman-vocal-great-mary-stallings-a-new-project-from-vincent-herring-an-album-release-by-orrin-evans-all-star-quintet-and-more"^^xsd:anyURI .
-
 src:ucp-wong a jz:Source ;
     rdfs:label "UChicago Presents: David Wong, bass" ;
     jz:url "https://chicagopresents.uchicago.edu/people/david-wong-bass"^^xsd:anyURI .
@@ -1372,6 +1371,10 @@ jz:mike-ledonne a jz:Person ;
 jz:sonny-rollins a jz:Person ;
     rdfs:label "Sonny Rollins"@en .
 
+src:aaj-smoke-jun-2023 a jz:Source ;
+    rdfs:label "All About Jazz: Smoke Jazz Club June 2023 line-up (George Coleman Quintet, Jun 1-4)" ;
+    jz:url "https://www.allaboutjazz.com/news/world-renowned-smoke-jazz-club-announces-line-up-for-june-with-nea-jazz-master-george-coleman-vocal-great-mary-stallings-a-new-project-from-vincent-herring-an-album-release-by-orrin-evans-all-star-quintet-and-more"^^xsd:anyURI .
+
 src:bww-smoke-dec-2023 a jz:Source ;
     rdfs:label "BroadwayWorld: Smoke Jazz Club December 2023 schedule (Coltrane Festival Countdown 2024)" ;
     jz:url "https://www.broadwayworld.com/bwwclassical/article/SMOKE-Jazz-Club-Unveils-December-Schedule-Including-Coltrane-Festival-And-New-Years-Eve-Celebrations-20231102"^^xsd:anyURI .
@@ -1468,6 +1471,9 @@ jz:gig-2024-12-01-blue-scofield a jz:Gig ;
     jz:heldAt jz:blue-note-nyc ;
     jz:source src:francis-club-log,
         src:relix-scofield-2024 .
+
+jz:tenor-sax a jz:Instrument ;
+    rdfs:label "Tenor saxophone"@en .
 
 jz:trumpet a jz:Instrument ;
     rdfs:label "Trumpet"@en .
@@ -1597,11 +1603,6 @@ jz:melissa-aldana a jz:Person ;
         jz:greg-osby,
         jz:joe-lovano,
         jz:ralph-peterson .
-
-jz:plays a owl:ObjectProperty ;
-    rdfs:label "plays"@en ;
-    rdfs:domain jz:Person ;
-    rdfs:range jz:Instrument .
 
 src:sjw-wong a jz:Source ;
     rdfs:label "Stanford Jazz Workshop faculty: David Wong" ;
@@ -1781,6 +1782,11 @@ jz:nicole-glover a jz:Person ;
 
 jz:piano a jz:Instrument ;
     rdfs:label "Piano"@en .
+
+jz:plays a owl:ObjectProperty ;
+    rdfs:label "plays"@en ;
+    rdfs:domain jz:Person ;
+    rdfs:range jz:Instrument .
 
 jz:ron-carter a jz:Person ;
     rdfs:label "Ron Carter"@en ;
@@ -2305,8 +2311,529 @@ jz:Person a owl:Class ;
         jz:Agent ;
     owl:disjointWith jz:Ensemble .
 
-[] a owl:AllDisjointClasses ;
-    owl:members ( jz:Agent jz:Instrument jz:Gig jz:Venue jz:Recording jz:Source ) .
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:nicolas-bearde ;
+    owl:annotatedTarget jz:gig-2026-12-22-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 8:50 PM, so the 8 PM set (inferred)" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-07-23-blue-note-ursa-major ;
+    jz:source src:francis-club-log,
+        src:francis-memory-mcbride .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-06-24-smoke-sonny ;
+    jz:source src:francis-ticket-sonny .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-06-21-smoke-carrington ;
+    jz:source src:francis-memory-carrington .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2025-10-10-smoke-monk-evans ;
+    jz:source src:francis-ticket-monk-2025 .
+
+[] a owl:Axiom ;
+    rdfs:comment "10 PM set (confirmed Dec 26, 2026)" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2024-12-30-smoke-coltrane-turre ;
+    jz:source src:francis-memory-turre .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2023-12-30-smoke-coltrane-milestones ;
+    jz:source src:francis-memory-reed .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:myron-walden ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:ron-blake ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:confidence "inferred" ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:victor-gould ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:source src:francis-memory-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
+    jz:source src:francis-ticket-weiss .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:jeremy-pelt ;
+    owl:annotatedTarget jz:gig-2026-12-23-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "10:30 PM set" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2019-12-26-smoke ;
+    jz:source src:francis-reservation-smoke-2019 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:nicholas-payton ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:john-scofield ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Name partly obscured on the poster" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2026-12-25-smoke-coltrane-countdown ;
+    jz:confidence "tentative" ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2022-12-06-mezzrow-farnsworth ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:harold-mabern ;
+    owl:annotatedTarget jz:gig-2016-12-22-smoke-mabern ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener; full lineup not yet checked" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:gig-2016-12-22-smoke-mabern ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:george-cables ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:john-webber ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:willie-jones-iii ;
+    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-12-24 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:steve-davis ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:david-hazeltine ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:peter-washington ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
+    jz:source src:francis-club-log,
+        src:smoke-2025-04-19 .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:tia-fuller ;
+    owl:annotatedTarget jz:gig-2026-12-26-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-alexander ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:peter-washington ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
+    jz:source src:francis-club-log,
+        src:smoke-reed-payton-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:nicholas-payton ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log,
+        src:relix-scofield-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:vicente-archer ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log,
+        src:relix-scofield-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:bill-stewart ;
+    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
+    jz:source src:francis-club-log,
+        src:relix-scofield-2024 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 9 PM exactly: the Birdland main room had 8:30 and 10:30 PM sets; the Birdland Theater had an Ornette Coleman tribute at 9:30 PM. Confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:arturo-ofarrill ;
+    owl:annotatedTarget jz:gig-2023-03-12-birdland-ofarrill ;
+    jz:source src:bww-birdland-mar-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:billedAs ;
+    owl:annotatedSource jz:gig-2023-03-12-birdland-ofarrill ;
+    owl:annotatedTarget jz:afro-latin-jazz-orchestra ;
+    jz:confidence "tentative" ;
+    jz:source src:bww-birdland-mar-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:bobby-watson ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:randy-brecker ;
+    owl:annotatedTarget jz:gig-2026-12-27-smoke-coltrane-countdown ;
+    jz:source src:smoke-coltrane-2026-poster .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:curtis-lundy ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:victor-jones ;
+    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:bobby-watson ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:orrin-evans ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:curtis-lundy ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:victor-jones ;
+    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
+    jz:source src:aaj-smoke-reopening-2022,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 11:31 PM fits the 10:30 PM main-room set. Confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:arturo-ofarrill ;
+    owl:annotatedTarget jz:gig-2021-11-28-birdland-ofarrill ;
+    jz:source src:birdland-nov-2021,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:billedAs ;
+    owl:annotatedSource jz:gig-2021-11-28-birdland-ofarrill ;
+    owl:annotatedTarget jz:afro-latin-jazz-orchestra ;
+    jz:confidence "tentative" ;
+    jz:source src:birdland-nov-2021 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Named by the listener and in the listing" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eddie-henderson ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-12-24-smoke-coltrane-turre ;
+    jz:source src:francis-memory-xmas-2026 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:vincent-herring ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:steve-davis ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:eric-reed ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:dezron-douglas ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
+    jz:source src:bww-smoke-dec-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Seen in the listener's photo from that night" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:jeremy-pelt ;
+    owl:annotatedTarget jz:gig-2022-06-17-smoke-pelt ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Seen in the listener's photo from that night" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:joe-farnsworth ;
+    owl:annotatedTarget jz:gig-2022-06-17-smoke-pelt ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:luciana-souza ;
+    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
+    jz:source src:bww-smoke-may-2026,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:chico-pinheiro ;
+    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
+    jz:source src:bww-smoke-may-2026,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:rogerio-boccato ;
+    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
+    jz:source src:bww-smoke-may-2026,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Photo at 11 PM exactly; set unclear" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-11-25-smoke-claffy ;
+    jz:source src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "In the listener's photo and in the listing" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:george-coleman ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "In the listener's photo and in the listing" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:peter-bernstein ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:tadataka-unno ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; not yet confirmed by the listener" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:john-webber ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:confidence "tentative" ;
+    jz:source src:aaj-smoke-jun-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
+    owl:annotatedProperty jz:performedAt ;
+    owl:annotatedSource jz:george-coleman-jr ;
+    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
+    jz:source src:aaj-smoke-jun-2023,
+        src:francis-club-log .
+
+[] a owl:Axiom ;
+    rdfs:comment "Around 10 PM; piano player, name unknown" ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-10-14-andys-chicago ;
+    jz:source src:francis-memory-andys .
+
+[] a owl:Axiom ;
+    owl:annotatedProperty jz:attended ;
+    owl:annotatedSource jz:francis ;
+    owl:annotatedTarget jz:gig-2026-10-09-smoke-rosnes ;
+    jz:source src:francis-ticket-rosnes .
 
 [] a owl:Axiom ;
     owl:annotatedProperty jz:leaderOf ;
@@ -4009,6 +4536,19 @@ jz:Person a owl:Class ;
     jz:source src:jma-claffy .
 
 [] a owl:Axiom ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:george-coleman ;
+    owl:annotatedTarget jz:tenor-sax ;
+    jz:source src:aaj-smoke-jun-2023 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Tenor is his main horn; he also plays alto, baritone and soprano" ;
+    owl:annotatedProperty jz:plays ;
+    owl:annotatedSource jz:ron-blake ;
+    owl:annotatedTarget jz:tenor-sax ;
+    jz:source src:ron-blake-bio .
+
+[] a owl:Axiom ;
     owl:annotatedProperty jz:playedWith ;
     owl:annotatedSource jz:alexander-claffy ;
     owl:annotatedTarget jz:russell-malone ;
@@ -4454,527 +4994,6 @@ jz:Person a owl:Class ;
     owl:annotatedTarget jz:jazz-messengers ;
     jz:source src:wm-1982-01-12 .
 
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:nicolas-bearde ;
-    owl:annotatedTarget jz:gig-2026-12-22-smoke-coltrane-countdown ;
-    jz:source src:smoke-coltrane-2026-poster .
-
-[] a owl:Axiom ;
-    rdfs:comment "Photo at 8:50 PM, so the 8 PM set (inferred)" ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2026-07-23-blue-note-ursa-major ;
-    jz:source src:francis-club-log,
-        src:francis-memory-mcbride .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2026-06-24-smoke-sonny ;
-    jz:source src:francis-ticket-sonny .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2026-06-21-smoke-carrington ;
-    jz:source src:francis-memory-carrington .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2025-10-10-smoke-monk-evans ;
-    jz:source src:francis-ticket-monk-2025 .
-
-[] a owl:Axiom ;
-    rdfs:comment "10 PM set (confirmed Dec 26, 2026)" ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2024-12-30-smoke-coltrane-turre ;
-    jz:source src:francis-memory-turre .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2023-12-30-smoke-coltrane-milestones ;
-    jz:source src:francis-memory-reed .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:myron-walden ;
-    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
-    jz:source src:francis-memory-weiss .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:ron-blake ;
-    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
-    jz:confidence "inferred" ;
-    jz:source src:francis-memory-weiss .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:victor-gould ;
-    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
-    jz:source src:francis-memory-weiss .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2023-11-22-smoke-weiss ;
-    jz:source src:francis-ticket-weiss .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:jeremy-pelt ;
-    owl:annotatedTarget jz:gig-2026-12-23-smoke-coltrane-countdown ;
-    jz:source src:smoke-coltrane-2026-poster .
-
-[] a owl:Axiom ;
-    rdfs:comment "10:30 PM set" ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2019-12-26-smoke ;
-    jz:source src:francis-reservation-smoke-2019 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:vincent-herring ;
-    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eddie-henderson ;
-    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eddie-henderson ;
-    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eric-alexander ;
-    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:nicholas-payton ;
-    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:john-scofield ;
-    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Name partly obscured on the poster" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eddie-henderson ;
-    owl:annotatedTarget jz:gig-2026-12-25-smoke-coltrane-countdown ;
-    jz:confidence "tentative" ;
-    jz:source src:smoke-coltrane-2026-poster .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:joe-farnsworth ;
-    owl:annotatedTarget jz:gig-2022-12-06-mezzrow-farnsworth ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:harold-mabern ;
-    owl:annotatedTarget jz:gig-2016-12-22-smoke-mabern ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener; full lineup not yet checked" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eric-alexander ;
-    owl:annotatedTarget jz:gig-2016-12-22-smoke-mabern ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:george-cables ;
-    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
-    jz:source src:francis-club-log,
-        src:smoke-2025-12-24 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:john-webber ;
-    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
-    jz:source src:francis-club-log,
-        src:smoke-2025-12-24 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:willie-jones-iii ;
-    owl:annotatedTarget jz:gig-2025-12-24-smoke-herring ;
-    jz:source src:francis-club-log,
-        src:smoke-2025-12-24 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:steve-davis ;
-    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
-    jz:source src:francis-club-log,
-        src:smoke-2025-04-19 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:david-hazeltine ;
-    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
-    jz:source src:francis-club-log,
-        src:smoke-2025-04-19 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:peter-washington ;
-    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
-    jz:source src:francis-club-log,
-        src:smoke-2025-04-19 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. At the 10:30 PM show Eddie Henderson played in place of Jon Faddis" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:joe-farnsworth ;
-    owl:annotatedTarget jz:gig-2025-04-19-smoke-henderson ;
-    jz:source src:francis-club-log,
-        src:smoke-2025-04-19 .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:tia-fuller ;
-    owl:annotatedTarget jz:gig-2026-12-26-smoke-coltrane-countdown ;
-    jz:source src:smoke-coltrane-2026-poster .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eric-alexander ;
-    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
-    jz:source src:francis-club-log,
-        src:smoke-reed-payton-2024 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eric-reed ;
-    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
-    jz:source src:francis-club-log,
-        src:smoke-reed-payton-2024 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:peter-washington ;
-    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
-    jz:source src:francis-club-log,
-        src:smoke-reed-payton-2024 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026. The listing names only 7 and 9 PM shows; the photo is from 11:36 PM" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:joe-farnsworth ;
-    owl:annotatedTarget jz:gig-2024-12-20-smoke-payton ;
-    jz:source src:francis-club-log,
-        src:smoke-reed-payton-2024 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:nicholas-payton ;
-    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
-    jz:source src:francis-club-log,
-        src:relix-scofield-2024 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:vicente-archer ;
-    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
-    jz:source src:francis-club-log,
-        src:relix-scofield-2024 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:bill-stewart ;
-    owl:annotatedTarget jz:gig-2024-12-01-blue-scofield ;
-    jz:source src:francis-club-log,
-        src:relix-scofield-2024 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Photo at 9 PM exactly: the Birdland main room had 8:30 and 10:30 PM sets; the Birdland Theater had an Ornette Coleman tribute at 9:30 PM. Confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:arturo-ofarrill ;
-    owl:annotatedTarget jz:gig-2023-03-12-birdland-ofarrill ;
-    jz:source src:bww-birdland-mar-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:billedAs ;
-    owl:annotatedSource jz:gig-2023-03-12-birdland-ofarrill ;
-    owl:annotatedTarget jz:afro-latin-jazz-orchestra ;
-    jz:confidence "tentative" ;
-    jz:source src:bww-birdland-mar-2023 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:bobby-watson ;
-    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:randy-brecker ;
-    owl:annotatedTarget jz:gig-2026-12-27-smoke-coltrane-countdown ;
-    jz:source src:smoke-coltrane-2026-poster .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:orrin-evans ;
-    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:curtis-lundy ;
-    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:victor-jones ;
-    owl:annotatedTarget jz:gig-2022-07-30-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:bobby-watson ;
-    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:orrin-evans ;
-    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:curtis-lundy ;
-    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:victor-jones ;
-    owl:annotatedTarget jz:gig-2022-07-29-smoke-watson ;
-    jz:source src:aaj-smoke-reopening-2022,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Photo at 11:31 PM fits the 10:30 PM main-room set. Confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:arturo-ofarrill ;
-    owl:annotatedTarget jz:gig-2021-11-28-birdland-ofarrill ;
-    jz:source src:birdland-nov-2021,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:billedAs ;
-    owl:annotatedSource jz:gig-2021-11-28-birdland-ofarrill ;
-    owl:annotatedTarget jz:afro-latin-jazz-orchestra ;
-    jz:confidence "tentative" ;
-    jz:source src:birdland-nov-2021 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Named by the listener and in the listing" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eddie-henderson ;
-    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
-    jz:source src:bww-smoke-dec-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2026-12-24-smoke-coltrane-turre ;
-    jz:source src:francis-memory-xmas-2026 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:vincent-herring ;
-    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
-    jz:source src:bww-smoke-dec-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:steve-davis ;
-    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
-    jz:source src:bww-smoke-dec-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:eric-reed ;
-    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
-    jz:source src:bww-smoke-dec-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:dezron-douglas ;
-    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
-    jz:source src:bww-smoke-dec-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:joe-farnsworth ;
-    owl:annotatedTarget jz:gig-2023-12-28-smoke-henderson ;
-    jz:source src:bww-smoke-dec-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Seen in the listener's photo from that night" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:jeremy-pelt ;
-    owl:annotatedTarget jz:gig-2022-06-17-smoke-pelt ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Seen in the listener's photo from that night" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:joe-farnsworth ;
-    owl:annotatedTarget jz:gig-2022-06-17-smoke-pelt ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:luciana-souza ;
-    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
-    jz:source src:bww-smoke-may-2026,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:chico-pinheiro ;
-    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
-    jz:source src:bww-smoke-may-2026,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Scheduled May 20-24, 2026; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:rogerio-boccato ;
-    owl:annotatedTarget jz:gig-2026-05-23-smoke-souza ;
-    jz:source src:bww-smoke-may-2026,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Photo at 11 PM exactly; set unclear" ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2026-11-25-smoke-claffy ;
-    jz:source src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "In the listener's photo and in the listing" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:george-coleman ;
-    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
-    jz:source src:aaj-smoke-jun-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "In the listener's photo and in the listing" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:peter-bernstein ;
-    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
-    jz:source src:aaj-smoke-jun-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:tadataka-unno ;
-    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
-    jz:source src:aaj-smoke-jun-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; not yet confirmed by the listener" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:john-webber ;
-    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
-    jz:confidence "tentative" ;
-    jz:source src:aaj-smoke-jun-2023 .
-
-[] a owl:Axiom ;
-    rdfs:comment "Lineup from the club listing; confirmed by the listener on Dec 26, 2026" ;
-    owl:annotatedProperty jz:performedAt ;
-    owl:annotatedSource jz:george-coleman-jr ;
-    owl:annotatedTarget jz:gig-2023-06-01-smoke-coleman ;
-    jz:source src:aaj-smoke-jun-2023,
-        src:francis-club-log .
-
-[] a owl:Axiom ;
-    rdfs:comment "Around 10 PM; piano player, name unknown" ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2026-10-14-andys-chicago ;
-    jz:source src:francis-memory-andys .
-
-[] a owl:Axiom ;
-    owl:annotatedProperty jz:attended ;
-    owl:annotatedSource jz:francis ;
-    owl:annotatedTarget jz:gig-2026-10-09-smoke-rosnes ;
-    jz:source src:francis-ticket-rosnes .
+[] a owl:AllDisjointClasses ;
+    owl:members ( jz:Agent jz:Instrument jz:Gig jz:Venue jz:Recording jz:Source ) .
 
